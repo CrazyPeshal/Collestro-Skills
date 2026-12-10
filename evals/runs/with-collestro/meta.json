@@ -1,0 +1,187 @@
+{
+  "arm": "with-collestro",
+  "round": "initial",
+  "system_prompt_chars": 79598,
+  "runs": [
+    {
+      "id": "p01",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p02",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p03",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p04",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p05",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p06",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p07",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p08",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p09",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p10",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p11",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p12",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p13",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p14",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p15",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p16",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p17",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p18",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p19",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p20",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p21",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p22",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p23",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p24",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p25",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p26",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p27",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p28",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p29",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    },
+    {
+      "id": "p30",
+      "arm": "with-collestro",
+      "round": "initial",
+      "failed": true
+    }
+  ]
+}

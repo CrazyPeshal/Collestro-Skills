@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Before launching 'Sign in with Google' OAuth in your Flask app, ensure these critical items are addressed:\n\n1. **Security Setup**\n   - Configure HTTPS for production (use services like Let's Encrypt)\n   - Set secure cookie flags: `Secure`, `HttpOnly`, `SameSite=Lax` or `Strict`\n   - Implement proper CSRF protection (Flask-WTF has built-in support)\n   - Set appropriate session timeout (default 31 days may be too long)\n\n2. **Google OAuth Configuration**\n   - Register app in Google Cloud Console to get client ID/secret\n   - Configure authorized redirect URIs exactly (no trailing slashes, case-sensitive)\n   - Set up appropriate OAuth scopes (minimal required: `openid`, `profile`, `email`)\n   - Configure Google consent screen properly\n\n3. **Database Implementation**\n   - Create users table with unique constraint on Google ID\n   - Store minimal user data (Google ID, email, name, picture URL, timestamps)\n   - Implement proper user model with relationship to your application data\n\n4. **Error Handling**\n   - Handle OAuth failures gracefully with clear user feedback\n   - Implement rate limiting for authentication endpoints\n   - Log authentication events for security auditing\n\n5. **Testing**\n   - Test complete authentication flow\n   - Test account linking (if allowing multiple auth methods)\n   - Test session persistence across server restarts\n   - Test error scenarios (invalid tokens, network issues)\n\n6. **Production Considerations**\n   - Use environment variables for secrets (client ID/secret)\n   - Implement proper logging for authentication events\n   - Consider adding email verification for security\n   - Document account recovery process\n\n7. **Compliance**\n   - Review privacy policy regarding data collection\n   - Ensure GDPR/CCPA compliance if applicable\n   - Add cookie consent banner if required by regulations\n\nWould you like me to elaborate on any specific area?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463684,
+  "id": "2026120517412007e274c068104c2b",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026120517412007e274c068104c2b",
+  "usage": {
+    "completion_tokens": 388,
+    "prompt_tokens": 56,
+    "total_tokens": 444
+  }
+}

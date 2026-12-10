@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Use git merge when you want to preserve the full history and create a merge commit, combining changes from different branches. Use git rebase when you want a cleaner, linear history by integrating changes from one branch into another as if they were done sequentially.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463760,
+  "id": "2026120517423906c6f615e2b5476d",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026120517423906c6f615e2b5476d",
+  "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 41,
+    "total_tokens": 92
+  }
+}

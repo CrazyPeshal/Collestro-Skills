@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "To improve onboarding, I need specifics. What's your current process? What roles are you onboarding? What metrics are you using to measure success? What pain points have you identified?\n\nCommon improvements include:\n- Standardizing checklists for different roles\n- Creating a buddy system\n- Implementing automated welcome emails\n- Building a centralized knowledge base\n- Setting clear 30/60/90-day goals\n- Scheduling regular check-ins\n\nWithout more context, I can't provide targeted recommendations.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463749,
+  "id": "202612051742282eea2ed204924b66",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612051742282eea2ed204924b66",
+  "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 31,
+    "total_tokens": 133
+  }
+}

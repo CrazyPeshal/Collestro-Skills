@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Here's a regex that matches all three US phone number formats:\n\n```regex\n^(?:\\(?(\\d{3})\\)?[-.\\s]?(\\d{3})[-.\\s]?(\\d{4})|\\d{10})$\n```\n\nThis regex:\n- Uses a non-capturing group `(?:...)` to combine the two patterns\n- Matches the first format `(555) 123-4567` with `\\(?(\\d{3})\\)?[-.\\s]?(\\d{3})[-.\\s]?(\\d{4})`\n- Matches the second format `555-123-4567` with the same pattern\n- Matches the third format `5551234567` with `\\d{10}`\n- Uses `^` and `$` to ensure the entire string matches the pattern\n\nFor better readability, you could also write it as:\n\n```regex\n^(\\(\\d{3}\\)\\s?\\d{3}-\\d{4}|\\d{3}-\\d{3}-\\d{4}|\\d{10})$\n```\n\nThis version explicitly matches each of the three formats you specified.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463766,
+  "id": "2026120517424279951a36c82d4f61",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026120517424279951a36c82d4f61",
+  "usage": {
+    "completion_tokens": 244,
+    "prompt_tokens": 66,
+    "total_tokens": 310
+  }
+}

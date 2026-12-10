@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "HTTP 418 \"I'm a teapot\" is an April Fools' joke status code defined in RFC 2324. It's not meant for actual use but appears in some web frameworks as an Easter egg. The code originates from a 1998 April Fools' joke where a hypothetical teapot extension to HTTP was described, where attempting to brew coffee with a teapot should result in this error.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463765,
+  "id": "20261205174244218b19e15f954f12",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174244218b19e15f954f12",
+  "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 36,
+    "total_tokens": 121
+  }
+}

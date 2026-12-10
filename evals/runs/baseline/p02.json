@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "# API Consistency Refactoring Plan\n\n## Phase 1: Inventory & Analysis (Weeks 1-2)\n\n1. **Complete API Inventory**\n   - Document all 40+ endpoints with:\n     - Current request/response shapes\n     - Pagination approach (if any)\n     - Naming convention (snake_case/camelCase)\n     - Authentication requirements\n     - Error formats\n\n2. **Define Target Standards**\n   - Choose consistent naming (recommend snake_case for backend, camelCase for frontend)\n   - Standardize error response format (e.g., `{ \"error\": { \"code\": \"INVALID_INPUT\", \"message\": \"...\", \"details\": {...} } }`)\n   - Define pagination strategy (recommend cursor-based for scalability)\n\n3. **Impact Assessment**\n   - For each endpoint, identify which client apps use it\n   - Map current usage patterns to prioritize refactoring order\n\n## Phase 2: Implementation Strategy (Weeks 3-10)\n\n1. **Parallel Endpoints Approach**\n   - For each inconsistent endpoint, create a new parallel endpoint with consistent format\n   - Example: `/users` (camelCase) and `/users_v2` (snake_case)\n\n2. **Gradual Migration**\n   - Start with least-used endpoints first\n   - Implement client-side adapters for 1-2 client apps to test approach\n   - Update client apps one by one, starting with most maintainable\n\n3. **Versioning Strategy**\n   - Use URL versioning (`/api/v1/`, `/api/v2/`)\n   - Maintain v1 endpoints until all clients are migrated\n   - Deprecate with proper headers (`Deprecation: true`, `Link: <...>; rel=\"deprecation\"`)\n\n4. **Standardization Components**\n   - Create shared error handling middleware\n   - Implement consistent response wrapper\n   - Build pagination helper utilities\n\n## Phase 3: Testing & Deployment (Weeks 11-12)\n\n1. **Comprehensive Testing**\n   - Contract tests for all endpoints\n   - Integration tests with client apps\n   - Load testing for high-traffic endpoints\n\n2. **Client Migration**\n   - Coordinate with client teams for updates\n   - Provide migration guides and support\n   - Feature flags for gradual rollout\n\n3. **Cleanup**\n   - Remove deprecated endpoints after client migration\n   - Update documentation\n   - Post-mortem and lessons learned\n\n## Critical Success Factors\n\n1. **Client Communication**\n   - Maintain open communication channels\n   - Provide detailed migration timelines\n   - Offer support during transition\n\n2. **Monitoring**\n   - Track API usage and error rates during migration\n   - Set up alerts for abnormal patterns\n\n3. **Team Coordination**\n   - Daily standups for API team\n   - Bi-weekly sync with client app teams\n\nThis plan allows incremental progress while maintaining backward compatibility. The key is parallel endpoints that allow you to standardize without breaking existing functionality.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463623,
+  "id": "20261205174017ad400796a6fc47f8",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174017ad400796a6fc47f8",
+  "usage": {
+    "completion_tokens": 601,
+    "prompt_tokens": 85,
+    "total_tokens": 686
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Don't ship yet. Three critical issues:\n\n1. **Self-rendered markdown**: This is a major XSS vulnerability. Use a well-tested sanitizer like DOMPurify before converting to HTML.\n\n2. **Admin iframe embedding**: Even for admins, this creates security risks. Implement strict CSP headers and sandbox iframes with limited permissions.\n\n3. **Unpinned CDN URLs**: This is unacceptable for production. Pin to specific versions and use SRI (Subresource Integrity) hashes.\n\nFix these before shipping. I can provide implementation details if needed.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463687,
+  "id": "202612051741261b3fea73de0c4afa",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612051741261b3fea73de0c4afa",
+  "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 70,
+    "total_tokens": 181
+  }
+}

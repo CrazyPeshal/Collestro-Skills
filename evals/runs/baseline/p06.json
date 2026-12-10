@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Likely cause:** Resource contention or bottleneck, not code-related. Given the 10% traffic increase alone can't explain 7x latency, focus on:\n\n1. **Postgres connection pool exhaustion** - Check Node.js connection pool settings vs actual connections\n2. **Datadog APM overhead** - Verify v2.4 didn't add new APM instrumentation that's sampling too frequently\n3. **Disk I/O contention** - Check if Postgres is waiting on disk (check `pg_stat_activity` for \"I/O\" waits)\n\n**How to confirm:**\n\n1. **Check Datadog now:**\n   - Look at \"Postgres\" panel - check for spikes in `db.web.checkout.count` or `db.web.checkout.time`\n   - Check Node.js \"Event Loop\" panel - look for blocking operations during the latency spike\n\n2. **Postgres diagnostics:**\n   ```sql\n   SELECT state, count(*) \n   FROM pg_stat_activity \n   WHERE state IS NOT NULL \n   GROUP BY state;\n   ```\n   Look for high \"active\" or \"waiting\" counts.\n\n3. **Connection pool check:**\n   - In your Node.js code, verify pool size (e.g., `pg.Pool` max size)\n   - Compare with actual connections in Postgres:\n     ```sql\n     SELECT count(*) FROM pg_stat_activity WHERE datname = 'your_db';\n     ```\n\n4. **Disk I/O check:**\n   ```sql\n   SELECT * FROM pg_stat_database WHERE datname = 'your_db';\n   ```\n   Check for high `blks_read` or `blks_hit` rates.\n\n**Immediate actions:**\n1. Roll back any recent Datadog config changes\n2. Increase Node.js Postgres connection pool if exhausted\n3. Check for runaway queries in Postgres during the spike\n\nThe 10% traffic increase is likely a red herring - something in your infrastructure is hitting a limit.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463644,
+  "id": "202612051740398dd358c536fa4306",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612051740398dd358c536fa4306",
+  "usage": {
+    "completion_tokens": 405,
+    "prompt_tokens": 89,
+    "total_tokens": 494
+  }
+}

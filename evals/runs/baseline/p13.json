@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Mobile API v3.0 Release Plan\n\n**Phase 1: Pre-Release (Now - Monday)**\n\n1. **Prepare Rollout Strategy**\n   - Implement feature flags for auth header changes\n   - Create canary deployment groups (1%, 10%, 50%, 100%)\n   - Prepare hotfix rollback procedure\n\n2. **Client Communication**\n   - Notify all 200k DAU users about required app updates\n   - Push notification campaign for next 3 days\n   - In-app banners with update deadlines\n\n3. **Testing**\n   - Shadow mode: Run v3.0 alongside v2.0 for 48 hours\n   - Internal testing with 10% of employees\n   - Partner testing with key enterprise clients\n\n**Phase 2: Launch Day (Tuesday)**\n\n1. **Staggered Rollout**\n   - 9:00 AM: Release to 1% of users (monitor for 1 hour)\n   - 10:30 AM: Release to 10% (monitor for 2 hours)\n   - 1:00 PM: Release to 50% (monitor for 3 hours)\n   - 5:00 PM: Full release to 100%\n\n2. **Monitoring**\n   - Real-time dashboard for error rates, latency, auth failures\n   - On-call engineers for rapid response\n   - Support team escalation plan\n\n**Phase 3: Post-Launch (Wednesday - Next Week)**\n\n1. **Assessment**\n   - 24-hour post-launch metrics analysis\n   - User feedback collection via app store reviews\n   - Performance benchmark against v2.0\n\n2. **Contingency**\n   - Hotfix build ready if issues arise\n   - Communication template for service issues\n   - Plan for forced updates if needed\n\n**Critical Success Factors:**\n- Zero downtime during rollout\n- Auth failure rate <0.1%\n- <10ms increased latency\n- 95%+ update rate within 72 hours\n\nWhat's your biggest concern with this rollout?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463694,
+  "id": "202612051741293c67c764314d4d33",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612051741293c67c764314d4d33",
+  "usage": {
+    "completion_tokens": 422,
+    "prompt_tokens": 60,
+    "total_tokens": 482
+  }
+}

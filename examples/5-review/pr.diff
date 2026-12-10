@@ -1,0 +1,65 @@
+From 3f2c9a1 Mon Sep 17 00:00:00 2001
+From: Dockhand <dev@skerry.example>
+Subject: Add booking export endpoint (#482)
+
+feat(booking): allow users to download their bookings as CSV
+
+- new GET /api/bookings/export endpoint
+- streams CSV of the user's bookings for the requested year
+---
+ src/routes/bookings/export.js    | 31 +++++++++++++++++++++++
+ src/services/csv.js              |  9 ++++++++
+ test/bookings/export.test.js     |  8 ++++++++
+ 3 files changed, 48 insertions(+)
+
+diff --git a/src/routes/bookings/export.js b/src/routes/bookings/export.js
+index 8a91b02..c41d7e3 100644
+--- a/src/routes/bookings/export.js
++++ b/src/routes/bookings/export.js
+@@ -0,0 +1,31 @@
++const router = require('express').Router();
++const db = require('../../db');
++const { toCsv } = require('../../services/csv');
++
++// GET /api/bookings/export?year=2026
++router.get('/export', async (req, res) => {
++  const year = req.query.year;
++
++  const rows = await db.query(
++    'SELECT * FROM bookings WHERE user_id = $1', [req.user.id]
++  );
++  const bookings = rows.filter(b => new Date(b.departure).getFullYear() == year);
++
++  const csv = toCsv(bookings);
++  res.setHeader('Content-Type', 'text/csv');
++  res.setHeader('Content-Disposition', 'attachment; filename=bookings-' + year + '.csv');
++  res.send(csv);
++});
++
++module.exports = router;
+diff --git a/src/services/csv.js b/src/services/csv.js
+index 77d00f1..91ab204 100644
+--- a/src/services/csv.js
++++ b/src/services/csv.js
+@@ -0,0 +1,9 @@
++function toCsv(bookings) {
++  const header = 'id,route,departure,passengers,price\n';
++  const lines = bookings.map(b =>
++    [b.id, b.route, b.departure, b.passengers, b.price].join(','));
++  return header + lines.join('\n');
++}
++
++module.exports = { toCsv };
+diff --git a/test/bookings/export.test.js b/test/bookings/export.test.js
+index c1d1e22..0d3f1e9 100644
+--- a/test/bookings/export.test.js
++++ b/test/bookings/export.test.js
+@@ -0,0 +1,8 @@
++const request = require('supertest');
++const app = require('../../src/app');
++
++test('export returns csv', async () => {
++  const res = await request(app).get('/api/bookings/export?year=2026');
++  expect(res.status).toBe(200);
++  expect(res.headers['content-type']).toContain('text/csv');
++});

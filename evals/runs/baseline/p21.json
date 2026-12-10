@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "I need more specifics to help effectively. What exactly feels \"off\"? Is it:\n\n- Performance issues (slow, laggy)\n- UI/UX problems (hard to navigate, confusing)\n- Functional bugs (features not working as expected)\n- Design inconsistencies (misaligned elements, poor color choices)\n- Something else?\n\nWithout knowing the specific problem, I can only offer general advice:\n- Profile performance to identify bottlenecks\n- Review user feedback for pain points\n- Audit UI for consistency and accessibility\n- Test all critical user flows\n\nWhat specifically should I focus on?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463746,
+  "id": "20261205174224e67e908bcbd844b2",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174224e67e908bcbd844b2",
+  "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 34,
+    "total_tokens": 151
+  }
+}

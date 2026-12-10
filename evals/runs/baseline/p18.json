@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "To fix your RAG bot's hallucination of refund policies, implement these concrete solutions:\n\n1. **Implement source citation**: Force the bot to always include the source document URL with every answer. This makes claims verifiable.\n\n2. **Add confidence scoring**: Before answering, check if retrieved documents explicitly mention the policy. If not, respond with \"I couldn't find specific information about this in our help center.\"\n\n3. **Pre-answer validation**: Add a step that cross-references the generated answer against source documents. Flag contradictions.\n\n4. **Use exact matching**: For policy questions, require exact phrase matching from source documents before including information in responses.\n\n5. **Implement a \"I don't know\" trigger**: If sources don't contain clear policy information, the bot should explicitly state it lacks that information rather than inventing details.\n\n6. **Add human fallback**: Include a clear option like \"I'm not sure about this specific policy. Our support team can provide accurate information.\"\n\n7. **Fine-tune the model**: Use your actual help center documents for fine-tuning to reinforce correct policy knowledge.\n\nExample implementation for the confidence check:\n```python\ndef has_policy_support(query, retrieved_docs):\n    policy_keywords = [\"refund\", \"return\", \"exchange\", \"policy\"]\n    if not any(kw in query.lower() for kw in policy_keywords):\n        return True\n        \n    return any(\"refund\" in doc and \"policy\" in doc for doc in retrieved_docs)\n```\n\nThis approach maintains helpfulness while preventing confident misinformation.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463733,
+  "id": "20261205174209b3fe2d889df94eef",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174209b3fe2d889df94eef",
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 58,
+    "total_tokens": 369
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "arm": "route",
+  "round": "initial",
+  "runs": [
+    {
+      "id": "p01",
+      "route": "collestro-plan,collestro-web,collestro-secure,collestro-build"
+    }
+  ]
+}

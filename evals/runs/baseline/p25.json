@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "I'll help you fix your slow database. Let's diagnose and resolve this systematically.\n\nFirst, let's gather some diagnostic information:\n\n1. **Identify the specific slow queries:**\n   - Enable slow query logging (if not already on)\n   - Run `SHOW PROCESSLIST` to see active queries\n   - Check the slow query log for patterns\n\n2. **Check database metrics:**\n   - CPU and memory usage\n   - Disk I/O performance\n   - Connection pool usage\n\n3. **Analyze the database schema and indexes:**\n   - Review table structures\n   - Check for missing or inefficient indexes\n   - Look for full table scans\n\nCommon fixes for slow databases:\n\n1. **Optimize queries:**\n   - Rewrite inefficient queries\n   - Add appropriate indexes\n   - Use `EXPLAIN` to analyze query execution plans\n\n2. **Tune database configuration:**\n   - Adjust buffer pool sizes\n   - Optimize connection settings\n   - Configure appropriate caching\n\n3. **Schema optimization:**\n   - Normalize/denormalize as appropriate\n   - Consider partitioning large tables\n   - Optimize data types\n\n4. **Infrastructure improvements:**\n   - Scale resources if needed\n   - Implement read replicas\n   - Consider database caching layers\n\nWhich database system are you using (MySQL, PostgreSQL, etc.)? Can you share any specific slow queries or error messages you're seeing?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463759,
+  "id": "20261205174235fbcd974c5ffd450d",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174235fbcd974c5ffd450d",
+  "usage": {
+    "completion_tokens": 291,
+    "prompt_tokens": 33,
+    "total_tokens": 324
+  }
+}

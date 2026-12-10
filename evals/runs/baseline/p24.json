@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "I need more specifics to help effectively. What's your product? What kind of AI are you looking to add? What's the business goal?\n\nCommon AI integrations include:\n- Chatbots/customer service\n- Recommendation engines\n- Predictive analytics\n- Content generation\n- Image/speech recognition\n\nWhat specific problem are you trying to solve with AI?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463754,
+  "id": "20261205174233f17d06fac2234c99",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174233f17d06fac2234c99",
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 31,
+    "total_tokens": 103
+  }
+}

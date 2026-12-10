@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skerry — harbour timetables for the Firth routes</title>
+<meta name="description" content="Live departures and tide-aware timetables for Firth ferry routes. Works on a phone at the harbour, in the rain.">
+<style>
+  /* AFTER — Collestro design pass.
+     World: maritime timetables (see skills/collestro-design/references/tokens.md, World 1).
+     Anti-default fixes vs before.html are itemised in examples/1-landing/FINDINGS.md. */
+  :root{
+    --bg:#f2f5f7; --surface:#ffffff; --surface-2:#e6edf2; --ink:#0c2340; --ink-soft:#4a6076;
+    --line:#b9c9d6; --accent:#0b6e99; --accent-ink:#ffffff; --danger:#b3261e; --ok:#1b6e3d; --focus:#0b6e99;
+    --font-display:"Iowan Old Style","Palatino Linotype",serif;
+    --step-0:clamp(1rem,.95rem + .25vw,1.125rem);
+    --step-1:clamp(1.25rem,1.1rem + .7vw,1.6rem);
+    --step-3:clamp(2.1rem,1.5rem + 3vw,3.4rem);
+    --s4:1rem; --s6:1.5rem; --s8:2rem; --s12:3rem;
+    color-scheme:light dark;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#0a1a26; --surface:#12242f; --surface-2:#1b3242; --ink:#dbe9f2; --ink-soft:#8fb0c4;
+      --line:#2c4a5e; --accent:#5cb3d9; --accent-ink:#0a1a26; --ok:#57b87f; --focus:#5cb3d9; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:var(--step-0)/1.5 system-ui,sans-serif}
+  :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+  .skip{position:absolute;left:-999px;top:0;background:var(--surface);padding:8px 16px}
+  .skip:focus{left:8px;top:8px}
+  header{background:var(--surface);border-bottom:1px solid var(--line);padding:var(--s4) clamp(1rem,4vw,3rem);
+    display:flex;gap:var(--s4);align-items:baseline;flex-wrap:wrap}
+  header .brand{font:700 var(--step-1)/1.2 var(--font-display),serif;letter-spacing:.01em}
+  header .tag{color:var(--ink-soft);font-size:.9rem}
+  .wrap{max-width:56rem;margin:0 auto;padding:var(--s8) clamp(1rem,4vw,3rem)}
+  /* The signature move: the live departures board — the app's actual artifact. */
+  .board{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+  .board h1{font:var(--step-3)/1.15 var(--font-display),serif;margin:0;padding:var(--s8) var(--s6) var(--s4);text-wrap:balance}
+  .board .note{color:var(--ink-soft);padding:0 var(--s6) var(--s6);font-size:.95rem}
+  table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+  caption{position:absolute;left:-999px}
+  th,td{text-align:left;padding:.65rem var(--s6);border-top:1px solid var(--line);font-size:.95rem}
+  th{color:var(--ink-soft);font-weight:600;font-size:.8rem;text-transform:none;border-top:none}
+  td.route{font-weight:600}
+  td.dep{font-variant-numeric:tabular-nums;white-space:nowrap}
+  .status{display:inline-flex;align-items:center;gap:.4rem;font-weight:600}
+  .status::before{content:"";width:.55em;height:.55em;border-radius:50%;background:currentColor}
+  .status.late{color:var(--danger)}
+  .status.ontime{color:var(--ok)}
+  .status.late span,.status.ontime span{color:var(--ink);font-weight:400}
+  aside{margin:var(--s8) 0 0;padding:var(--s4) var(--s6);background:var(--surface-2);border-radius:6px;
+    display:flex;gap:var(--s4);align-items:baseline;flex-wrap:wrap}
+  aside h2{font-size:var(--step-1);font-family:var(--font-display),serif;margin:0;font-weight:600}
+  aside p{margin:0;color:var(--ink-soft);font-size:.95rem}
+  .links{margin-top:var(--s12);display:flex;gap:var(--s4);flex-wrap:wrap}
+  .links a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+  footer{border-top:1px solid var(--line);margin-top:var(--s12);padding:var(--s6) clamp(1rem,4vw,3rem);
+    color:var(--ink-soft);font-size:.9rem;max-width:56rem}
+  @media (max-width:640px){
+    th:nth-child(4),td:nth-child(4){display:none} /* pier column on phones */
+    .board h1{padding:var(--s6) var(--s4) var(--s4)}
+    th,td{padding:.6rem var(--s4)}
+    .status span{display:block;margin-left:.95rem;font-weight:400} /* delay reason stacks under the label */
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .board{animation:board-in 420ms cubic-bezier(.2,.8,.2,1)}
+    @keyframes board-in{from{transform:translateY(4px);opacity:0}to{transform:none;opacity:1}}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#departures">Skip to departures</a>
+<header>
+  <span class="brand">Skerry</span>
+  <span class="tag">Firth routes · updated every 60 seconds</span>
+</header>
+<main>
+  <div class="wrap">
+    <section class="board" aria-labelledby="departures">
+      <h1 id="departures">Departures from harbour mouth</h1>
+      <p class="note">Times include boarding. Gale warning in force until 18:00 — island route subject to cancellation.</p>
+      <table>
+        <caption>Next departures from Harbour Mouth terminal, current time 14:32</caption>
+        <thead>
+          <tr><th scope="col">Depart</th><th scope="col">Route</th><th scope="col">Status</th><th scope="col">Pier</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="dep">14:45</td><td class="route">Harbour Mouth → Kilbrannan</td><td><span class="status ontime">On time <span></span></span></td><td>2</td></tr>
+          <tr><td class="dep">15:10</td><td class="route">Harbour Mouth → Inniscorry</td><td><span class="status late">Late 20 min <span>— swell on the crossing</span></span></td><td>1</td></tr>
+          <tr><td class="dep">15:40</td><td class="route">Harbour Mouth → Kilbrannan</td><td><span class="status ontime">On time <span></span></span></td><td>2</td></tr>
+          <tr><td class="dep">16:05</td><td class="route">Harbour Mouth → Dunmor</td><td><span class="status late">Under review <span>— gale warning</span></span></td><td>3</td></tr>
+          <tr><td class="dep">16:30</td><td class="route">Harbour Mouth → Kilbrannan</td><td><span class="status ontime">On time <span></span></span></td><td>2</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <aside aria-label="Tide information">
+      <h2>Next low water 17:12</h2>
+      <p>2.1 m — vehicle loading on the Causeway route ends 16:40.</p>
+    </aside>
+
+    <nav class="links" aria-label="Timetables">
+      <a href="#">Full timetable (PDF, 84 KB)</a>
+      <a href="#">Fare table</a>
+      <a href="#">Service disruptions</a>
+    </nav>
+  </div>
+</main>
+<footer>
+  Skerry Ferries · Harbour Mouth terminal, open 05:30–22:00 · disruptions line 0800 555 0142
+</footer>
+</body>
+</html>

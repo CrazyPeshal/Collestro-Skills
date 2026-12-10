@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "This diff has several security and implementation issues that must be addressed before merging:\n\n1. **XSS Vulnerability**: Using `dangerouslySetInnerHTML` with raw user input is extremely dangerous. Even with DOMPurify, you're not using it in this code.\n\n2. **Missing DOMPurify Usage**: You added DOMPurify to package.json but aren't using it to sanitize the bio content before rendering.\n\n3. **No Error Handling**: The fetch request has no error handling or loading states.\n\n4. **Missing Dependencies**: The useEffect hook depends on `params.id` but it's not included in the dependency array, which could lead to stale closures.\n\n5. **Missing Cleanup**: The useEffect doesn't return a cleanup function for potential abort controller.\n\nHere's how to fix it:\n\n```diff\n+ import DOMPurify from 'dompurify';\n+\n+ const [bio, setBio] = useState('');\n+ const [loading, setLoading] = useState(true);\n+ const [error, setError] = useState(null);\n+\n+ useEffect(() => {\n+   const controller = new AbortController();\n+   \n+   fetch(`/api/bio/${params.id}`, { signal: controller.signal })\n+     .then(response => {\n+       if (!response.ok) throw new Error('Failed to fetch bio');\n+       return response.text();\n+     })\n+     .then(data => {\n+       setBio(DOMPurify.sanitize(data));\n+       setLoading(false);\n+     })\n+     .catch(err => {\n+       if (err.name !== 'AbortError') {\n+         setError(err);\n+         setLoading(false);\n+       }\n+     });\n+     \n+   return () => controller.abort();\n+ }, [params.id]);\n+\n+ {loading && <div>Loading...</div>}\n+ {error && <div>Error: {error.message}</div>}\n+ {!loading && !error && (\n+   <div className=\"bio\" dangerouslySetInnerHTML={{ __html: bio }} />\n+ )}\n```\n\nKey changes made:\n1. Added DOMPurify import and usage\n2. Added state management for loading and error\n3. Added proper error handling\n4. Added params.id to dependency array\n5. Added cleanup function with AbortController\n6. Added conditional rendering based on state\n\nAlways sanitize user-generated content before rendering it with dangerouslySetInnerHTML.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463653,
+  "id": "2026120517404633a34324868148c1",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026120517404633a34324868148c1",
+  "usage": {
+    "completion_tokens": 483,
+    "prompt_tokens": 106,
+    "total_tokens": 589
+  }
+}

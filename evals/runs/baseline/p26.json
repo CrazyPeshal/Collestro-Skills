@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "In an API context, idempotent means that making multiple identical requests has the same effect as making a single request.\n\nFor example:\n- A GET request to retrieve a resource is idempotent because calling it multiple times doesn't change the state.\n- A DELETE request is idempotent because deleting a resource that's already deleted leaves it in the same deleted state.\n\nNon-idempotent operations include POST requests, which typically create new resources each time they're called.\n\nIdempotency is crucial for reliable API design, especially in unreliable networks where requests might be retried automatically.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463757,
+  "id": "20261205174236516c42961479405c",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174236516c42961479405c",
+  "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 38,
+    "total_tokens": 156
+  }
+}

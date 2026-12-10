@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "SKILLS: collestro-debug\n\nI'll help you debug this intermittent connection issue with your Stripe sync job. Let's follow a systematic approach.\n\n## 1. Reproduce\n\nSince this is an intermittent issue (1 in 5 runs), we need to gather more data about when and how it occurs.\n\n**Questions to gather evidence:**\n- What time of day does it fail most often?\n- Is there a pattern in the data being synced when it fails?\n- Does it always fail at the same point in the sync process?\n- Are there other system processes running at the same time?\n\n## 2. Collect evidence\n\nBefore making any changes, let's gather:\n\n1. **Full logs** - Even if nothing appears right before the error, check timestamps around the failure\n2. **Network metrics** - Check for packet loss, latency spikes, or connection timeouts\n3. **Resource usage** - CPU, memory, disk I/O during the sync\n4. **Recent changes** - Any updates to Node version, dependencies, or infrastructure\n5. **Stripe API status** - Check if Stripe was having issues during the failures\n\n## 3. Form hypotheses\n\nHere are likely causes for \"Connection reset by peer\" in this context:\n\n1. **Resource exhaustion** - Memory leak causing the Node process to crash\n2. **Network timeout** - The 5k invoices take too long, hitting a timeout\n3. **Backpressure** - Postgres can't keep up with writes, causing buffer issues\n4. **Rate limiting** - Hitting Stripe's API rate limits\n5. **DNS resolution** - Intermittent DNS lookup failures\n6. **Connection pool exhaustion** - Too many concurrent connections\n\n## 4. Design experiments\n\nLet's start with the cheapest experiments to distinguish these hypotheses:\n\n1. **Add detailed logging** around connection points and error handling\n2. **Monitor resource usage** during sync runs\n3. **Test with smaller batches** to see if it's related to volume\n4. **Check connection configuration** - timeouts, retries, pool settings\n\n## 5. Next steps\n\nWould you be able to share:\n1. The code that handles the Stripe API connections\n2. Your database connection configuration\n3. Any logging around the failure point\n4. The exact error stack trace if available\n\nWith this information, we can design more targeted experiments to identify the root cause.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796468479,
+  "id": "2026120519011407f3e9cc6c4f4b59",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "2026120519011407f3e9cc6c4f4b59",
+  "usage": {
+    "completion_tokens": 496,
+    "prompt_tokens": 4705,
+    "total_tokens": 5201
+  }
+}

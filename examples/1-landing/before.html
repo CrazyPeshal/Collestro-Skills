@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skerry — Ferry Timetables</title>
+<style>
+  /* BEFORE: the generic AI landing. Kept in its own idiom on purpose —
+     every fingerprint below is documented in examples/1-landing/FINDINGS.md */
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Inter,sans-serif;color:#111;background:#fff;line-height:1.6}
+  .gradient{background:linear-gradient(135deg,#7C3AED,#2563EB);color:#fff;padding:96px 24px;text-align:center}
+  .gradient h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:800;margin-bottom:16px}
+  .gradient p{font-size:1.2rem;opacity:.92;max-width:600px;margin:0 auto 32px}
+  .cta{background:#fff;color:#7C3AED;padding:14px 36px;border-radius:999px;font-weight:700;text-decoration:none;display:inline-block;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+  .eyebrow{font-size:.75rem;letter-spacing:.25em;text-transform:uppercase;color:#7C3AED;font-weight:700;text-align:center;margin-bottom:8px}
+  section{padding:72px 24px;text-align:center}
+  h2{font-size:clamp(1.6rem,4vw,2.2rem);font-weight:700;margin-bottom:8px}
+  .sub{color:#555;max-width:520px;margin:0 auto 48px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1080px;margin:0 auto}
+  .card{background:#fff;border:1px solid #eee;border-radius:16px;padding:32px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+  .card .icon{width:56px;height:56px;border-radius:50%;background:#f3e8ff;display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px}
+  .card h3{font-weight:700;margin-bottom:8px}
+  .card p{color:#555;font-size:.95rem}
+  .quote{background:#faf5ff;padding:64px 24px;text-align:center}
+  .quote figure{max-width:640px;margin:0 auto}
+  .quote blockquote{font-size:1.15rem;font-style:italic;color:#333}
+  .quote figcaption{margin-top:12px;color:#777;font-size:.9rem}
+  .slab{background:linear-gradient(135deg,#7C3AED,#2563EB);color:#fff;padding:64px 24px;text-align:center}
+  .slab h2{margin-bottom:24px}
+  .slab .cta2{background:#fff;color:#7C3AED;padding:12px 32px;border-radius:999px;font-weight:700;text-decoration:none;display:inline-block}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:720px;margin:40px auto 0}
+  .stat b{font-size:2rem;color:#7C3AED;display:block}
+  .stat span{color:#666;font-size:.9rem}
+  footer{padding:32px;text-align:center;color:#888;font-size:.85rem;border-top:1px solid #eee}
+  @media(max-width:800px){.cards,.stats{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <header class="gradient">
+    <h1>🚢 Seamless Ferry Timetables</h1>
+    <p>Say goodbye to confusing schedules. Everything you need to plan the perfect crossing, in one powerful app.</p>
+    <a class="cta" href="#">Get Started Free</a>
+  </header>
+
+  <section>
+    <div class="eyebrow">· Features ·</div>
+    <h2>Why Choose Skerry?</h2>
+    <p class="sub">Unlock the full potential of your journeys with our revolutionary platform.</p>
+    <div class="cards">
+      <div class="card"><div class="icon">⚡</div><h3>Lightning Fast</h3><p>Real-time schedule updates delivered instantly to your device, wherever you are.</p></div>
+      <div class="card"><div class="icon">🔒</div><h3>Secure &amp; Reliable</h3><p>Enterprise-grade security keeps your travel plans safe and your data protected.</p></div>
+      <div class="card"><div class="icon">📱</div><h3>Works Everywhere</h3><p>A beautiful responsive experience on every device, from desktop to mobile.</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>10,000+</b><span>Happy Users</span></div>
+      <div class="stat"><b>99.9%</b><span>Uptime</span></div>
+      <div class="stat"><b>3x</b><span>Faster Planning</span></div>
+    </div>
+  </section>
+
+  <section class="quote">
+    <figure>
+      <blockquote>"This app transformed how I plan my crossings. Absolutely game-changing!"</blockquote>
+      <figcaption>— Sarah M., Frequent Traveler</figcaption>
+    </figure>
+  </section>
+
+  <section class="slab">
+    <h2>Ready to Get Started?</h2>
+    <a class="cta2" href="#">Start Your Journey Today</a>
+  </section>
+</main>
+<footer>© 2026 Skerry. All rights reserved. Made with ❤️</footer>
+</body>
+</html>

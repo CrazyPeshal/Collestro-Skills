@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "You're experiencing performance issues due to expensive operations during composition. Here's how to fix it:\n\n1. **Move SpannableString creation out of composition**:\n```kotlin\n// Before (expensive during composition)\n@Composable\nfun MessageItem(message: Message) {\n    val spannable = remember(message.text) {\n        buildSpannableString(message.text) // Expensive operation\n    }\n    Text(text = spannable)\n}\n\n// After (create once, cache)\nclass MessageViewModel : ViewModel() {\n    fun getProcessedMessages(messages: List<Message>): List<Message> {\n        return messages.map { message ->\n            message.copy(text = buildSpannableString(message.text))\n        }\n    }\n}\n```\n\n2. **Use LazyColumn with proper keys**:\n```kotlin\n@Composable\nfun ChatScreen(messages: List<Message>) {\n    LazyColumn(\n        reverseLayout = true,\n        contentPadding = PaddingValues(vertical = 8.dp)\n    ) {\n        items(\n            items = messages,\n            key = { it.id } // Important for stable IDs\n        ) { message ->\n            MessageItem(message = message)\n        }\n    }\n}\n```\n\n3. **Optimize SpannableString creation**:\n```kotlin\nfun buildSpannableString(text: String): SpannableString {\n    return SpannableString(text).apply {\n        // Your span logic here\n    }\n}\n```\n\n4. **Consider memoization**:\n```kotlin\n@Composable\nfun MessageItem(message: Message) {\n    val text by remember(message.text) {\n        derivedStateOf { message.text }\n    }\n    Text(text = text)\n}\n```\n\n5. **For very long histories, implement pagination**:\n```kotlin\n@Composable\nfun ChatScreen(viewModel: ChatViewModel) {\n    val messages by viewModel.messages.collectAsState()\n    val loadMore by viewModel.loadMore.collectAsState()\n    \n    LazyColumn {\n        items(messages) { message ->\n            MessageItem(message)\n        }\n        \n        item {\n            if (loadMore) {\n                LoadingIndicator()\n            }\n        }\n    }\n}\n```\n\nKey fixes:\n- Move expensive operations out of composition\n- Use proper keys in LazyColumn\n- Consider pagination for very long histories\n- Memoize expensive state calculations\n\nThese changes should eliminate the frame drops by reducing the work done during composition.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463742,
+  "id": "202612051742163a17ef704d3e44b1",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612051742163a17ef704d3e44b1",
+  "usage": {
+    "completion_tokens": 482,
+    "prompt_tokens": 72,
+    "total_tokens": 554
+  }
+}

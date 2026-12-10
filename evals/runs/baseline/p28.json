@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "```json\n{\n  \"a\": 1,\n  \"b\": [\n    2,\n    3\n  ],\n  \"c\": {\n    \"d\": \"e\"\n  }\n}\n```",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463761,
+  "id": "20261205174241265ccf89caf144d5",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174241265ccf89caf144d5",
+  "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 47,
+    "total_tokens": 90
+  }
+}

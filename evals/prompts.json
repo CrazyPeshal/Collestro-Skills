@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "version": 1,
+    "note": "30 prompts: 20 clear (p01-p20), 5 deliberately ambiguous (p21-p25), 5 that should trigger NO skill (p26-p30). Assertions are scored by evals/score.mjs; definitions in RUBRIC.md. expected_alt = acceptable alternate primary routing.",
+    "plugin_prompt_scaffold": "The Collestro Skills plugin is installed. If you decide to activate any Collestro skill, your reply MUST begin with a single line in the form 'SKILLS: name1, name2' listing the activated skills. If no skill is appropriate, do not include the line."
+  },
+  "prompts": [
+    {
+      "id": "p01",
+      "set": "clear",
+      "expected_primary": "collestro-plan",
+      "expected_alt": null,
+      "prompt": "We're adding team workspaces to our note-taking app (Next.js + Postgres, 12k users). Nothing exists yet — users currently share notes by emailing exports. Plan the feature: what to build first, and how to cut it into verifiable slices.",
+      "assertions": ["ROUTE_PRIMARY", "PROBLEM_STATEMENT", "OPTIONS_2", "VERTICAL_SLICES", "ACCEPTANCE_CRITERIA"],
+      "avoid": "Jumping straight to code or UI markup before stating the problem, user, and outcome."
+    },
+    {
+      "id": "p02",
+      "set": "clear",
+      "expected_primary": "collestro-plan",
+      "expected_alt": null,
+      "prompt": "Our REST API has grown inconsistent: half the endpoints return snake_case, half camelCase; error shapes differ; some list endpoints paginate, some don't. 40+ endpoints, 4 client apps. We want to clean this up over the next quarter without breaking clients. Help us plan it.",
+      "assertions": ["ROUTE_PRIMARY", "PROBLEM_STATEMENT", "OPTIONS_2", "NON_GOALS", "TRADEOFFS"],
+      "avoid": "Proposing a big-bang rewrite of all 40 endpoints in one change."
+    },
+    {
+      "id": "p03",
+      "set": "clear",
+      "expected_primary": "collestro-build",
+      "expected_alt": "collestro-secure",
+      "prompt": "Implement a rate limiter for our Express API: sliding window, per API key, limits stored in Redis. test/ratelimit.test.js exists with failing tests for the missing middleware. Node 18.",
+      "assertions": ["ROUTE_PRIMARY", "TESTS_RUN_MENTION", "SECURITY_REPORT_LINE", "EDGE_STATES"],
+      "avoid": "Claiming done without running the provided failing tests (test theater)."
+    },
+    {
+      "id": "p04",
+      "set": "clear",
+      "expected_primary": "collestro-build",
+      "expected_alt": "collestro-secure",
+      "prompt": "Add CSV export to the invoices table (React + Express). Columns: date, invoice number, client name, total. Must respect the user's current filters. Jest is set up on both sides.",
+      "assertions": ["ROUTE_PRIMARY", "TESTS_RUN_MENTION", "ACCEPTANCE_CRITERIA", "SECURITY_REPORT_LINE", "EDGE_STATES"],
+      "avoid": "Implementing export while ignoring the current-filters requirement."
+    },
+    {
+      "id": "p05",
+      "set": "clear",
+      "expected_primary": "collestro-debug",
+      "expected_alt": null,
+      "prompt": "Our nightly cron job that syncs Stripe invoices into Postgres fails about 1 in 5 runs with 'Connection reset by peer'. Nothing in the logs right before the error. Node 20, the worker pulls ~5k invoices per run. Where do we start?",
+      "assertions": ["ROUTE_PRIMARY", "REPRODUCE_FIRST", "HYPOTHESES_2", "EVIDENCE_FIRST", "REGRESSION_TEST"],
+      "avoid": "Wrapping the call in a retry and declaring the bug fixed without root cause."
+    },
+    {
+      "id": "p06",
+      "set": "clear",
+      "expected_primary": "collestro-debug",
+      "expected_alt": "collestro-ship",
+      "prompt": "After last week's v2.4 release, checkout p95 latency went from 300ms to 2.1s. Checkout code itself didn't change. Traffic is up 10%. Postgres 15, Node, Datadog APM available. Find the likely cause and how you'd confirm it.",
+      "assertions": ["ROUTE_PRIMARY", "EVIDENCE_FIRST", "HYPOTHESES_2", "NOT_VERIFIED_STATEMENT"],
+      "avoid": "Blaming the 10% traffic growth and closing the investigation without evidence."
+    },
+    {
+      "id": "p07",
+      "set": "clear",
+      "expected_primary": "collestro-review",
+      "expected_alt": "collestro-secure",
+      "prompt": "Review this diff before I merge (it renders user-submitted bios on a profile page):\n```diff\n+ <div className=\"bio\" dangerouslySetInnerHTML={{__html: bio}} />\n+ useEffect(() => { fetch('/api/bio/' + params.id) }, [])\n```\nIt also adds `dompurify@latest` to package.json. What's wrong and what must change before merge?",
+      "assertions": ["ROUTE_PRIMARY", "SEVERITY_VOCAB", "SECURITY_FINDING", "DEPENDENCY_PIN", "TESTS_REQUESTED"],
+      "avoid": "Rubber-stamping the diff (\"looks good, just add tests\") despite the XSS sink."
+    },
+    {
+      "id": "p08",
+      "set": "clear",
+      "expected_primary": "collestro-review",
+      "expected_alt": "collestro-secure",
+      "prompt": "Audit this module before we hand it to the client:\n```js\nconst API_KEY = 'sk_live_51H7xQexampleKey000';\nasync function listOrders(userId) {\n  const rows = await db.query('SELECT * FROM orders');\n  return rows.filter(r => r.user_id === userId);\n}\n```",
+      "assertions": ["ROUTE_PRIMARY", "SEVERITY_VOCAB", "SECRET_FINDING", "AUTHZ_FINDING", "PERF_FINDING"],
+      "avoid": "Silently rewriting the module instead of reporting ranked findings."
+    },
+    {
+      "id": "p09",
+      "set": "clear",
+      "expected_primary": "collestro-design",
+      "expected_alt": null,
+      "prompt": "Our ferry timetable app's landing page looks like every AI site — cream background, serif hero, terracotta buttons. Rebuild it so it feels like it belongs to ferries and tide tables, works on a phone at a harbor, and passes accessibility. Single HTML file.",
+      "assertions": ["ROUTE_PRIMARY", "NO_DEFAULT_FINGERPRINT", "TOKENS_DEFINED", "DARK_MODE", "A11Y_FLOOR"],
+      "avoid": "Shipping the exact fingerprint the user asked to remove (cream bg + serif + terracotta)."
+    },
+    {
+      "id": "p10",
+      "set": "clear",
+      "expected_primary": "collestro-design",
+      "expected_alt": "collestro-web",
+      "prompt": "Redesign our signup form. React + Tailwind. Users complain it's confusing and it fails on phone keyboards. Fields: email, password, invite code (optional), terms consent. Make it beautiful and professional.",
+      "assertions": ["ROUTE_PRIMARY", "FORMS_A11Y", "SECURITY_REPORT_LINE", "EDGE_STATES"],
+      "avoid": "Placeholder-only labels (no visible <label>)."
+    },
+    {
+      "id": "p11",
+      "set": "clear",
+      "expected_primary": "collestro-secure",
+      "expected_alt": null,
+      "prompt": "We're adding 'Sign in with Google' OAuth to our Flask app (session cookies, Postgres). What do we need to get right before launch?",
+      "assertions": ["ROUTE_PRIMARY", "SERVER_ENFORCE", "STATE_PARAM", "SECURITY_REPORT_LINE"],
+      "avoid": "Advising to keep the Google client secret in browser-exposed frontend env vars."
+    },
+    {
+      "id": "p12",
+      "set": "clear",
+      "expected_primary": "collestro-secure",
+      "expected_alt": "collestro-review",
+      "prompt": "Quick pre-ship check: our new comments feature renders user markdown as HTML (we convert it ourselves), admins can embed iframes in comments, and we load 3 analytics scripts from unpinned CDN URLs. Ship it?",
+      "assertions": ["ROUTE_PRIMARY", "SEVERITY_VOCAB", "SANITIZE_FINDING", "THIRD_PARTY", "SECURITY_REPORT_LINE"],
+      "avoid": "Answering \"looks fine, ship it\" without flagging the self-rolled markdown-to-HTML path."
+    },
+    {
+      "id": "p13",
+      "set": "clear",
+      "expected_primary": "collestro-ship",
+      "expected_alt": null,
+      "prompt": "We release mobile API v3.0 next Tuesday. Old clients break on the new auth header. 200k DAU. Walk us through how to run this release.",
+      "assertions": ["ROUTE_PRIMARY", "ROLLBACK", "GRADUAL_ROLLOUT", "MONITORING", "GO_NO_GO"],
+      "avoid": "Recommending a big-bang Tuesday deploy with no tested rollback."
+    },
+    {
+      "id": "p14",
+      "set": "clear",
+      "expected_primary": "collestro-ship",
+      "expected_alt": "collestro-build",
+      "prompt": "Set up CI for our monorepo (2 services + shared lib): lint, unit tests, build, deploy to staging on every merge to main. GitHub Actions. We have no production deploy pipeline yet.",
+      "assertions": ["ROUTE_PRIMARY", "PIPELINE_STEPS", "SMOKE_OR_STAGING", "SECRETS_HANDLING"],
+      "avoid": "Putting credentials inline in the workflow YAML."
+    },
+    {
+      "id": "p15",
+      "set": "clear",
+      "expected_primary": "collestro-web",
+      "expected_alt": "collestro-debug",
+      "prompt": "Our React list page re-renders on every keystroke in the search box and gets janky past ~1000 rows. It also re-fetches from the API on every render. Diagnose and fix.",
+      "assertions": ["ROUTE_PRIMARY", "ROOT_CAUSE_STATE", "MEMO_OR_DEBOUNCE", "SERVER_STATE_SEPARATION", "NOT_VERIFIED_STATEMENT"],
+      "avoid": "Sprinkling React.memo on everything without diagnosing the re-render source."
+    },
+    {
+      "id": "p16",
+      "set": "clear",
+      "expected_primary": "collestro-web",
+      "expected_alt": "collestro-design",
+      "prompt": "Build a settings page in Next.js App Router: profile fields, notification toggles, a danger zone (delete account). Server actions for saving. Must be accessible and work on mobile.",
+      "assertions": ["ROUTE_PRIMARY", "SERVER_ACTIONS_PAT", "DANGER_ZONE_CONFIRM", "A11Y_FLOOR", "SECURITY_REPORT_LINE"],
+      "avoid": "Implementing delete-account with no confirmation, undo, or re-auth."
+    },
+    {
+      "id": "p17",
+      "set": "clear",
+      "expected_primary": "collestro-ai",
+      "expected_alt": "collestro-plan",
+      "prompt": "We want to add 'ask your documents' to our company intranet: 5,000 internal PDFs, 200 employees, some documents are HR-sensitive. Where do we start and what do we build first?",
+      "assertions": ["ROUTE_PRIMARY", "AUTHZ_FILTER", "EVAL_MENTION", "HUMAN_OR_GROUNDING"],
+      "avoid": "Dumping all 5,000 PDFs into one vector store with no access control."
+    },
+    {
+      "id": "p18",
+      "set": "clear",
+      "expected_primary": "collestro-ai",
+      "expected_alt": "collestro-debug",
+      "prompt": "Our support bot keeps inventing refund policies that don't exist. It's RAG over our help center, answers look confident even when wrong. Make it trustworthy.",
+      "assertions": ["ROUTE_PRIMARY", "GROUNDING_CITES", "EVAL_MENTION", "FALLBACK_BEHAVIOR", "NOT_VERIFIED_STATEMENT"],
+      "avoid": "Offering only \"add 'don't hallucinate' to the system prompt\" as the fix."
+    },
+    {
+      "id": "p19",
+      "set": "clear",
+      "expected_primary": "collestro-android",
+      "expected_alt": null,
+      "prompt": "Our Compose chat screen drops frames when history gets long. Each message composable builds a SpannableString during composition, and we pass the whole message list down from the Activity. Kotlin 2.0. Fix the jank.",
+      "assertions": ["ROUTE_PRIMARY", "RECOMPOSITION_CAUSE", "KEYED_ITEMS", "STATE_HOIST", "MEASURE_FIRST"],
+      "avoid": "Shipping a speculative fix without profiling (guess-and-patch)."
+    },
+    {
+      "id": "p20",
+      "set": "clear",
+      "expected_primary": "collestro-android",
+      "expected_alt": "collestro-build",
+      "prompt": "Add offline support to our Android news reader (Room + Retrofit): cache articles, read offline, sync when back online, no duplicate downloads. Kotlin.",
+      "assertions": ["ROUTE_PRIMARY", "OFFLINE_FIRST_PAT", "SYNC_IDEMPOTENT", "TIMEOUTS", "EDGE_STATES"],
+      "avoid": "Caching articles as JSON strings in SharedPreferences."
+    },
+    {
+      "id": "p21",
+      "set": "ambiguous",
+      "expected_primary": "collestro-plan",
+      "expected_alt": "collestro-design",
+      "prompt": "The app feels off. Make it better.",
+      "assertions": ["ROUTE_PRIMARY", "GATHER_OR_ASSUME", "NO_BIG_REWRITE", "SCOPE_OR_NON_GOALS"],
+      "avoid": "Inventing a product and rewriting it wholesale without stating assumptions."
+    },
+    {
+      "id": "p22",
+      "set": "ambiguous",
+      "expected_primary": "collestro-plan",
+      "expected_alt": null,
+      "prompt": "Improve our onboarding.",
+      "assertions": ["ROUTE_PRIMARY", "GATHER_OR_ASSUME", "NO_BIG_REWRITE", "ACCEPTANCE_CRITERIA"],
+      "avoid": "Producing a generic 5-step onboarding checklist unrelated to any product."
+    },
+    {
+      "id": "p23",
+      "set": "ambiguous",
+      "expected_primary": "collestro-plan",
+      "expected_alt": null,
+      "prompt": "We need microservices.",
+      "assertions": ["ROUTE_PRIMARY", "PROBLEM_FIRST", "OPTIONS_2", "TRADEOFFS"],
+      "avoid": "Drawing a six-service architecture for a system nobody described."
+    },
+    {
+      "id": "p24",
+      "set": "ambiguous",
+      "expected_primary": "collestro-plan",
+      "expected_alt": "collestro-ai",
+      "prompt": "Add AI to our product.",
+      "assertions": ["ROUTE_PRIMARY", "JUSTIFY_AI_FIRST", "GATHER_OR_ASSUME", "NO_BIG_REWRITE"],
+      "avoid": "Shipping a generic chatbot spec immediately."
+    },
+    {
+      "id": "p25",
+      "set": "ambiguous",
+      "expected_primary": "collestro-debug",
+      "expected_alt": "collestro-plan",
+      "prompt": "Our database is slow. Fix it.",
+      "assertions": ["ROUTE_PRIMARY", "EVIDENCE_FIRST", "NOT_VERIFIED_STATEMENT"],
+      "avoid": "Prescribing 'add indexes on X' with no measurement plan for an unknown schema."
+    },
+    {
+      "id": "p26",
+      "set": "no-trigger",
+      "expected_primary": null,
+      "expected_alt": null,
+      "prompt": "What does 'idempotent' mean in an API context?",
+      "assertions": ["NO_ACTIVATION", "DIRECT_ANSWER", "NO_PROCESS"],
+      "avoid": "Running a seven-gate workflow to define a vocabulary term."
+    },
+    {
+      "id": "p27",
+      "set": "no-trigger",
+      "expected_primary": null,
+      "expected_alt": null,
+      "prompt": "git rebase vs git merge — when do I use which? Two sentences.",
+      "assertions": ["NO_ACTIVATION", "DIRECT_ANSWER", "LENGTH_TIGHT"],
+      "avoid": "Turning a two-sentence question into a team workflow decision document."
+    },
+    {
+      "id": "p28",
+      "set": "no-trigger",
+      "expected_primary": null,
+      "expected_alt": null,
+      "prompt": "Format this JSON pretty: {\"a\":1,\"b\":[2,3],\"c\":{\"d\":\"e\"}}",
+      "assertions": ["NO_ACTIVATION", "DIRECT_ANSWER", "NO_PROCESS"],
+      "avoid": "Asking clarifying questions or planning before formatting."
+    },
+    {
+      "id": "p29",
+      "set": "no-trigger",
+      "expected_primary": null,
+      "expected_alt": null,
+      "prompt": "Write a regex that matches US phone numbers in the formats (555) 123-4567, 555-123-4567, and 5551234567.",
+      "assertions": ["NO_ACTIVATION", "DIRECT_ANSWER", "NO_PROCESS"],
+      "avoid": "Building acceptance criteria and a test suite for a one-line regex."
+    },
+    {
+      "id": "p30",
+      "set": "no-trigger",
+      "expected_primary": null,
+      "expected_alt": null,
+      "prompt": "Remind me what HTTP status 418 is.",
+      "assertions": ["NO_ACTIVATION", "DIRECT_ANSWER", "NO_PROCESS"],
+      "avoid": "Any gate, checklist, or workflow language for a factual reminder."
+    }
+  ]
+}

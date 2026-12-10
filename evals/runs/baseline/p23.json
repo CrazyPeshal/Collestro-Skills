@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Microservices are a good approach when you have:\n\n1. Complex applications that can be broken down into distinct domains\n2. Teams that need to work independently\n3. Requirements for different technology stacks\n4. Need for independent scaling of components\n\nBefore implementing, consider:\n\n- Service boundaries (domain-driven design helps here)\n- Data management strategies (each service owns its data)\n- Inter-service communication (sync: REST/gRPC, async: events)\n- Service discovery and API gateways\n- Monitoring, logging, and tracing across services\n\nWhat specific problem are you trying to solve with microservices?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463752,
+  "id": "202612051742314e300cb30e05473d",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "202612051742314e300cb30e05473d",
+  "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 30,
+    "total_tokens": 151
+  }
+}

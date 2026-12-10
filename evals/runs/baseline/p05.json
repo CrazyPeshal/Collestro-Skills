@@ -1,0 +1,22 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Start by checking these areas:\n\n1. **Network stability**: Verify your connection to Stripe's API. Add monitoring for network latency and packet loss between your server and Stripe's endpoints.\n\n2. **Connection pooling**: If using a connection pool, ensure it's properly configured for 5k records. Try increasing the pool size or adding retry logic with exponential backoff.\n\n3. **Resource limits**: Check if the process is hitting memory/CPU limits during these runs. Monitor system resources during successful vs failed runs.\n\n4. **Timeout settings**: Increase timeout values for both the HTTP request to Stripe and the database connection. A 5k record sync might take longer than expected.\n\n5. **Error handling**: Implement better logging around the connection points. Add try/catch blocks with detailed error logging before the connection is established.\n\n6. **Load testing**: Run a manual sync of 5k invoices during off-peak hours to see if the issue is load-related.\n\n7. **Health checks**: Add health check endpoints for both the Stripe API and database connections before starting the sync job.\n\nWhat does your current connection setup look like?",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796463637,
+  "id": "20261205174035a5368215d0cf488e",
+  "model": "glm-4-plus",
+  "object": "chat.completion",
+  "request_id": "20261205174035a5368215d0cf488e",
+  "usage": {
+    "completion_tokens": 227,
+    "prompt_tokens": 80,
+    "total_tokens": 307
+  }
+}
