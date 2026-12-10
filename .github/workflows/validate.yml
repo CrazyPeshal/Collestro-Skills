@@ -11,7 +11,18 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # Raw clone instead of actions/checkout: this repository uses the SHA-256
+      # object format, and GitHub does not serve fetch-by-SHA for it, which
+      # breaks actions/checkout's pinned-SHA fetch. `git clone` negotiates the
+      # hash automatically and needs no action at all.
+      - name: Check out the code under test
+        run: |
+          git clone --depth 1 "https://github.com/${{ github.repository }}.git" .
+          # Pull-request events must test the merge commit, not main:
+          if [ -n "${{ github.event.pull_request.number }}" ]; then
+            git fetch --depth 1 origin "+refs/pull/${{ github.event.pull_request.number }}/merge:pr-merge"
+            git checkout -q pr-merge
+          fi
 
       - uses: actions/setup-node@v4
         with:
