@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions about using the pack
+    url: https://github.com/CrazyPeshal/Collestro-Skills/discussions
+    about: Usage questions and ideas go here; issues are for evidence-backed bugs and proposals.

@@ -1,0 +1,23 @@
+* text=auto eol=lf
+
+# Markdown and repo scripts
+*.md text
+*.mjs text
+*.js text
+*.json text
+*.yml text
+*.yaml text
+*.html text
+*.svg text
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.ico binary
+
+# Generated brand assets — keep out of language stats
+assets/*.svg linguist-generated
+assets/*.png linguist-generated
+icons/*.png linguist-generated
+docs/before-after.png -linguist-diffable
+examples/1-landing/screenshots/*.png -linguist-diffable

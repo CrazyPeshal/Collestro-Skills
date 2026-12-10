@@ -1,0 +1,8 @@
+version: 2
+updates:
+  # The repo ships no npm package; the only versioned dependencies are the
+  # GitHub Actions used by .github/workflows/validate.yml.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

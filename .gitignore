@@ -1,0 +1,24 @@
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Node — the repo is dependency-free; this only guards local tooling (sharp, etc.)
+node_modules/
+
+# Local env and logs — secrets never belong here (see SECURITY.md)
+.env
+.env.*
+*.log
+
+# Eval scratch — raw outputs under evals/runs/ are committed on purpose;
+# local reruns write scratch dirs that stay out of git
+evals/runs/_scratch/
+tmp/
+.cache/

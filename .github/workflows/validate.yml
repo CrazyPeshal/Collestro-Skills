@@ -1,0 +1,43 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Skill pack structure (SKILL.md frontmatter, line limits, placeholders, plugin links, manifest, brand assets)
+        run: node scripts/validate.mjs
+
+      - name: README + docs links work (relative targets, anchors, external best-effort)
+        run: node scripts/check-links.mjs
+
+      - name: No secrets or real-looking credentials anywhere
+        run: |
+          # evals/ contains deliberately synthetic fixtures (marked "exampleKey") — excluded by name.
+          ! grep -rniE "sk_live|sk-[a-z0-9]{20,}|AKIA[0-9A-Z]{8,}|-----BEGIN (RSA|EC|OPENSSH|PGP) PRIVATE|Bearer [A-Za-z0-9_.]{20,}" \
+            skills/ examples/ scripts/ README.md assets/ docs/ evals/ \
+            | grep -v "exampleKey"
+
+      - name: Example files make no external requests
+        run: |
+          ! grep -rniE "https?://" examples/*/before.html examples/*/after.html \
+            | grep -v "^.*://localhost" | grep -vE "evil\.example|cdn\.example"
+
+      - name: Repo scripts and eval harness are runnable (syntax only — no API calls in CI)
+        run: |
+          node --check scripts/validate.mjs
+          node --check scripts/check-links.mjs
+          node --check evals/run.mjs
+          node --check evals/score.mjs
