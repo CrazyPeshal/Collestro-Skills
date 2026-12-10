@@ -26,9 +26,12 @@ jobs:
       - name: No secrets or real-looking credentials anywhere
         run: |
           # evals/ contains deliberately synthetic fixtures (marked "exampleKey") — excluded by name.
+          # skills/ security teaching content uses fake keys; known-synthetic lines are
+          # allowlisted in scripts/secrets-allowlist.txt (see the rules in that file).
           ! grep -rniE "sk_live|sk-[a-z0-9]{20,}|AKIA[0-9A-Z]{8,}|-----BEGIN (RSA|EC|OPENSSH|PGP) PRIVATE|Bearer [A-Za-z0-9_.]{20,}" \
             skills/ examples/ scripts/ README.md assets/ docs/ evals/ \
-            | grep -v "exampleKey"
+            | grep -v "exampleKey" \
+            | grep -vF -f scripts/secrets-allowlist.txt
 
       - name: Example files make no external requests
         run: |
