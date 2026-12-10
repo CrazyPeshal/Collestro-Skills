@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="700" viewBox="0 0 1160 700" role="img" aria-label="Collestro-Skills">
+<title>How Collestro works: request, routed by the meta-skill to specialists backed by depth libraries, delivered through quality gates with evidence</title>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#111111"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#E11D48"/>
+    </marker>
+  </defs>
+  <rect width="1160" height="700" fill="#FFFFFF"/>
+  <rect width="1160" height="10" fill="#E11D48"/>
+  <text x="60" y="64" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="30" font-weight="900" fill="#111111" text-anchor="start">How Collestro works</text>
+  <text x="60" y="92" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="500" fill="#444444" text-anchor="start">One router, four specialists on average, every claim backed by evidence.</text>
+
+  <!-- row 1 -->
+  <rect x="60" y="120" width="240" height="210" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+  <text x="80" y="158" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#E11D48" text-anchor="start">1 · Task</text>
+  <text x="80" y="194" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111" text-anchor="start">A feature, a fix,</text>
+  <text x="80" y="220" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="600" fill="#111111" text-anchor="start">a review, a bug.</text>
+  <text x="80" y="260" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">Vague requests hit</text>
+  <text x="80" y="282" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">the definition gate.</text>
+  <line x1="306" y1="225.0" x2="344" y2="225.0" stroke="#111111" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="350" y="120" width="240" height="210" fill="#FFFFFF" stroke="#E11D48" stroke-width="4"/>
+  <text x="370" y="158" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#E11D48" text-anchor="start">2 · Route</text>
+  <text x="370" y="194" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800" fill="#111111" text-anchor="start">collestro-skills</text>
+  <text x="370" y="220" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">(meta-skill)</text>
+  <text x="370" y="260" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">Picks 3–5 of the 11</text>
+  <text x="370" y="282" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">specialists — never all.</text>
+  <line x1="596" y1="225.0" x2="634" y2="225.0" stroke="#E11D48" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="640" y="120" width="240" height="210" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+  <text x="660" y="158" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#E11D48" text-anchor="start">3 · Execute</text>
+  <text x="660" y="194" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#111111" text-anchor="start">plan · build · debug</text>
+  <text x="660" y="220" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#111111" text-anchor="start">review · design · secure</text>
+  <text x="660" y="246" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#111111" text-anchor="start">ship · web · ai · android</text>
+  <text x="660" y="282" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">Each backed by its</text>
+  <text x="660" y="304" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">depth library (below).</text>
+  <line x1="886" y1="225.0" x2="924" y2="225.0" stroke="#111111" stroke-width="3" marker-end="url(#arr)"/>
+
+  <rect x="930" y="120" width="170" height="210" fill="#FFFFFF" stroke="#E11D48" stroke-width="4"/>
+  <text x="948" y="158" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#E11D48" text-anchor="start">4 · Deliver</text>
+  <text x="948" y="194" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#111111" text-anchor="start">7 quality gates;</text>
+  <text x="948" y="220" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="600" fill="#111111" text-anchor="start">Security Gate S1–S7</text>
+  <text x="948" y="260" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">SECURITY: report line,</text>
+  <text x="948" y="282" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="400" fill="#444444" text-anchor="start">pass/fail/N-A + evidence.</text>
+
+  <!-- row 2: depth libraries + eval loop -->
+  <line x1="760.0" y1="336" x2="760.0" y2="424" stroke="#111111" stroke-width="3" marker-end="url(#arr)"/>
+  <rect x="340" y="430" width="540" height="160" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+  <text x="360" y="466" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#E11D48" text-anchor="start">Depth libraries · 193 files</text>
+  <text x="360" y="498" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#111111" text-anchor="start">laws · rules · workflows · checklists</text>
+  <text x="360" y="524" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="16" font-weight="600" fill="#111111" text-anchor="start">templates · examples · faq · sources</text>
+  <text x="360" y="560" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#444444" text-anchor="start">Loaded only when a skill points at them.</text>
+
+  <line x1="965" y1="336" x2="965" y2="424" stroke="#111111" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#arr)"/>
+  <text x="965" y="460" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="17" font-weight="800" fill="#E11D48" text-anchor="start">evals/</text>
+  <text x="965" y="488" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#444444" text-anchor="start">30 prompts measure</text>
+  <text x="965" y="510" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="14" font-weight="400" fill="#444444" text-anchor="start">routing + execution.</text>
+
+  <!-- feedback loop to router -->
+  <path d="M 340 510.0 H 250 V 336" fill="none" stroke="#E11D48" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#arr-red)"/>
+  <text x="64" y="552.0" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500" fill="#E11D48" text-anchor="start">descriptions fixed when routing fails</text>
+
+  <text x="60" y="646" font-family="Archivo, Inter, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="500" fill="#777777" text-anchor="start">collestro-skills · github.com/CrazyPeshal/Collestro-Skills · MIT</text>
+</svg>
