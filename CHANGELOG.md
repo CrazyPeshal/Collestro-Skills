@@ -1,0 +1,49 @@
+# Changelog
+
+Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
+
+## v2.1.0 (2026-12-10 — first public release of the repository)
+
+### Added — repository release (2026-12-10)
+
+- Repository published at `github.com/CrazyPeshal/Collestro-Skills`. Skill entry points moved into their folders as `skills/<name>/SKILL.md` (the agent-host convention — every skill folder now carries a SKILL.md with `name:` + `description:`); 117 cross-file links in depth files and 198 depth-library links inside entry points updated to the new layout; the validator, the eval harness, README install commands, INDEX, and issue templates all follow the new structure.
+- Brand assets under `assets/` (SVG-first, text converted to outlines so the mark renders identically everywhere): logo-light/logo-dark, 1280×640 banner + social-preview.png, favicon.svg, 512×512 icon.png, a how-it-works diagram, and `assets/BRANDING.md` (palette: ink `#111111` + red `#E11D48`, Archivo Black). Defects fixed in passing: the manifest's "512" icon was actually 384px (now a real 512px export) and the 209KB root favicon.svg is replaced by a 456-byte generated mark.
+- Documentation: README rebuilt (banner, badges, skills table, how-it-works diagram, install table, roadmap, credits); `docs/getting-started.md` added; Contributor Covenant 2.1 replaces the home-grown conduct page; SECURITY, CONTRIBUTING, RELEASE_PLAN refreshed for the new layout.
+- CI: `scripts/check-links.mjs` (relative targets + GitHub-slug anchors + best-effort external check on README/docs); the frontmatter CI step now checks only `skills/*/SKILL.md` entry points (the old check walked every depth file and would have failed on the workflow's first run); dependabot watches GitHub Actions; `.gitignore`, `.gitattributes`, `.editorconfig` added; feature-request issue template added alongside the existing bug report and skill proposal templates.
+
+### Added — knowledge-base expansion pass (2026-12-07)
+
+- 102 new depth files across the 11 skills (laws, rule catalogs, workflows, annotated example libraries, gate checklists, templates, FAQs, depth references, per-repository source notes), taking the pack from ~121,400 to ~336,500 lines of Markdown. `collestro-design` passes the 60,000-lines-per-skill target; exact counts and the reason the other skills fall short are in REPORT.md.
+- All 139 brief repositories re-attempted: 136 fetched and documented in per-repo `sources/` notes (what it is, what it enforces, patterns, how to apply, verification); 3 unavailable (openpencil/openpencil, VoltAgent/awesome-design, readthedocs/sphinx) are logged with status lines only — nothing invented. SOURCES.md regenerated with per-group counts.
+- Entry points gained an "Expansion library" section (entry points stay under the 500-line limit); INDEX.md, README, SOURCES.md updated; manifest renamed to `manifest.json` (matches the validator and the README install note) and display name set to `Collestro-Skills`.
+- Quality gates: `scripts/validate.mjs` passes on all 204 skill files; duplicate-paragraph scan over the new files found 3 real cross-file code-block repeats, which were rewritten; wrong-depth relative links repaired (64); residual old-spelling typos in 8 new files fixed; placeholder-token prose mentions reworded so the validator gate passes without weakening it.
+
+### Added — knowledge-base pass (rename + depth files)
+
+- Renamed the package from the earlier single-r spelling to **Collestro** in every path, skill name, manifest field, README, eval run folder, and cross-reference (verified with a case-insensitive grep for the old spelling).
+- Depth files: `collestro-design/laws/{ux-laws,gestalt,information-architecture,accessibility}.md`, `collestro-build/laws/engineering-laws.md`, `collestro-secure/references/owasp-asvs-threat-modeling.md`, `collestro-skills/sources/superpowers.md`.
+- `SOURCES.md` (ingestion status for all 138 repositories in the brief: 1 fetched, 137 not fetched), `INDEX.md`, `REPORT.md`.
+- `scripts/validate.mjs`: depth files under `skills/*/` may now run to 5,000 lines; SKILL entry points keep their 500-line (core: 250) limits.
+- The 60,000-lines-per-skill target was **not** met. See `REPORT.md` for exact counts and the reason.
+
+### Added — maintenance pass (evidence: AUDIT.md, evals/)
+
+- `AUDIT.md` — full read-only audit of v2.0.0: inventory, per-skill trigger/overlap scores, the ten weakest instructions quoted with line numbers, rule-duplication map, gap analysis.
+- `evals/` — 30-prompt eval set (20 clear, 5 ambiguous, 5 no-trigger), scorer with deterministic assertion checks, two-phase runner mirroring lazy skill loading, rubric with honest limitations and the verified CLI `-s` size limitation. Raw outputs committed under `evals/runs/` (baseline 30/30, route 30/30, execution 6/30 at session cutoff — resumable per `evals/HANDOFF.md`).
+- `examples/` — five verifiable before/after pairs: landing page (Lighthouse 13.7.0, accessibility 90 → 100, screenshots 375/1440), login form (11 Security Gate findings, 4 BLOCK), debug workflow (runnable regression test: buggy 1/4 vs fixed 4/4), slice plan (problem → options → decision → verified slices), PR review (8 BLOCK/WARN/NOTE findings with a reproducible CSV-injection demo).
+- Depth packs as `references/` files, pointed at by their owning skills:
+  - `collestro-debug/references/playbooks.md`, `collestro-build/references/testing.md`, `collestro-ship/references/release.md`, `collestro-secure/references/threat-model.md`, `collestro-secure/references/frontend-checklist.md`, `collestro-design/references/anti-default.md`, `collestro-design/references/tokens.md`
+- Packaging: README, LICENSE (MIT), CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, `.github/` templates + CI workflow, `scripts/validate.mjs` (gate checked by its own run), RELEASE_PLAN.
+
+### Fixed
+
+- `manifest.json` version 2.0.0 → 2.1.0 (added files and packaging; skill bodies unchanged in this session).
+
+### Planned, not yet applied (evidence collected, edits queued in evals/HANDOFF.md)
+
+- `collestro-secure.md` S8 report line references phantom gate sections `C1-C4` (the gate is S1–S7) — audit-verified defect; edit queued.
+- `collestro-review.md` lacks the BLOCK/WARN/NOTE output contract — queued.
+- `collestro-skills.md` meta description over-triggers on trivial technical questions (measured: p27 git-rebase → plan, p29 regex → build in the route phase) — queued.
+- Gates lack pass/fail/N-A marking; duplicate gate checklists in meta + quality-gates — queued for dedup.
+- `collestro-design.md` empty token template, stray `---` seam, dual workflow definitions — queued.
+- `collestro-debug.md` "rank at least three hypotheses" filler-pressure, `collestro-plan.md` "one to two days" slice sizing, `collestro-build.md` no-test-runner path — queued.
