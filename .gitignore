@@ -22,3 +22,6 @@ node_modules/
 evals/runs/_scratch/
 tmp/
 .cache/
+
+# Collestro installer manifests (created when someone runs install.sh inside a clone)
+.collestro/
