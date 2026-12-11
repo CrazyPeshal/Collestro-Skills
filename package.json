@@ -1,0 +1,31 @@
+{
+  "name": "collestro-skills",
+  "version": "2.2.0",
+  "description": "A disciplined, evidence-based skill pack for AI coding agents. Install into Claude Code, Antigravity, Kilo Code, OpenCode, Cursor, Windsurf, Cline, Roo Code, Copilot, Gemini CLI, Codex, Zed, Aider, or Continue.",
+  "bin": {
+    "collestro-skills": "./bin/collestro.js"
+  },
+  "type": "module",
+  "license": "MIT",
+  "author": "CrazyPeshal <crazy.peshal@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CrazyPeshal/Collestro-Skills.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CrazyPeshal/Collestro-Skills/issues"
+  },
+  "homepage": "https://github.com/CrazyPeshal/Collestro-Skills#readme",
+  "keywords": [
+    "skills",
+    "agent-skills",
+    "claude-code",
+    "opencode",
+    "cursor",
+    "ai",
+    "coding-agent"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}

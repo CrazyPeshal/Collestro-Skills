@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "collestro-skills",
+  "description": "The Collestro-Skills marketplace: install the evidence-based skill pack (11 skills, 193 depth files) into Claude Code as a plugin.",
+  "owner": {
+    "name": "CrazyPeshal",
+    "url": "https://github.com/CrazyPeshal"
+  },
+  "plugins": [
+    {
+      "name": "collestro-skills",
+      "description": "Evidence-based skill pack: routing, 7 quality gates, Security Gate (S1-S7), and depth libraries for planning, building, debugging, reviewing, designing, securing, and shipping software.",
+      "version": "2.2.0",
+      "author": {
+        "name": "CrazyPeshal",
+        "url": "https://github.com/CrazyPeshal"
+      },
+      "source": "./",
+      "homepage": "https://github.com/CrazyPeshal/Collestro-Skills",
+      "category": "development"
+    }
+  ]
+}
