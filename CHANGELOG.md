@@ -2,6 +2,17 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v2.2.0 (2026-12-11 — works with 14 AI coding agents)
+
+### Added — multi-agent compatibility (2026-12-11)
+
+- Compatibility research for 14 agents, each row checked against the tool's **current official documentation** (2026-12-10, sources cited per row): [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md). Primary targets Claude Code, Google Antigravity, Kilo Code, and OpenCode; plus Cursor, Windsurf, Cline, Roo Code, GitHub Copilot, Gemini CLI, OpenAI Codex CLI, Zed, Aider, and Continue. Native `SKILL.md` discovery confirmed for 12 of 14; Aider and Continue have no skill discovery and get rules/router conversions that carry the description and trigger conditions over verbatim.
+- Generated adapters in `adapters/`, produced by `scripts/build-adapters.mjs` from the canonical `skills/*/SKILL.md` frontmatter (nothing hand-maintained twice): per-skill rules for Cursor (`.cursor/rules/*.mdc`, description-driven), Windsurf (`.windsurf/rules/*.md`, `trigger:` frontmatter), Google Antigravity (`.agents/rules/*.md`, `trigger: model_decision`), and Continue (`.continue/rules/*.md`); resolved routers `adapters/AGENTS-block.md`, `router-copilot.md`, `router-gemini.md`, `router-conventions.md`; the repo entry points `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, and `.github/copilot-instructions.md` are generated from the same source.
+- Installers for every platform, one registry each (same flags, same manifest format): `install.sh` (bash — macOS/Linux/Git-Bash), `install.ps1` (PowerShell), and `bin/collestro.js` (Node, wired as the npm bin so `npx github:CrazyPeshal/Collestro-Skills` works). Flags: `--tool` (14 tool ids + `universal`/`all`), `--scope project|global`, `--skills a,b`, `--mode native|rules`, `--dry-run`, `--uninstall` (manifest-driven via `.collestro/installed-*.list`). Always-on instruction files are merged as marked `collestro:begin`/`collestro:end` blocks — existing user content is never overwritten. Registry parity fixes surfaced by the smoke tests: Kilo Code's global skill directory corrected to `~/.config/kilo/skills/` (the documented `~/.config/kilo/` config root), and Aider no longer copies the skill tree in `bin/collestro.js` (no skill discovery — router instructions only), matching the other two installers.
+- Claude Code packaging: `.claude-plugin/plugin.json` + `.claude-plugin/marketplace.json` — the repository is its own marketplace (`/plugin marketplace add CrazyPeshal/Collestro-Skills`, then `/plugin install collestro-skills@collestro-skills`).
+- CI (`validate.yml`): three-OS matrix (ubuntu/macos/windows), a generated-adapters drift check (`build-adapters.mjs` output must match the committed files), and installer smoke tests (`scripts/smoke-tests.mjs`) running alongside the existing validators.
+- Docs: README "Works with" section with per-tool install commands and verify prompts; `docs/ADDING-A-TOOL.md` (the recipe for a fifteenth agent); CONTRIBUTING wiring for the adapter generator and smoke tests.
+
 ## v2.1.0 (2026-12-10 — first public release of the repository)
 
 ### Added — repository release (2026-12-10)

@@ -25,6 +25,7 @@ The eval harness calls the z-ai CLI (`z-ai` on PATH) and is rate-limit aware; `E
 
 - [ ] `node scripts/validate.mjs` passes (frontmatter, line limits, placeholders, links).
 - [ ] `node scripts/check-links.mjs` passes (README, docs, and anchor links).
+- [ ] If you changed a skill's name or description: `node scripts/build-adapters.mjs` was run and the regenerated `adapters/` files + entry-point routers (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.github/copilot-instructions.md`) are committed — CI fails on drift.
 - [ ] Every `skills/<name>/SKILL.md` is ≤ 500 lines; `collestro-skills/SKILL.md` ≤ 250.
 - [ ] No rule is duplicated across skills — if two files state the same rule, one links to the owner instead.
 - [ ] Descriptions state what activates them: concrete phrases and contexts, not vibes.
@@ -41,6 +42,7 @@ The eval harness calls the z-ai CLI (`z-ai` on PATH) and is rate-limit aware; `E
 | Add a whole new skill | Open an issue first with the failing eval cases; a new always-loaded skill needs very strong evidence |
 | Improve evals | New prompts welcome; keep 5 ambiguous + 5 no-trigger ratio, and add the scorer assertions you used |
 | Fix docs/packaging | Normal PR; no eval needed for pure prose outside `skills/` |
+| Add or update an agent adapter | Follow [docs/ADDING-A-TOOL.md](docs/ADDING-A-TOOL.md): verify the tool's current official docs, extend the three installer registries, regenerate with `build-adapters.mjs`, and add a smoke check |
 | Change branding/assets | `assets/` files are generated (see `assets/BRANDING.md`) — open an issue instead of hand-editing the SVGs |
 
 ## Review process
