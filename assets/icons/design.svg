@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" role="img" aria-label="Design">
+  <rect x="3" y="3" width="11" height="11" fill="none" stroke="#E11D48" stroke-width="2"/>
+  <rect x="18" y="3" width="11" height="11" fill="#E11D48" opacity=".42"/>
+  <rect x="3" y="18" width="11" height="11" fill="#E11D48"/>
+  <rect x="18" y="18" width="11" height="11" fill="none" stroke="#E11D48" stroke-width="2"/>
+</svg>

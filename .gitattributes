@@ -17,6 +17,7 @@
 
 # Generated brand assets — keep out of language stats
 assets/*.svg linguist-generated
+assets/icons/*.svg linguist-generated
 assets/*.png linguist-generated
 icons/*.png linguist-generated
 docs/before-after.png -linguist-diffable

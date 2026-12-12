@@ -1,76 +1,77 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Collestro-Skills banner — define before building, verify before claiming, gate before shipping" width="100%">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img src="assets/logo-light.svg" alt="Collestro-Skills logo" width="320">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-hero-dark.svg">
+  <img src="assets/readme-hero-light.svg" alt="Collestro-Skills — define before building, verify before claiming, gate before shipping. 11 skills, 193 depth files, 14 AI agents, 0 dependencies, 7 quality gates." width="100%">
 </picture>
 
 # Collestro-Skills
 
+**A disciplined, evidence-based skill pack for AI coding agents. Define before building, verify before claiming, gate before shipping.**
+
 [![License: MIT](https://img.shields.io/github/license/CrazyPeshal/Collestro-Skills?style=flat-square)](LICENSE)
+[![Version](https://img.shields.io/badge/version-2.2.0-E11D48?style=flat-square)](CHANGELOG.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/CrazyPeshal/Collestro-Skills/validate.yml?branch=main&style=flat-square&label=CI)](https://github.com/CrazyPeshal/Collestro-Skills/actions/workflows/validate.yml)
 [![Stars](https://img.shields.io/github/stars/CrazyPeshal/Collestro-Skills?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills)
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-E11D48?style=flat-square)](CONTRIBUTING.md)
 
-**Works with**
+Made by [@CrazyPeshal](https://github.com/CrazyPeshal) · MIT · 0 dependencies · 0 network calls · every claim is a file you can open.
 
-[![Claude Code](https://img.shields.io/badge/Claude_Code-E11D48?style=flat-square&logo=claude)](docs/COMPATIBILITY.md)
-[![Antigravity](https://img.shields.io/badge/Antigravity-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![Kilo Code](https://img.shields.io/badge/Kilo_Code-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![OpenCode](https://img.shields.io/badge/OpenCode-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![Cursor](https://img.shields.io/badge/Cursor-E11D48?style=flat-square&logo=cursor)](docs/COMPATIBILITY.md)
-[![Windsurf](https://img.shields.io/badge/Windsurf-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![Cline](https://img.shields.io/badge/Cline-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![Roo Code](https://img.shields.io/badge/Roo_Code-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![Copilot](https://img.shields.io/badge/Copilot-E11D48?style=flat-square&logo=githubcopilot)](docs/COMPATIBILITY.md)
-[![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-E11D48?style=flat-square&logo=googlegemini)](docs/COMPATIBILITY.md)
-[![Codex CLI](https://img.shields.io/badge/Codex_CLI-E11D48?style=flat-square&logo=openai)](docs/COMPATIBILITY.md)
-[![Zed](https://img.shields.io/badge/Zed-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
-[![Aider](https://img.shields.io/badge/Aider-555555?style=flat-square)](docs/COMPATIBILITY.md)
-[![Continue](https://img.shields.io/badge/Continue-555555?style=flat-square)](docs/COMPATIBILITY.md)
-
-**AI agents fail in predictable ways: they code before defining the problem, claim "done" without evidence, ship XSS sinks, and produce pages that look like every other AI page. Collestro-Skills is the countermeasure — define before building, verify before claiming, gate before shipping.**
-
-Made by [@CrazyPeshal](https://github.com/CrazyPeshal) · MIT · v2.2.0 · 11 skills · 193 depth files · 336,564 lines of Markdown · 14 AI coding agents · 0 dependencies · 0 network calls
+**Works with 14 AI coding agents — 12 native, 2 converted.** [Compatibility matrix ↓](#works-with-14-ai-coding-agents)
 
 </div>
+
+> **AI agents fail in predictable ways:** they code before defining the problem, claim "done" without evidence, ship XSS sinks, and produce pages that look like every other AI page. Collestro-Skills is the countermeasure — **define before building, verify before claiming, gate before shipping.**
+
+**On this page:** [Quick start](#quick-start) · [Proof](#proof-not-promises) · [The problem](#the-problem-this-pack-fixes) · [What it is](#what-is-collestro-skills) · [The skills](#the-skills) · [How it works](#how-it-works) · [Compatibility](#works-with-14-ai-coding-agents) · [Evals](#measured-not-claimed) · [FAQ](#faq)
 
 ---
 
 ## Quick start
 
-Three ways in — all three end with the same 11 skills installed:
+Three ways in. All three install the same 11 skills.
+
+**1 · No clone — Node 18+**
 
 ```bash
-# From anywhere, no clone (Node)
 npx github:CrazyPeshal/Collestro-Skills add --tool opencode
 ```
 
+**2 · From a clone — macOS, Linux, Git Bash**
+
 ```bash
-# From a clone — macOS / Linux / Git-Bash
 git clone https://github.com/CrazyPeshal/Collestro-Skills && cd Collestro-Skills
 ./install.sh --tool claude        # Windows: .\install.ps1 --tool claude
 ```
 
-```
-# Claude Code, as a marketplace plugin (updates with the marketplace)
+**3 · Claude Code — plugin marketplace**
+
+```text
 /plugin marketplace add CrazyPeshal/Collestro-Skills
 /plugin install collestro-skills@collestro-skills
 ```
 
-Swap the tool id — `claude` `antigravity` `kilo` `opencode` `cursor` `windsurf` `cline` `roo` `copilot` `gemini` `codex` `zed` `continue` `aider`, or `all` for every tool at once. Flags: `--scope global` (user-level instead of one project), `--skills a,b` (a subset), `--mode native|rules`, `--dry-run` (preview), `--uninstall` (restore prior state).
+Swap the tool id for `claude` `antigravity` `kilo` `opencode` `cursor` `windsurf` `cline` `roo` `copilot` `gemini` `codex` `zed` `continue` `aider` — or `all` for every tool at once.
 
-**Verify in one line:** ask your agent *"Which collestro skills are installed, and what routes a vague one-liner?"* — it should name the router (`collestro-skills`) and the definition gate. Per-tool paths and every install option: [Works with 14 AI coding agents](#works-with-14-ai-coding-agents), [docs/getting-started.md](docs/getting-started.md).
+| Flag | What it does |
+|---|---|
+| `--tool <id>` | Pick the target tool, or `all` for every tool. |
+| `--scope global` | Install at user level instead of into the current project. |
+| `--skills a,b` | Install a subset, for example `collestro-secure,collestro-review`. |
+| `--mode native` or `--mode rules` | Force native `SKILL.md` files or converted rules. |
+| `--dry-run` | Print every path without writing anything. |
+| `--uninstall` | Restore the state from before the install. |
+
+**Verify in one line.** Ask your agent: *"Which collestro skills are installed, and what routes a vague one-liner?"* It should name the router (`collestro-skills`) and the definition gate. Per-tool paths and every option: [Works with 14 AI coding agents](#works-with-14-ai-coding-agents), [docs/getting-started.md](docs/getting-started.md).
 
 ---
 
 ## Proof, not promises
 
-![Before/after: generic AI landing vs the Collestro design pass](docs/before-after.png)
+<img src="docs/before-after.png" alt="Before: a generic AI landing page with a purple gradient and emoji icons. After: the Collestro design pass, a live ferry departures board with real timetable content and accessible type." width="100%">
 
-The pair above is the same brief twice. Left: what generic output looks like (purple gradient, emoji icons, invented "10,000+ users", a testimonial band). Right: the Collestro design pass (subject-world tokens, a live departures board as the hero, real content, Lighthouse accessibility 90 → 100). Both files and the Lighthouse JSON are in [`examples/1-landing/`](examples/1-landing/) — open them, don't take our word for it.
+The pair above is the same brief twice. Left: what generic output looks like — purple gradient, emoji icons, invented social proof, a testimonial band. Right: the Collestro design pass — subject-world tokens, a live departures board as the hero, real content, Lighthouse accessibility **90 → 100**. Both files and the Lighthouse JSON are in [`examples/1-landing/`](examples/1-landing/) — open them, don't take our word for it.
 
 The repo carries four more pairs just like it, each stating its own measurement method:
 
@@ -94,46 +95,71 @@ Every row below is a documented failure mode with a named countermeasure inside 
 |---|---|
 | Starts coding before the problem is defined | Vague requests hit the **Definition gate** first: problem, options, verifiable slices — then it asks which slice to start |
 | Declares "done" when the tests never ran | Every delivery ends with an evidence block: what was run, what passed, what was **not** verified |
-| Ships XSS sinks and localStorage passwords | The S1–S7 Security Gate ends every UI/API handover with a report: pass/fail/N-A, exceptions, and what the server must still enforce |
-| Produces output that looks like every other AI result | The design skill ships an anti-default fingerprint catalog (gradients, emoji icons, invented testimonials) and a craft layer to remove them |
-| Drowns the context window in one giant prompt | A router loads 3–5 specialists per task; the 193 depth files load only when a skill points at them |
-| Over-engineers | "Smallest sufficient change" is a non-negotiable; over-process is itself a listed failure mode |
+| Ships XSS sinks and localStorage passwords | The S1–S7 **Security Gate** ends every UI/API handover with a report: pass/fail/N-A, exceptions, and what the server must still enforce |
+| Produces output that looks like every other AI result | The design skill ships an **anti-default fingerprint catalog** (gradients, emoji icons, invented testimonials) and a craft layer to remove them |
+| Drowns the context window in one giant prompt | A router loads **3–5 specialists** per task; the 193 depth files load only when a skill points at them |
+| Over-engineers | **"Smallest sufficient change"** is a non-negotiable; over-process is itself a listed failure mode |
 
 ---
 
 ## What is Collestro-Skills?
 
-A **skill** is a Markdown instruction file (`skills/<name>/SKILL.md`) with a name, a trigger description, and a workflow your coding agent loads when a task matches. Collestro-Skills is a pack of 11 such skills plus **193 depth files** — laws, rule catalogs, workflows, checklists, templates, examples, FAQs, and per-repository source notes — that encode the discipline of a good senior engineer as **routes, gates, and checklists**. One rule sits above all others: **every claim must be backed by evidence in the repo.**
+A **skill** is a Markdown instruction file (`skills/<name>/SKILL.md`) with a name, a trigger description, and a workflow your coding agent loads when a task matches. Collestro-Skills is a pack of 11 such skills plus **193 depth files** — 336,564 lines of Markdown — laws, rule catalogs, workflows, checklists, templates, examples, FAQs, and per-repository source notes — that encode the discipline of a good senior engineer as **routes, gates, and checklists**. One rule sits above all others: **every claim must be backed by evidence in the repo.**
 
-Three terms explain the design:
+| Concept | What it means |
+|---|---|
+| **Routing** | A meta-skill (`collestro-skills`) reads the task and picks 3–5 specialists — never all of them. Depth libraries load only when a skill points at them. |
+| **Gates** | Seven quality gates — Definition, Design, Implementation, Verification, Security, Release, Reflection — each marked pass / fail / N-A. The Security Gate (S1–S7) ends every UI/API delivery with a `SECURITY:` report line stating what passed, what failed, and what the server must still enforce. |
+| **Evidence** | Agents must state what was verified, what was not, and show the command or file behind each claim. Unbacked claims are bugs — file them. |
 
-- **Routing.** A meta-skill (`collestro-skills`) reads the task and picks 3–5 specialists — never all of them. Depth libraries load only when a skill points at them.
-- **Gates.** Seven quality gates — Definition, Design, Implementation, Verification, Security, Release, Reflection — each marked pass / fail / N-A. The Security Gate (S1–S7) ends every UI/API delivery with a `SECURITY:` report line stating what passed, what failed, and what the server must still enforce.
-- **Evidence.** Agents must state what was verified, what was not, and show the command or file behind each claim. Unbacked claims are bugs — file them.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/gates-dark.svg">
+  <img src="assets/gates-light.svg" alt="The seven quality gates: definition, design, implementation, verification, security, release, reflection. Every gate is marked pass, fail, or N-A." width="100%">
+</picture>
+
+*Seven gates, each marked pass / fail / N-A. The Security Gate (S1–S7) ends every UI/API handover with a report line.*
 
 It runs natively in Claude Code, Google Antigravity, Kilo Code, OpenCode, Cursor, Windsurf, Cline, Roo Code, GitHub Copilot, Gemini CLI, Codex, and Zed — with converted adapters for Aider and Continue. Every tool-facing file is generated from the same `skills/` source by one script, so no tool ever sees a forked copy. No build step, no dependencies, no network calls — it's Markdown.
 
+---
+
 ## The skills
+
+The router is always loaded; it picks 3–5 specialists per task. Every entry point is self-contained, and depth files load only when a skill points at them.
 
 | Skill | Use it when | Lines |
 |---|---|---|
-| [`collestro-skills`](skills/collestro-skills/SKILL.md) | Always loaded: routes the task to the right specialist, enforces the 7 gates | 245 |
-| [`collestro-plan`](skills/collestro-plan/SKILL.md) | A vague request, a refactor, or an architecture decision needs to become a defined problem + verifiable slices | 159 |
-| [`collestro-build`](skills/collestro-build/SKILL.md) | Implementing anything: small slices, test-first behavior, honest "what I did not verify" reporting | 159 |
-| [`collestro-debug`](skills/collestro-debug/SKILL.md) | A bug that isn't explained by the first hypothesis: reproduce → evidence → ranked hypotheses → root cause + regression test | 145 |
-| [`collestro-review`](skills/collestro-review/SKILL.md) | Reviewing a PR or auditing code: BLOCK/WARN/NOTE findings, design before syntax | 148 |
-| [`collestro-design`](skills/collestro-design/SKILL.md) | Any interface work, or "make it better/professional/not AI-looking": subject-world tokens, anti-default fingerprint, craft layer | 373 |
-| [`collestro-secure`](skills/collestro-secure/SKILL.md) | Before any handover of UI/API code, or anything touching auth/forms/secrets/third-parties: the S1–S7 Security Gate + S8 report | 225 |
-| [`collestro-ship`](skills/collestro-ship/SKILL.md) | Releases, CI/CD, rollback, incidents: go/no-go criteria, blameless postmortems | 160 |
-| [`collestro-web`](skills/collestro-web/SKILL.md) | React / Next.js / TypeScript frontends | 153 |
-| [`collestro-ai`](skills/collestro-ai/SKILL.md) | AI features, RAG, agents, prompts: bounded tasks, grounded answers, eval sets, cost caps | 155 |
-| [`collestro-android`](skills/collestro-android/SKILL.md) | Kotlin / Compose Android apps | 161 |
+| <img src="assets/icons/router.svg" width="18" alt=""> [`collestro-skills`](skills/collestro-skills/SKILL.md) | Always loaded: routes the task to the right specialist, enforces the 7 gates | 245 |
+| <img src="assets/icons/plan.svg" width="18" alt=""> [`collestro-plan`](skills/collestro-plan/SKILL.md) | A vague request, a refactor, or an architecture decision needs to become a defined problem + verifiable slices | 159 |
+| <img src="assets/icons/build.svg" width="18" alt=""> [`collestro-build`](skills/collestro-build/SKILL.md) | Implementing anything: small slices, test-first behavior, honest "what I did not verify" reporting | 159 |
+| <img src="assets/icons/debug.svg" width="18" alt=""> [`collestro-debug`](skills/collestro-debug/SKILL.md) | A bug that isn't explained by the first hypothesis: reproduce → evidence → ranked hypotheses → root cause + regression test | 145 |
+| <img src="assets/icons/review.svg" width="18" alt=""> [`collestro-review`](skills/collestro-review/SKILL.md) | Reviewing a PR or auditing code: BLOCK/WARN/NOTE findings, design before syntax | 148 |
+| <img src="assets/icons/design.svg" width="18" alt=""> [`collestro-design`](skills/collestro-design/SKILL.md) | Any interface work, or "make it better/professional/not AI-looking": subject-world tokens, anti-default fingerprint, craft layer | 373 |
+| <img src="assets/icons/secure.svg" width="18" alt=""> [`collestro-secure`](skills/collestro-secure/SKILL.md) | Before any handover of UI/API code, or anything touching auth/forms/secrets/third-parties: the S1–S7 Security Gate + S8 report | 225 |
+| <img src="assets/icons/ship.svg" width="18" alt=""> [`collestro-ship`](skills/collestro-ship/SKILL.md) | Releases, CI/CD, rollback, incidents: go/no-go criteria, blameless postmortems | 160 |
+| <img src="assets/icons/web.svg" width="18" alt=""> [`collestro-web`](skills/collestro-web/SKILL.md) | React / Next.js / TypeScript frontends | 153 |
+| <img src="assets/icons/ai.svg" width="18" alt=""> [`collestro-ai`](skills/collestro-ai/SKILL.md) | AI features, RAG, agents, prompts: bounded tasks, grounded answers, eval sets, cost caps | 155 |
+| <img src="assets/icons/android.svg" width="18" alt=""> [`collestro-android`](skills/collestro-android/SKILL.md) | Kotlin / Compose Android apps | 161 |
 
-Depth packs (loaded only when a skill points at them): debug playbooks for flaky tests / memory leaks / races / slow queries · test-first patterns per layer · STRIDE threat model with worked example · frontend security checklist (CSP/SRI/sanitization) · release mechanics (rollback, flags, expand/contract migrations, postmortem template) · anti-default fingerprint field guide · six filled token sets for distinct subject worlds · plus per-skill laws, rule catalogs, workflows, checklists, annotated example libraries, templates, FAQs, and per-repository source notes for 136 of the 139 source repos (see [SOURCES.md](SOURCES.md)). Every file is indexed in [INDEX.md](INDEX.md).
+**Depth packs** load only when a skill points at them:
+
+- **Debug playbooks** for flaky tests, memory leaks, races, and slow queries
+- **Test-first patterns** per layer
+- **STRIDE threat model** with a worked example
+- **Frontend security checklist** (CSP, SRI, sanitization)
+- **Release mechanics** — rollback, flags, expand/contract migrations, postmortem template
+- **Anti-default fingerprint field guide** and six filled token sets for distinct subject worlds
+- **Per-skill laws, rule catalogs, workflows, checklists, annotated example libraries, templates, FAQs, and per-repository source notes** for 136 of the 139 source repos — see [SOURCES.md](SOURCES.md)
+- Every file is indexed in [INDEX.md](INDEX.md).
+
+---
 
 ## How it works
 
-![How Collestro works: task, routed by the meta-skill to specialists backed by depth libraries, delivered through quality gates with evidence](assets/how-it-works.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
+  <img src="assets/how-it-works.svg" alt="How Collestro works: a task is routed by the meta-skill to specialists backed by depth libraries, then delivered through quality gates with evidence." width="100%">
+</picture>
 
 1. **Task** — you ask for a feature, a fix, a review, or a bug hunt. Vague requests hit the definition gate first.
 2. **Route** — the meta-skill picks 3–5 specialists from the routing table; nothing else loads.
@@ -142,19 +168,21 @@ Depth packs (loaded only when a skill points at them): debug playbooks for flaky
 
 The red loop matters: when routing gets a case wrong, that failure becomes an eval prompt, the description gets fixed, and the harness re-measures. The pack improves the same way it asks your agents to work.
 
+---
+
 ## What a delivery looks like
 
 The fastest way to feel the difference is the handover. A vague request like *"improve my landing page"* hits the definition gate before any code: the agent states the problem, the options, and the verifiable slices, then asks which slice to start.
 
-And the implementation it hands back ends with evidence, not vibes:
+**Without the pack**
 
 ```text
-# without the pack
 Done! I redesigned the landing page. It looks much better now.
 ```
 
+**With the pack**
+
 ```text
-# with the pack
 SKILLS: collestro-plan, collestro-build, collestro-secure
 ...
 Verified: npm test (41 passed), tsc --noEmit clean
@@ -164,12 +192,35 @@ SECURITY: ... S1–S7 marked pass/fail/N-A | exceptions: none | server must stil
 
 A review, meanwhile, arrives as **BLOCK / WARN / NOTE** findings with file, line, why, and the smallest fix — eight worked findings live in [`examples/5-review/review.md`](examples/5-review/review.md), including a reproducible CSV-injection demo.
 
+---
+
 ## Works with 14 AI coding agents
 
 Native skill support (the agent discovers each `SKILL.md` on its own) in 12 tools; converted rules adapters for the other 2. Details, paths, and sources: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 
+<div align="center">
+
+[![Claude Code](https://img.shields.io/badge/Claude_Code-E11D48?style=flat-square&logo=claude&logoColor=white)](docs/COMPATIBILITY.md)
+[![Antigravity](https://img.shields.io/badge/Antigravity-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Kilo Code](https://img.shields.io/badge/Kilo_Code-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![OpenCode](https://img.shields.io/badge/OpenCode-E11D48?style=flat-square&logo=opencode&logoColor=white)](docs/COMPATIBILITY.md)
+[![Cursor](https://img.shields.io/badge/Cursor-E11D48?style=flat-square&logo=cursor&logoColor=white)](docs/COMPATIBILITY.md)
+[![Windsurf](https://img.shields.io/badge/Windsurf-E11D48?style=flat-square&logo=windsurf&logoColor=white)](docs/COMPATIBILITY.md)
+[![Cline](https://img.shields.io/badge/Cline-E11D48?style=flat-square&logo=cline&logoColor=white)](docs/COMPATIBILITY.md)
+[![Roo Code](https://img.shields.io/badge/Roo_Code-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Copilot](https://img.shields.io/badge/Copilot-E11D48?style=flat-square&logo=githubcopilot&logoColor=white)](docs/COMPATIBILITY.md)
+[![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-E11D48?style=flat-square&logo=googlegemini&logoColor=white)](docs/COMPATIBILITY.md)
+[![Codex CLI](https://img.shields.io/badge/Codex_CLI-E11D48?style=flat-square&logo=openai&logoColor=white)](docs/COMPATIBILITY.md)
+[![Zed](https://img.shields.io/badge/Zed-E11D48?style=flat-square&logo=zedindustries&logoColor=white)](docs/COMPATIBILITY.md)
+[![Aider](https://img.shields.io/badge/Aider-555555?style=flat-square)](docs/COMPATIBILITY.md)
+[![Continue](https://img.shields.io/badge/Continue-555555?style=flat-square)](docs/COMPATIBILITY.md)
+
+</div>
+
+**Red:** native `SKILL.md` discovery. **Gray:** converted rules adapter.
+
 <details open>
-<summary><b>Project install (one command per tool)</b></summary>
+<summary><b>Project install — one command per tool</b></summary>
 
 ```bash
 # from a clone of this repository:
@@ -200,7 +251,7 @@ subset, `--dry-run` to preview, `--uninstall` to restore the prior state.
 <details>
 <summary><b>Claude Code via the plugin marketplace</b></summary>
 
-```
+```text
 /plugin marketplace add CrazyPeshal/Collestro-Skills
 /plugin install collestro-skills@collestro-skills
 ```
@@ -234,6 +285,8 @@ See [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md) for each tool's global path.
 
 More detail in [docs/getting-started.md](docs/getting-started.md).
 
+---
+
 ## Measured, not claimed
 
 The repo carries its own evaluation: 30 prompts, deterministic assertions, raw outputs committed under `evals/runs/`.
@@ -248,6 +301,8 @@ The repo carries its own evaluation: 30 prompts, deterministic assertions, raw o
 
 The execution phase is resumable in one command (see `evals/HANDOFF.md`); the full pass-rate table lands in `evals/runs/REPORT.md` when it finishes. The numbers above are the only ones this README publishes: every count is a file you can open. The route-phase findings already justified the v2.1.0 description fixes (see [CHANGELOG.md](CHANGELOG.md)).
 
+---
+
 ## Honest limitations
 
 - **One sample per arm.** The harness runs each prompt once per arm on one model (`glm-4-plus` via the z-ai CLI). Deltas across rounds are measured under the same conditions, but they are not means over many samples.
@@ -256,23 +311,59 @@ The execution phase is resumable in one command (see `evals/HANDOFF.md`); the fu
 - **Gates can still be theater.** A checklist is a checklist; the pack's defense is the pass/fail/N-A + evidence rule and review vocabulary, not wishful thinking. If you find gate-ticking without evidence, that's the most valuable bug report you can file.
 - **English only today.** Descriptions are English; localization is on the roadmap, not done.
 
+---
+
 ## FAQ
 
-**Is this a prompt library?** It is Markdown, but selective Markdown. One 245-line router picks 3–5 specialists per task; the 193 depth files load only when a skill points at them. Nothing here is a single giant system prompt.
+<details>
+<summary><b>Is this a prompt library?</b></summary>
 
-**Which tools work best?** The 12 tools with native `SKILL.md` discovery (the red badges at the top) get the full experience — the agent sees names and descriptions first and loads a skill only when a task matches. Aider and Continue run converted rules adapters that carry the same trigger conditions verbatim. Paths, sources, and quirks per tool: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
+It is Markdown, but selective Markdown. One 245-line router picks 3–5 specialists per task; the 193 depth files load only when a skill points at them. Nothing here is a single giant system prompt.
 
-**Will it eat the context window?** Routing exists to prevent exactly that. A typical task loads the router plus 3–5 specialists — Google Antigravity's documented 20,000-token aggregate customization budget fits that comfortably — and the router's context-discipline rules tell the agent to defer what the task does not need.
+</details>
 
-**What does it cost?** MIT license, zero dependencies, zero build step, zero network calls. It is files your agent reads.
+<details>
+<summary><b>Which tools work best?</b></summary>
 
-**Can I install just part of it?** Yes — `--skills collestro-secure,collestro-review` installs a subset, and every `SKILL.md` is self-contained. `--scope global` installs to your tool's user-level directory instead of one project.
+The 12 tools with native `SKILL.md` discovery (the red badges above) get the full experience — the agent sees names and descriptions first and loads a skill only when a task matches. Aider and Continue run converted rules adapters that carry the same trigger conditions verbatim. Paths, sources, and quirks per tool: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 
-**What if routing picks the wrong skill?** Quote the prompt and what loaded in a bug report — wrong-routing reports become new eval prompts, the description gets fixed, and the harness re-measures. The pack improves the same way it asks your agents to work.
+</details>
+
+<details>
+<summary><b>Will it eat the context window?</b></summary>
+
+Routing exists to prevent exactly that. A typical task loads the router plus 3–5 specialists — Google Antigravity's documented 20,000-token aggregate customization budget fits that comfortably — and the router's context-discipline rules tell the agent to defer what the task does not need.
+
+</details>
+
+<details>
+<summary><b>What does it cost?</b></summary>
+
+MIT license, zero dependencies, zero build step, zero network calls. It is files your agent reads.
+
+</details>
+
+<details>
+<summary><b>Can I install just part of it?</b></summary>
+
+Yes — `--skills collestro-secure,collestro-review` installs a subset, and every `SKILL.md` is self-contained. `--scope global` installs to your tool's user-level directory instead of one project.
+
+</details>
+
+<details>
+<summary><b>What if routing picks the wrong skill?</b></summary>
+
+Quote the prompt and what loaded in a bug report — wrong-routing reports become new eval prompts, the description gets fixed, and the harness re-measures. The pack improves the same way it asks your agents to work.
+
+</details>
+
+---
 
 ## Repository map
 
-```
+Start with [`skills/collestro-skills/SKILL.md`](skills/collestro-skills/SKILL.md) — the router — then open [`examples/`](examples/) for the five before/after pairs and [`evals/`](evals/) for the harness.
+
+```text
 Collestro-Skills/
 ├── skills/                 11 skill folders — each with a SKILL.md entry point
 │   └── collestro-<name>/   depth libraries: laws/ rules/ workflows/ examples/
@@ -282,11 +373,12 @@ Collestro-Skills/
 ├── .claude-plugin/         plugin.json + marketplace.json (Claude Code /plugin)
 ├── bin/collestro.js        npx installer (same logic as install.sh / install.ps1)
 ├── install.sh / .ps1       installers: --tool --scope --skills --mode --dry-run --uninstall
-├── assets/                 logo (light/dark), banner, social preview, favicon,
-│                           icon, how-it-works diagram, BRANDING.md
+├── assets/                 hero (light/dark), logo (light/dark), banner, social preview,
+│                           favicon, icon, gates (light/dark), how-it-works (light/dark),
+│                           skill icons, BRANDING.md
 ├── evals/                  prompts.json (30), RUBRIC.md, run.mjs, score.mjs, runs/
 ├── examples/               5 verifiable before/after pairs
-├── docs/                   getting-started, COMPATIBILITY (per-tool docs), ADDING-A-TOOL,
+├── docs/                   getting-started, COMPATIBILITY, ADDING-A-TOOL,
 │                           (+ landing page for GitHub Pages)
 ├── icons/                  favicon PNGs referenced by manifest.json
 ├── scripts/                validate.mjs, check-links.mjs, build-adapters.mjs,
@@ -300,16 +392,20 @@ Collestro-Skills/
 └── manifest.json           plugin manifest (icons, version, description)
 ```
 
+---
+
 ## Roadmap
 
 | Item | State |
 |---|---|
-| Finish the execution-phase eval — 24 prompts remaining, resumable in one command (`evals/HANDOFF.md`); publish the full pass-rate table | next up |
-| v2.3.0 depth packs (API design, data/SQL) — added only if eval prompts in those areas fail first ([RELEASE_PLAN.md](RELEASE_PLAN.md)) | evidence-gated |
-| Eval automation on CI — nightly route-phase run with a diff report on PRs that touch `skills/` | blocked until the repo has a trusted runner and key |
-| Trigger hardening — wrong-routing reports become new eval prompts, then description fixes | ongoing |
-| Per-tool quirks worth adopting — Cursor `paths:` frontmatter for file-scoped skills; Gemini CLI `context.fileName` recipe; Codex project-level skills | researching |
-| Localization | not started |
+| Finish the execution-phase eval — 24 prompts remaining, resumable in one command (`evals/HANDOFF.md`); publish the full pass-rate table | `next up` |
+| v2.3.0 depth packs (API design, data/SQL) — added only if eval prompts in those areas fail first ([RELEASE_PLAN.md](RELEASE_PLAN.md)) | `evidence-gated` |
+| Eval automation on CI — nightly route-phase run with a diff report on PRs that touch `skills/` | `blocked until the repo has a trusted runner and key` |
+| Trigger hardening — wrong-routing reports become new eval prompts, then description fixes | `ongoing` |
+| Per-tool quirks worth adopting — Cursor `paths:` frontmatter for file-scoped skills; Gemini CLI `context.fileName` recipe; Codex project-level skills | `researching` |
+| Localization | `not started` |
+
+---
 
 ## Contributing
 
@@ -324,3 +420,18 @@ Security issues: [SECURITY.md](SECURITY.md) — do not open a public issue. Code
 ## Credits
 
 Built and maintained by [@CrazyPeshal](https://github.com/CrazyPeshal). The depth libraries were informed by documented patterns from 136 open-source repositories — what each one enforces and how — logged per repository in [SOURCES.md](SOURCES.md). The pack is itself a product of its own method: it ships with an [audit](AUDIT.md), a [measurement harness](evals/), and an [honest report](REPORT.md) of what did not hit its targets.
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+  <img src="assets/logo-light.svg" alt="Collestro-Skills" width="240">
+</picture>
+
+**Define before building. Verify before claiming. Gate before shipping.**
+
+[MIT](LICENSE) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Changelog](CHANGELOG.md)
+
+</div>

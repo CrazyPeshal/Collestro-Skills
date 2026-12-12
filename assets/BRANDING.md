@@ -44,11 +44,17 @@ open mouth** — the next skill being collected. Drawn on a 512-unit grid
 |---|---|---|
 | `logo-light.svg` | horizontal lockup | For light backgrounds |
 | `logo-dark.svg` | horizontal lockup | For dark backgrounds |
-| `banner.svg` | 1280×640 | README header |
+| `banner.svg` | 1280×640 | Standalone cover (social, slides) |
+| `readme-hero-light.svg` | 1280×620 | README header, light mode |
+| `readme-hero-dark.svg` | 1280×620 | README header, dark mode |
+| `gates-light.svg` | 1160×170 | The seven-gate rail, light mode |
+| `gates-dark.svg` | 1160×170 | The seven-gate rail, dark mode |
 | `social-preview.png` | 1280×640 | GitHub repo social preview (Settings → Social preview) |
 | `favicon.svg` | 512 grid, mark only | Browser tabs; source for every PNG icon |
 | `icon.png` | 512×512 | Plugin manifests / app icons |
-| `how-it-works.svg` | 1160×700 | The routing → execution → gates flow diagram |
+| `how-it-works.svg` | 1160×700 | The routing → execution → gates flow diagram, light mode |
+| `how-it-works-dark.svg` | 1160×700 | The same diagram, dark mode |
+| `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 
 ## Regenerating
