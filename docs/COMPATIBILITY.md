@@ -10,7 +10,7 @@ The canonical skill format is `skills/<name>/SKILL.md` (YAML frontmatter: `name`
 |---|---|---|---|---|---|
 | Claude Code | yes | `.claude/skills/<name>/SKILL.md` | `~/.claude/skills/<name>/SKILL.md` | `CLAUDE.md` memory files; plugin marketplace via `.claude-plugin/` | no (`CLAUDE.md` instead) |
 | Google Antigravity | yes | `.agents/skills/<name>/SKILL.md` | `~/.gemini/config/skills/<name>/SKILL.md` (CLI also `~/.gemini/skills/`) | `.agents/rules/*.md` with `trigger:` frontmatter; `AGENTS.md`/`GEMINI.md` always-on | yes |
-| Kilo Code | yes | `.kilo/skills/<name>/SKILL.md` | `~/.kilo/skills/<name>/SKILL.md` | `AGENTS.md` (root + per-directory); slash commands `.kilo/commands/*.md` | yes |
+| Kilo Code | yes | `.kilo/skills/<name>/SKILL.md` | `~/.config/kilo/skills/<name>/SKILL.md` | `AGENTS.md` (root + per-directory); slash commands `.kilo/commands/*.md` | yes |
 | OpenCode | yes | `.opencode/skills/<name>/SKILL.md` (also reads `.claude/skills`, `.agents/skills`) | `~/.config/opencode/skills/<name>/SKILL.md` | `AGENTS.md` (global, root, nested); `opencode.json(c)` `instructions` array | yes |
 | Cursor | yes | `.cursor/skills/<name>/SKILL.md` or `.agents/skills/` (also reads `.claude/skills`) | `~/.cursor/skills/`, `~/.agents/skills/` | `.cursor/rules/*.mdc` (`description` / `globs` / `alwaysApply`) | yes |
 | Windsurf | yes | `.windsurf/skills/<name>/SKILL.md` (legacy path, still loaded; `.devin/skills/` is the new canonical) | `~/.config/devin/skills/` | `AGENTS.md` always-on; `.devin/rules/*.md` with `trigger:`; legacy `.windsurf/rules/*.md` | yes |
@@ -18,7 +18,7 @@ The canonical skill format is `skills/<name>/SKILL.md` (YAML frontmatter: `name`
 | Roo Code | yes | `.roo/skills/<name>/SKILL.md` (also `.agents/skills/`; does **not** read `.claude/skills`) | `~/.roo/skills/` | `.roo/rules/*.md` (no frontmatter, always loaded) | yes (workspace root only) |
 | GitHub Copilot | yes | `.github/skills/<name>/SKILL.md` (also reads `.claude/skills`, `.agents/skills`) | `~/.copilot/skills/` or `~/.agents/skills/` | `.github/copilot-instructions.md`; `.github/instructions/*.instructions.md` with `applyTo:` | yes |
 | Gemini CLI | yes | `.gemini/skills/<name>/SKILL.md` (`.agents/skills/` is an in-tier alias) | `~/.gemini/skills/` | `GEMINI.md` hierarchy (global `~/.gemini/GEMINI.md`) | no by default (`context.fileName` setting) |
-| OpenAI Codex CLI | yes (user-level) | project skill dir not documented | `~/.codex/skills/**/SKILL.md` (recursive) | `AGENTS.md` collected from project root down to cwd | yes |
+| OpenAI Codex CLI | yes | `.agents/skills/` in the repo (verified from official repo source) | `$CODEX_HOME/skills/` (default `~/.codex/skills/`) | `AGENTS.md` collected from project root down to cwd | yes |
 | Zed | yes | `.agents/skills/<name>/SKILL.md` (only; flat layout, no subfolders) | `~/.agents/skills/` | `AGENTS.md` (first-match list: `.rules`, `.cursorrules`, …) | yes |
 | Aider | no | — | — | `CONVENTIONS.md` attached via `aider --read CONVENTIONS.md` or `read:` in `.aider.conf.yml` | no |
 | Continue | no | — | — | `.continue/rules/*.md` with `name` (+ optional `globs` / `regex` / `alwaysApply`) frontmatter | no |
@@ -41,8 +41,9 @@ Legend: "Native skills" = the tool discovers `SKILL.md` folders on its own (prog
 - Sources: antigravity.google/docs/skills, antigravity.google/docs/rules, antigravity.google/docs/customization-discovery.
 
 ### Kilo Code — native, plus slash commands
-- Skills: project `.kilo/skills/<name>/SKILL.md`, global `~/.kilo/skills/`; compatibility dirs `.agents/skills/` and `.claude/skills/` (project and home) are also scanned. Frontmatter: `name` (required, ≤ 64 chars, lowercase/hyphen), `description` (required, ≤ 1,024 chars), optional `license`, `compatibility`, `metadata`.
+- Skills: project `.kilo/skills/<name>/SKILL.md`, global `~/.config/kilo/skills/` (Kilo's documented global config root — the same home as its `kilo.jsonc` and `commands/`); compatibility dirs `.agents/skills/` and `.claude/skills/` (project and home) are also scanned. Frontmatter: `name` (required, ≤ 64 chars, lowercase/hyphen), `description` (required, ≤ 1,024 chars), optional `license`, `compatibility`, `metadata`.
 - `AGENTS.md` at project root (uppercase; `AGENT.md` fallback) plus per-directory files loaded on access; global `~/.config/kilo/AGENTS.md`; extra sources via `kilo.jsonc` `instructions`.
+- Rules: `.kilo/rules/*.md` wired through the `instructions` array in `kilo.jsonc` (project root; global config `~/.config/kilo/kilo.jsonc`); the legacy `.kilocode/rules/` directory still loads. Re-verified against kilo.ai/docs/customize/custom-rules on 2026-12-11.
 - Slash commands: `.kilo/commands/*.md` (optional frontmatter `description`, `agent`, `model`, `variant`, `subtask`) invoked as `/filename`. We generate one per skill so a task can be forced into a skill explicitly.
 - Sources: kilo.ai/docs/customize/skills, kilo.ai/docs/customize/agents-md, kilo.ai/docs/customize/custom-instructions, kilo.ai/docs/customize/workflows.
 
@@ -85,9 +86,9 @@ Legend: "Native skills" = the tool discovers `SKILL.md` folders on its own (prog
 - Memory: `GEMINI.md` hierarchy (global `~/.gemini/GEMINI.md`, workspace + parents). `AGENTS.md` is **not** read by default — only if `context.fileName` in `settings.json` includes it.
 - Sources: github.com/google-gemini/gemini-cli docs (cli/skills.md, cli/creating-skills.md, cli/gemini-md.md, reference/configuration.md).
 
-### OpenAI Codex CLI — AGENTS.md first, user-level skills
+### OpenAI Codex CLI — AGENTS.md first, repo-level skills via `.agents/`
 - `AGENTS.md` is read by default and collected from the project root (found by walking up to a `.git` marker) down to the current directory; global `~/.codex/AGENTS.md`.
-- Skills: `~/.codex/skills/**/SKILL.md` (recursive discovery, user-level); frontmatter `name` ≤ 100 chars and `description` ≤ 500 chars, both required. The skills catalog is injected after AGENTS.md with a token budget (~2% of context by default). A project-level skills directory is not documented — for Codex, project installs rely on `AGENTS.md` + global skills; the generated `AGENTS.md` router tells the agent to open the installed skill files.
+- Skills: repo-level `.agents/skills/<name>/SKILL.md` (verified in the official repo source, `ext/skills/src/host_roots.rs` — skill roots are the config-folder `skills/` per config layer plus `.agents/skills` in the home directory and the repo); user skills live under `$CODEX_HOME/skills` (default `~/.codex/skills`); frontmatter `name` ≤ 100 chars and `description` ≤ 500 chars per the v1 docs (re-verify against developers.openai.com/codex/skills, which blocks automated fetches from research environments). The skills catalog is injected after AGENTS.md with a token budget (~2% of context by default); the `[skills]` config table can add extra roots or disable skills by name/path.
 - Sources: github.com/openai/codex (docs/skills.md, docs/agents_md.md, source `codex-rs`); developers.openai.com/codex/skills was not reachable from the research environment (403) — marked as the one row to re-verify by hand.
 
 ### Zed — native skills, one directory only
@@ -110,7 +111,7 @@ Legend: "Native skills" = the tool discovers `SKILL.md` folders on its own (prog
 - **Native skill tools** (Claude Code, Antigravity, Kilo, OpenCode, Cursor, Windsurf, Cline, Roo, Copilot, Gemini CLI, Zed): the installer copies the full skill folders into the tool's own skills directory, so depth files and relative links keep working from every install location.
 - **AGENTS.md tools** (all of the above except Claude Code and Gemini-by-default): the installer writes the generated router into `AGENTS.md` — a marked block it owns, leaving any existing content untouched (or appending to your global file at the documented path).
 - **Converted fallbacks** (Aider, Continue): rules/router files only, because there is no skill discovery to plug into.
-- The shared `.agents/skills/` directory is the lowest-common-denominator location for project installs: Cursor, Windsurf, Cline, Roo, Copilot, Gemini CLI, Zed, Kilo, OpenCode, and Antigravity all read it (Claude Code does not, which is why `--tool all` also writes `.claude/skills/`).
+- The shared `.agents/skills/` directory is the lowest-common-denominator location for project installs: Cursor, Windsurf, Cline, Roo, Copilot, Gemini CLI, Zed, Kilo, OpenCode, Antigravity, and Codex all read it (Claude Code does not, which is why `--tool all` also writes `.claude/skills/`).
 
 ## Constraints the adapters respect
 
