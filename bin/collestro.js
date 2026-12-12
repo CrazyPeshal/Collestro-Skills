@@ -47,7 +47,7 @@ const TOOLS = {
   antigravity: { label: 'Google Antigravity', native: true, project: '.agents/skills', global: '.gemini/config/skills',
                  instructions: { file: 'AGENTS.md', global: '.gemini/AGENTS.md' },
                  verify: 'open a project and ask: "Which collestro skills are active?"' },
-  kilo:        { label: 'Kilo Code', native: true, project: '.kilo/skills', global: '.kilo/skills',
+  kilo:        { label: 'Kilo Code', native: true, project: '.kilo/skills', global: '.config/kilo/skills',
                  instructions: { file: 'AGENTS.md', global: '.config/kilo/AGENTS.md' },
                  verify: 'start Kilo and ask: "Which collestro skills are installed?"' },
   opencode:    { label: 'OpenCode', native: true, project: '.opencode/skills', global: '.config/opencode/skills',
@@ -209,11 +209,14 @@ function planInstall(toolIds, opt) {
     const useRules = opt.mode === 'rules' ? RULES_MODE_TOOLS.includes(id) : t.native === false && !!t.rules;
     const native = t.native === true && !useRules;
     const destSkills = useRules ? '.agents/skills' : (t.project || '.agents/skills');
-    if (native || useRules || t.native !== true) copyTree(path.join(REPO, 'skills'), path.join(projectDir, destSkills), actions, label);
+    // Copy the tree only where the tool can actually read skill folders:
+    // native tools, Codex (user-level documented), and rules-mode installs.
+    // Tools with no skill discovery (Aider) get instructions files only.
+    if (((t.native === true || t.native === 'global') && !useRules) || useRules) copyTree(path.join(REPO, 'skills'), path.join(projectDir, destSkills), actions, label);
     if (!skillsRootValue) skillsRootValue = destSkills;
 
     if (t.native === 'global' && !useRules) {
-      // Codex: project skill dirs are not documented — ship the tree + AGENTS.md routing
+      // Codex: ship the tree into the shared .agents/skills root + AGENTS.md routing
       mergeBlock(path.join(projectDir, 'AGENTS.md'), blockFor(t, destSkills), actions, label);
       continue;
     }
