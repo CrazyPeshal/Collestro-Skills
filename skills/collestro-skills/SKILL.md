@@ -7,7 +7,7 @@ description: Use when planning, building, reviewing, debugging, designing, secur
 
 Collestro is a discipline, not a template. It exists to make engineering decisions explicit, evidence-based, and verifiable. The name comes from the idea that a few self-evident principles, applied consistently, produce better systems than a hundred context-dependent rules.
 
-**Author:** @CrazyPeshal · **Version:** 3.0.0 · **License:** MIT
+**Author:** @CrazyPeshal · **Version:** 3.0.1 · **License:** MIT
 
 ## When to activate
 

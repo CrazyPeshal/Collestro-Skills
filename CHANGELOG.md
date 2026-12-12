@@ -2,6 +2,20 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.0.1 (2026-12-12)
+
+Docs-only patch: no skill, routing table, or capability changed, so the eval status is unchanged from v3.0.0 (see its release notes for the numbers).
+
+### Added
+
+- [CREDITS.md](CREDITS.md) — every source repository credited by name with its license and its Atlas contribution count, including the CC BY sources that require attribution; linked from the README credits line and INDEX.
+
+### Fixed
+
+- **Atlas version history**: `scripts/build-capabilities.mjs` now preserves each capability's `version_added` from the existing registry instead of stamping the current pack version onto all 1,000 entries on every rebuild. The registry's top-level `version` still follows the pack.
+- **Asset rename fallout**: the README hero, the validator's required-asset list, and `assets/BRANDING.md` now point at `assets/how-it-works-light.svg`; the asset refresh renamed the file and deleted the old one.
+- Version references bumped to 3.0.1 in `package.json`, `manifest.json`, the Claude Code plugin and marketplace manifests, the router skill header, and the README.
+
 ## v3.0.0 (2026-12-12 — the Capability Atlas)
 
 ### Added — 1,000 sourced capabilities

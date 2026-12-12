@@ -224,7 +224,7 @@ The router is always loaded; it picks 3–5 specialists per task. Every entry po
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img src="assets/how-it-works.svg" alt="How Collestro works: a task is routed by the meta-skill to specialists backed by depth libraries, then delivered through quality gates with evidence." width="100%">
+  <img src="assets/how-it-works-light.svg" alt="How Collestro works: a task is routed by the meta-skill to specialists backed by depth libraries, then delivered through quality gates with evidence." width="100%">
 </picture>
 
 1. **Task** — you ask for a feature, fix, review, or bug hunt. Vague requests hit the definition gate first.
@@ -238,7 +238,7 @@ The router is always loaded; it picks 3–5 specialists per task. Every entry po
 
 ## 📚 Capability Atlas
 
-v3.0.0 ships **1,000 sourced capabilities**, drawn from the 139 repositories logged in [SOURCES.md](SOURCES.md). Each entry records its source repo, license, category, value / complexity / risk / fit scores, effort, the Collestro file it integrates into, and a concrete verification check. Entries are original adaptations of documented patterns, not copied code.
+v3.0.1 ships **1,000 sourced capabilities**, drawn from the 139 repositories logged in [SOURCES.md](SOURCES.md). Each entry records its source repo, license, category, value / complexity / risk / fit scores, effort, the Collestro file it integrates into, and a concrete verification check. Entries are original adaptations of documented patterns, not copied code.
 
 The atlas is a **search tool, not a second prompt**: the router loads it only when a specialist's depth files don't cover the concern, then asks for at most five entries and the `CAP-####` ID in the delivery evidence.
 
@@ -467,7 +467,7 @@ Collestro-Skills/
 ├── ROADMAP.md              scores and effort for all 1,000 capabilities
 ├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v3.0.0)
+├── CHANGELOG.md            semver history (currently v3.0.1)
 ├── CREDITS.md              every source repository, its license, and its Atlas contribution
 └── manifest.json           plugin manifest (icons, version, description)
 ```

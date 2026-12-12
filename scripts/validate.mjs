@@ -28,7 +28,7 @@ const REF_LIMIT = 5000;   // depth files under skills/<name>/
 const REQUIRED_ASSETS = [
   'assets/logo-light.svg', 'assets/logo-dark.svg', 'assets/banner.svg',
   'assets/social-preview.png', 'assets/favicon.svg', 'assets/icon.png',
-  'assets/how-it-works.svg', 'assets/BRANDING.md',
+  'assets/how-it-works-light.svg', 'assets/BRANDING.md',
 ];
 const PLACEHOLDERS = [
   /\bUNKNOWN\b/, /\bTBD\b/, /\bTODO\b/, /\bFIXME\b/, /\bXXX\b/,

@@ -1,6 +1,6 @@
 # Capability Atlas
 
-**1,000 sourced capabilities · 121 compatible sources · 14 categories · v3.0.0**
+**1,000 sourced capabilities · 121 compatible sources · 14 categories · v3.0.1**
 
 This atlas turns the patterns documented in the repository's research notes into a searchable set of engineering capabilities. Each entry names one capability, the source repository it was adapted from, its license, a Collestro integration target, scores, effort, and a verification check. It is not a dump of copied code: the summaries are original adaptations for an agent skill pack.
 

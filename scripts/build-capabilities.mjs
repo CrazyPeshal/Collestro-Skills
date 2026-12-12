@@ -103,10 +103,18 @@ function checkEvidence(where, evidence) {
   }
 }
 
+function previousVersionAdded() {
+  const registry = path.join(ROOT, 'skills', 'collestro-skills', 'atlas', 'registry.json');
+  if (!fs.existsSync(registry)) return new Map();
+  const { capabilities } = readJson(registry);
+  return new Map((capabilities || []).filter(e => e.slug && e.version_added).map(e => [e.slug, e.version_added]));
+}
+
 function loadData(byRepo) {
   if (!fs.existsSync(DATA)) return [];
   const files = fs.readdirSync(DATA).filter(f => /^shard-\d+\.json$/.test(f)).sort((a, b) => a.localeCompare(b, 'en', { numeric: true }));
   const entries = [];
+  const added = previousVersionAdded();
   for (const file of files) {
     const rows = readJson(path.join(DATA, file));
     if (!Array.isArray(rows)) fail(`${file}: expected a JSON array`);
@@ -164,7 +172,7 @@ function loadData(byRepo) {
         verification,
         integration,
         status: 'available',
-        version_added: VERSION,
+        version_added: added.get(slug) || VERSION,
         shard: shardNo,
         batch: Math.floor(globalIndex / BATCH_SIZE) + 1,
       });

@@ -1,4 +1,4 @@
-# Capability Roadmap — v3.0.0
+# Capability Roadmap — v3.0.1
 
 **1,000 capabilities in 40 batches of 25.** Scores are 1–5: value (leverage), complexity, risk, and fit with Collestro. Effort: S under an hour, M about a day, L multi-day. Status `available` means the entry is in the atlas, licensed, schema-valid, and queryable through `bin/capabilities.js`.
 

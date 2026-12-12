@@ -10,7 +10,7 @@
     {
       "name": "collestro-skills",
       "description": "Evidence-based skill pack: routing, 7 quality gates, Security Gate (S1-S7), a 1,000-entry Capability Atlas, and depth libraries for planning, building, debugging, reviewing, designing, securing, and shipping software.",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "author": {
         "name": "CrazyPeshal",
         "url": "https://github.com/CrazyPeshal"

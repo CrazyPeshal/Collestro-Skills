@@ -1,6 +1,6 @@
 {
   "name": "collestro-skills",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "A disciplined, evidence-based skill pack for AI coding agents, with a 1,000-entry Capability Atlas. Install into Claude Code, Antigravity, Kilo Code, OpenCode, Cursor, Windsurf, Cline, Roo Code, Copilot, Gemini CLI, Codex, Zed, Aider, or Continue.",
   "bin": {
     "collestro-skills": "./bin/collestro.js",
