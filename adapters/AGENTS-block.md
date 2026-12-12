@@ -18,7 +18,7 @@ Evidence-driven skill pack (define before building, verify before claiming, gate
 | `collestro-ship` | Use when preparing a release, configuring CI/CD, testing rollback, or responding to an incident. Makes shipping a decision with monitoring, recovery, communication, and a blameless postmortem. | `[[SKILLS_ROOT]]/collestro-ship/SKILL.md` |
 | `collestro-web` | Use when building a React, Next.js, TypeScript, or Tailwind frontend. Covers component architecture, state, data fetching, forms, performance, testing, and accessibility. | `[[SKILLS_ROOT]]/collestro-web/SKILL.md` |
 | `collestro-ai` | Use when adding an AI feature, RAG pipeline, agent, prompt, or evaluation. Enforces bounded tasks, grounded answers, human oversight, measurable quality, and cost safety. | `[[SKILLS_ROOT]]/collestro-ai/SKILL.md` |
-| `collestro-android` | Use when adding an Android app with Kotlin and Jetpack Compose. Covers architecture, Compose state, coroutines, networking, dependency injection, testing, performance, and security. | `[[SKILLS_ROOT]]/collestro-android/SKILL.md` |
+| `collestro-android` | Use when building or refactoring an Android app with Kotlin and Jetpack Compose. Covers architecture, Compose state, coroutines, networking, dependency injection, testing, performance, and security. | `[[SKILLS_ROOT]]/collestro-android/SKILL.md` |
 
 ## How to use these skills
 
