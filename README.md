@@ -14,9 +14,26 @@
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-E11D48?style=flat-square)](CONTRIBUTING.md)
 
+**Works with**
+
+[![Claude Code](https://img.shields.io/badge/Claude_Code-E11D48?style=flat-square&logo=claude)](docs/COMPATIBILITY.md)
+[![Antigravity](https://img.shields.io/badge/Antigravity-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Kilo Code](https://img.shields.io/badge/Kilo_Code-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![OpenCode](https://img.shields.io/badge/OpenCode-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Cursor](https://img.shields.io/badge/Cursor-E11D48?style=flat-square&logo=cursor)](docs/COMPATIBILITY.md)
+[![Windsurf](https://img.shields.io/badge/Windsurf-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Cline](https://img.shields.io/badge/Cline-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Roo Code](https://img.shields.io/badge/Roo_Code-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Copilot](https://img.shields.io/badge/Copilot-E11D48?style=flat-square&logo=githubcopilot)](docs/COMPATIBILITY.md)
+[![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-E11D48?style=flat-square&logo=googlegemini)](docs/COMPATIBILITY.md)
+[![Codex CLI](https://img.shields.io/badge/Codex_CLI-E11D48?style=flat-square&logo=openai)](docs/COMPATIBILITY.md)
+[![Zed](https://img.shields.io/badge/Zed-E11D48?style=flat-square)](docs/COMPATIBILITY.md)
+[![Aider](https://img.shields.io/badge/Aider-555555?style=flat-square)](docs/COMPATIBILITY.md)
+[![Continue](https://img.shields.io/badge/Continue-555555?style=flat-square)](docs/COMPATIBILITY.md)
+
 **A disciplined, evidence-based skill pack for AI coding agents — it makes agents define before building, verify before claiming, and run a Security Gate before handing anything over.**
 
-Made by [@CrazyPeshal](https://github.com/CrazyPeshal) · MIT · v2.1.0 · 11 skills · 193 depth files · no dependencies
+Made by [@CrazyPeshal](https://github.com/CrazyPeshal) · MIT · v2.2.0 · 11 skills · 193 depth files · works with 14 AI coding agents · no dependencies
 
 </div>
 
@@ -36,7 +53,7 @@ Three terms explain the design:
 - **Gates.** Seven quality gates with pass/fail/N-A marking. The Security Gate (S1–S7) ends every UI/API delivery with a `SECURITY:` report line stating what passed, what failed, and what the server must still enforce.
 - **Evidence.** Agents must state what was verified, what was not, and show the command or file behind each claim. Unbacked claims are bugs — file them.
 
-It runs on Claude Code, Claude.ai, Cursor, Codex, and anything that loads Markdown instructions. No build step, no dependencies, no network calls — it's Markdown.
+It runs natively in Claude Code, Google Antigravity, Kilo Code, OpenCode, Cursor, Windsurf, Cline, Roo Code, GitHub Copilot, Gemini CLI, Codex, and Zed — with converted adapters for Aider and Continue. Every tool-facing file is generated from the same `skills/` source, so no tool ever sees a forked copy. No build step, no dependencies, no network calls — it's Markdown.
 
 ## Why this pack
 
@@ -75,36 +92,72 @@ Depth packs (loaded only when a skill points at them): debug playbooks for flaky
 
 The red loop matters: when routing gets a case wrong, that failure becomes an eval prompt, the description gets fixed, and the harness re-measures. The pack improves the same way it asks your agents to work.
 
-## Quick start
+## Works with
+
+Native skill support (the agent discovers each `SKILL.md` on its own) in 12 tools; converted rules adapters for the other 2. Details, paths, and sources: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md).
 
 <details open>
-<summary><b>Claude Code</b></summary>
+<summary><b>Project install (one command per tool)</b></summary>
 
 ```bash
-git clone https://github.com/CrazyPeshal/Collestro-Skills.git
-cp -R Collestro-Skills/skills/* ~/.claude/skills/   # each folder is one skill (SKILL.md inside)
+# from a clone of this repository:
+./install.sh --tool claude        # Claude Code      -> .claude/skills/
+./install.sh --tool antigravity   # Antigravity      -> .agents/skills/ + AGENTS.md
+./install.sh --tool kilo          # Kilo Code        -> .kilo/skills/ + AGENTS.md
+./install.sh --tool opencode      # OpenCode         -> .opencode/skills/ + AGENTS.md
+./install.sh --tool cursor        # Cursor           -> .cursor/skills/ + AGENTS.md
+./install.sh --tool windsurf      # Windsurf         -> .windsurf/skills/ + AGENTS.md
+./install.sh --tool cline         # Cline            -> .cline/skills/ + AGENTS.md
+./install.sh --tool roo           # Roo Code         -> .roo/skills/ + AGENTS.md
+./install.sh --tool copilot       # GitHub Copilot   -> .github/skills/ + copilot-instructions.md
+./install.sh --tool gemini        # Gemini CLI       -> .gemini/skills/ + GEMINI.md
+./install.sh --tool codex         # Codex CLI        -> .agents/skills/ + AGENTS.md
+./install.sh --tool zed           # Zed              -> .agents/skills/ + AGENTS.md
+./install.sh --tool continue      # Continue         -> .continue/rules/ (converted)
+./install.sh --tool aider         # Aider            -> CONVENTIONS.md (converted)
+./install.sh --tool all           # every tool at once (shared .agents/skills/ + .claude/skills/)
 ```
+
+On Windows use `./install.ps1` with the same flags; without a clone, use
+`npx github:CrazyPeshal/Collestro-Skills add --tool opencode`. Add
+`--scope global` for the tool's user-level directory, `--skills a,b` for a
+subset, `--dry-run` to preview, `--uninstall` to restore the prior state.
+
 </details>
 
 <details>
-<summary><b>Claude.ai</b></summary>
+<summary><b>Claude Code via the plugin marketplace</b></summary>
+
+```
+/plugin marketplace add CrazyPeshal/Collestro-Skills
+/plugin install collestro-skills@collestro-skills
+```
+
+The repository root is the plugin (`.claude-plugin/plugin.json`), so the pack updates with the marketplace.
+</details>
+
+<details>
+<summary><b>Claude.ai (Projects)</b></summary>
 
 Paste the full text of the `SKILL.md` file(s) you need into Project instructions — or attach the repo and start with `skills/collestro-skills/SKILL.md`, which routes to the others.
 </details>
 
 <details>
-<summary><b>Cursor / Codex</b></summary>
+<summary><b>Global installs</b></summary>
 
 ```bash
-# Cursor — one .md rule per skill, named after the skill
-mkdir -p .cursor/rules && for d in skills/*/; do cp "$d/SKILL.md" ".cursor/rules/$(basename "$d").md"; done
-
-# Codex — same shape
-mkdir -p ~/.codex/instructions && for d in skills/*/; do cp "$d/SKILL.md" "$HOME/.codex/instructions/$(basename "$d").md"; done
+./install.sh --tool claude   --scope global    # -> ~/.claude/skills/
+./install.sh --tool opencode --scope global    # -> ~/.config/opencode/skills/ + global AGENTS.md
+./install.sh --tool codex    --scope global    # -> ~/.codex/skills/
+./install.sh --tool zed      --scope global    # -> ~/.agents/skills/
 ```
+
+See [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md) for each tool's global path.
 </details>
 
-**Verify it loaded:** ask your agent *"Which collestro skills are active, and what would route a vague one-liner?"* — the meta-skill should name the routing order and the definition gate. More detail in [docs/getting-started.md](docs/getting-started.md).
+**Verify it works** (per tool): Claude Code `/skills` should list the 11 collestro skills; Gemini CLI `/skills list` likewise; OpenCode/Cursor/Windsurf/Cline/Roo/Copilot/Zed/Antigravity/Kilo — ask the agent *"Which collestro skills are installed, and what would route a vague one-liner?"* — it should name the router (`collestro-skills`), the routing order, and the definition gate. For Aider: `aider --read CONVENTIONS.md`, then ask the same. If nothing loads, re-run the installer with `--dry-run` and compare the printed paths with your tool's docs.
+
+More detail in [docs/getting-started.md](docs/getting-started.md).
 
 ## Usage examples
 
@@ -153,33 +206,41 @@ Collestro-Skills/
 ├── skills/                 11 skill folders — each with a SKILL.md entry point
 │   └── collestro-<name>/   depth libraries: laws/ rules/ workflows/ examples/
 │                           checklists/ templates/ references/ faq/ sources/
+├── adapters/               generated install assets: AGENTS-block, tool routers,
+│   └── rules/              per-skill rules for cursor/windsurf/antigravity/continue
+├── .claude-plugin/         plugin.json + marketplace.json (Claude Code /plugin)
+├── bin/collestro.js        npx installer (same logic as install.sh / install.ps1)
+├── install.sh / .ps1       installers: --tool --scope --skills --mode --dry-run --uninstall
 ├── assets/                 logo (light/dark), banner, social preview, favicon,
 │                           icon, how-it-works diagram, BRANDING.md
 ├── evals/                  prompts.json (30), RUBRIC.md, run.mjs, score.mjs, runs/
 ├── examples/               5 verifiable before/after pairs
-├── docs/                   getting-started guide (+ landing page for GitHub Pages)
+├── docs/                   getting-started, COMPATIBILITY (per-tool docs), ADDING-A-TOOL,
+│                           (+ landing page for GitHub Pages)
 ├── icons/                  favicon PNGs referenced by manifest.json
-├── scripts/                validate.mjs + check-links.mjs (CI runs both)
+├── scripts/                validate.mjs, check-links.mjs, build-adapters.mjs,
+│                           smoke-tests.mjs, secrets-allowlist.txt (CI runs all)
+├── AGENTS.md               generated universal entry point (read by 10+ agents)
 ├── AUDIT.md                the read-only audit that started the maintenance pass
 ├── REPORT.md               the knowledge-base expansion report (counts + reasons)
 ├── SOURCES.md              ingestion log for the 139 source repositories
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v2.1.0)
+├── CHANGELOG.md            semver history (currently v2.2.0)
 └── manifest.json           plugin manifest (icons, version, description)
 ```
 
 ## Roadmap
 
 - **Finish the execution-phase eval** — 24 prompts remaining, resumable in one command (`evals/HANDOFF.md`); publish the full pass-rate table.
-- **v2.2.0 depth, evidence-gated** — API design and data/SQL reference packs, only if eval prompts for those areas fail first ([RELEASE_PLAN.md](RELEASE_PLAN.md)).
-- **Host-specific packaging** — Claude Code plugin, Cursor rules, and Codex formats generated from the same skill files, not forked.
+- **v2.3.0 depth, evidence-gated** — API design and data/SQL reference packs, only if eval prompts for those areas fail first ([RELEASE_PLAN.md](RELEASE_PLAN.md)).
 - **Eval automation on CI** — nightly route-phase run with a diff report on PRs that touch `skills/`; blocked until the repo has a trusted runner and key.
 - **Trigger hardening from real usage** — wrong-routing reports via the issue template become new eval prompts, then description fixes.
+- **Per-tool quirks worth adopting** — Cursor `paths:` frontmatter for file-scoped skills; Gemini CLI `context.fileName` recipe for AGENTS.md readers; Codex project-level skills if OpenAI documents them.
 - **Localization** — the pack is English-only today.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) — the short version: evidence over adjectives, smallest sufficient change, and your PR carries an eval delta (pass rate + routing accuracy before/after). CI validates skill frontmatter, line limits, placeholders, and links on every push. New skills start with the [skill proposal template](.github/ISSUE_TEMPLATE/skill_proposal.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) — the short version: evidence over adjectives, smallest sufficient change, and your PR carries an eval delta (pass rate + routing accuracy before/after). CI validates skill frontmatter, line limits, placeholders, links, adapter sync, and installer smoke tests on every push (Linux, macOS, Windows). New skills start with the [skill proposal template](.github/ISSUE_TEMPLATE/skill_proposal.md); adding support for a new coding agent is documented in [docs/ADDING-A-TOOL.md](docs/ADDING-A-TOOL.md).
 
 Security issues: [SECURITY.md](SECURITY.md) — do not open a public issue. Code of conduct: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
 
