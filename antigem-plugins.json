@@ -1,0 +1,82 @@
+{
+  "name": "Collestro Skills",
+  "plugins": [
+    {
+      "path": "skills/collestro-skills",
+      "id": "collestro-skills",
+      "name": "Collestro Skills",
+      "version": "3.0.1",
+      "description": "Use when planning, building, reviewing, debugging, designing, securing, or shipping software or interfaces. Routes the task to the right Collestro skill, enforces quality gates, and prevents generic, unverified, or over-engineered output."
+    },
+    {
+      "path": "skills/collestro-plan",
+      "id": "collestro-plan",
+      "name": "Collestro Plan",
+      "version": "3.0.1",
+      "description": "Use before building or refactoring anything non-trivial. Turns a vague request into a defined problem, inspects the existing project, chooses an architecture, decomposes the work, and records the decision."
+    },
+    {
+      "path": "skills/collestro-build",
+      "id": "collestro-build",
+      "name": "Collestro Build",
+      "version": "3.0.1",
+      "description": "Use when implementing a feature, fixing a bug, or refactoring. Enforces small slices, test-driven behavior, real-environment verification, and honest reporting of what was and was not verified."
+    },
+    {
+      "path": "skills/collestro-debug",
+      "id": "collestro-debug",
+      "name": "Collestro Debug",
+      "version": "3.0.1",
+      "description": "Use when a bug is not explained by the first hypothesis, a failure is intermittent, or an incident needs root-cause analysis. Replaces guessing with reproduction, evidence, hypotheses, and regression testing."
+    },
+    {
+      "path": "skills/collestro-review",
+      "id": "collestro-review",
+      "name": "Collestro Review",
+      "version": "3.0.1",
+      "description": "Use when reviewing a pull request, auditing code, or checking a change for security, performance, and regressions. Reviews the design before the syntax and separates blocking issues from suggestions."
+    },
+    {
+      "path": "skills/collestro-design",
+      "id": "collestro-design",
+      "name": "Collestro Design",
+      "version": "3.0.1",
+      "description": "Senior-level UI/UX design and front-end craft. Use when designing, building, redesigning, critiquing, or polishing any interface - websites, landing pages, dashboards, mobile screens, design systems, components, forms, onboarding, checkout, emails, or when the user says \"make it beautiful / professional / premium / better / not AI-looking\". Enforces subject-specific visual direction, tokens, accessibility, meaningful motion, and a craft layer, then hands off to the collestro-secure gate before delivery."
+    },
+    {
+      "path": "skills/collestro-secure",
+      "id": "collestro-secure",
+      "name": "Collestro Secure",
+      "version": "3.0.1",
+      "description": "Use before handing over any code, interface, or release, and whenever the task involves a security review, threat model, hardening, authentication, forms, user input, third-party scripts, secrets, or privacy. Runs a severity-ranked Security Gate (BLOCK, WARN, NOTE) and appends a short security report to the delivery."
+    },
+    {
+      "path": "skills/collestro-ship",
+      "id": "collestro-ship",
+      "name": "Collestro Ship",
+      "version": "3.0.1",
+      "description": "Use when preparing a release, configuring CI/CD, testing rollback, or responding to an incident. Makes shipping a decision with monitoring, recovery, communication, and a blameless postmortem."
+    },
+    {
+      "path": "skills/collestro-web",
+      "id": "collestro-web",
+      "name": "Collestro Web",
+      "version": "3.0.1",
+      "description": "Use when building a React, Next.js, TypeScript, or Tailwind frontend. Covers component architecture, state, data fetching, forms, performance, testing, and accessibility."
+    },
+    {
+      "path": "skills/collestro-ai",
+      "id": "collestro-ai",
+      "name": "Collestro AI",
+      "version": "3.0.1",
+      "description": "Use when adding an AI feature, RAG pipeline, agent, prompt, or evaluation. Enforces bounded tasks, grounded answers, human oversight, measurable quality, and cost safety."
+    },
+    {
+      "path": "skills/collestro-android",
+      "id": "collestro-android",
+      "name": "Collestro Android",
+      "version": "3.0.1",
+      "description": "Use when building or refactoring an Android app with Kotlin and Jetpack Compose. Covers architecture, Compose state, coroutines, networking, dependency injection, testing, performance, and security."
+    }
+  ]
+}
