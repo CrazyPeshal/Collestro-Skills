@@ -75,7 +75,7 @@ global_skills() {
   case "$1" in
     claude) echo ".claude/skills" ;;
     antigravity) echo ".gemini/config/skills" ;;
-    kilo) echo ".kilo/skills" ;;
+    kilo) echo ".config/kilo/skills" ;;
     opencode) echo ".config/opencode/skills" ;;
     cursor) echo ".cursor/skills" ;;
     windsurf) echo ".config/devin/skills" ;;
@@ -123,7 +123,7 @@ USES_SUBSET=0
 # filter generated skill-index rows + router bullet for subsets
 filter_content() { # $1 = content with markers already substituted
   if [ "$USES_SUBSET" = "0" ]; then printf '%s' "$1"; return; fi
-  printf '%s\n' "$1" | awk -v sel=" $SELECTED" '{
+  printf '%s\n' "$1" | awk -v sel=" $SELECTED " '{
     if ($0 ~ /^\| `[^`]+` \|/) {
       line=$0; sub(/^\| `/,"",line); sub(/`.*/,"",line);
       if (index(sel, " " line " ") == 0) next;
@@ -184,7 +184,7 @@ if [ "$UNINSTALL" = "1" ]; then
   fi
   REMOVED=""
   while IFS= read -r line; do
-    kind="${line%% *}"
+    kind="${line%% *}" 
     target="${line#* }"
     if [ "$PROJECT_DIR" = "/" ]; then p="$target"; else p="$PROJECT_DIR/$target"; fi
     case "$target" in /*) p="$target" ;; esac

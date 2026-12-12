@@ -6,6 +6,9 @@
     "collestro-skills": "./bin/collestro.js"
   },
   "type": "module",
+  "scripts": {
+    "test": "node scripts/validate.mjs && node scripts/check-links.mjs && node scripts/build-adapters.mjs && git diff --exit-code && node scripts/smoke-tests.mjs"
+  },
   "license": "MIT",
   "author": "CrazyPeshal <crazy.peshal@gmail.com>",
   "repository": {
