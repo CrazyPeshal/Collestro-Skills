@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Collestro-Skills">
-<title>Collestro-Skills</title>
-  <rect x="88.0" y="88.0" width="336.0" height="77.0" fill="#111111"/>
-  <rect x="88.0" y="88.0" width="77.0" height="336.0" fill="#111111"/>
-  <rect x="88.0" y="347.0" width="336.0" height="77.0" fill="#111111"/>
-  <rect x="284.0" y="186.0" width="140.0" height="140.0" fill="#E11D48"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Collestro-Skills"><title>Collestro-Skills</title><rect x="0" y="0" width="512" height="512" fill="#111111"/><path d="M64 64H448V448H64Z M152 152H360V360H152Z" fill="#F7F3EC" fill-rule="evenodd"/><rect x="188" y="188" width="136" height="136" fill="#E11D48"/></svg>
