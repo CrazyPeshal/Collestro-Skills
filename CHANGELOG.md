@@ -2,6 +2,17 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.0.0 (2026-12-12 — the Capability Atlas)
+
+### Added — 1,000 sourced capabilities
+
+- **Capability Atlas**: 1,000 capability entries derived from the 139 repositories already logged in [SOURCES.md](SOURCES.md) — not a new external list. Each entry names one capability, its source repository, license, category, value/complexity/risk/fit scores, effort, Collestro integration target, and a concrete verification check. Entries are original adaptations of the documented patterns; no source code is copied.
+- **License review**: all 139 sources checked. 121 permissive sources contribute capabilities (MIT, Apache-2.0, BSD, ISC, PostgreSQL, public domain, CC0, CC BY). 18 are excluded with a recorded reason — copyleft/source-available licenses (AGPL/GPL/CC BY-SA/FSL), undetected licenses that could not be confirmed, and unavailable repositories. Two brief URLs that had moved (`OWASP/juice-shop`, `readthedocs/sphinx`) were resolved to their current repositories. Full table: [capabilities/LICENSE-REVIEW.md](capabilities/LICENSE-REVIEW.md).
+- **`capabilities` CLI** (`bin/capabilities.js`, wired as an npm bin): `search` (AND-ranked across name, tags, summary, category), `list` (category/source/tag/license/value/risk/effort filters, six sort orders), `show` (scores, evidence, verification, integration path), `stats` (category histogram, license and source breakdown), and `validate`. JSON output, deterministic exit codes, no network calls.
+- **Generated artifact chain**: `scripts/build-capabilities.mjs` turns `capabilities/data/shard-*.json` into the 1,000-entry registry, per-category pages, [CATALOG.md](CATALOG.md), [ROADMAP.md](ROADMAP.md), and [PROGRESS.md](PROGRESS.md). `scripts/validate-capabilities.mjs` is the structural gate (exact count, sequential IDs, unique slugs/names/summaries, licensed sources, real evidence files and sections, integration paths, assignment budgets). `scripts/test-capabilities.mjs` covers registry invariants and CLI behavior. All three run in `npm test`.
+- **Router integration**: `collestro-skills` now tells agents to query the atlas only when the specialist depth files do not cover a concern, load at most five entries, cite the `CAP-####` ID, and run the entry's verification. The atlas is discovery, not a second prompt dump.
+- **Progress discipline**: entries were produced in four 250-entry shards and are reported as 40 batches of 25 in [PROGRESS.md](PROGRESS.md), with a coverage check against the per-source assignment budgets.
+
 ## v2.2.0 (2026-12-11 — works with 14 AI coding agents)
 
 ### Added — multi-agent compatibility (2026-12-11)

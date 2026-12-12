@@ -7,9 +7,7 @@ description: Use when planning, building, reviewing, debugging, designing, secur
 
 Collestro is a discipline, not a template. It exists to make engineering decisions explicit, evidence-based, and verifiable. The name comes from the idea that a few self-evident principles, applied consistently, produce better systems than a hundred context-dependent rules.
 
-**Author:** @CrazyPeshal
-**Version:** 2.0.0
-**License:** MIT
+**Author:** @CrazyPeshal · **Version:** 3.0.0 · **License:** MIT
 
 ## When to activate
 
@@ -53,6 +51,10 @@ Use this table to select the next skill. Activate only what the task needs; thre
 | Android, Kotlin, Compose, coroutines | `collestro-android` | `collestro-build`, `collestro-review` |
 | React, Next.js, TypeScript, frontend | `collestro-web` | `collestro-build`, `collestro-design` |
 | Security review, threat model, hardening, auth, forms, secrets | `collestro-secure` | `collestro-review`, `collestro-ship` |
+
+## Capability Atlas
+
+When the specialist skills do not cover a concern, query the 1,000-entry [Capability Atlas](atlas/README.md) instead of guessing: `node bin/capabilities.js search "focus management"`. Load at most five entries, cite the `CAP-####` ID in the delivery evidence, and run the entry's verification. Never load the full atlas.
 
 ## Non-negotiables
 

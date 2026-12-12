@@ -1,0 +1,265 @@
+{
+  "shard": 1,
+  "entries": 270,
+  "repos": [
+    {
+      "repo": "OWASP/NodeGoat",
+      "url": "https://github.com/OWASP/NodeGoat",
+      "group": "collestro-secure",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 25
+    },
+    {
+      "repo": "VoltAgent/awesome-agent-skills",
+      "url": "https://github.com/VoltAgent/awesome-agent-skills",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 12
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "group": "collestro-secure",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 20
+    },
+    {
+      "repo": "docker/compose",
+      "url": "https://github.com/docker/compose",
+      "group": "collestro-ship",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/backend-framework-repos.md",
+        "skills/collestro-web/sources/frontend-framework-repos.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "url": "https://github.com/freeCodeCamp/freeCodeCamp",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "BSD-3-Clause",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 9
+    },
+    {
+      "repo": "github/awesome-copilot",
+      "url": "https://github.com/github/awesome-copilot",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 15
+    },
+    {
+      "repo": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "group": "collestro-secure",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "google/eng-practices",
+      "url": "https://github.com/google/eng-practices",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "CC-BY-3.0",
+      "license_status": "compatible",
+      "attribution_required": true,
+      "evidence_files": [
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 11
+    },
+    {
+      "repo": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "group": "collestro-secure",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 17
+    },
+    {
+      "repo": "google/styleguide",
+      "url": "https://github.com/google/styleguide",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "CC-BY-3.0",
+      "license_status": "compatible",
+      "attribution_required": true,
+      "evidence_files": [
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 11
+    },
+    {
+      "repo": "juice-shop/juice-shop",
+      "url": "https://github.com/juice-shop/juice-shop",
+      "group": "collestro-secure",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 17
+    },
+    {
+      "repo": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "group": "collestro-ship",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "group": "collestro-ship",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 25
+    },
+    {
+      "repo": "public-apis/public-apis",
+      "url": "https://github.com/public-apis/public-apis",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 17
+    },
+    {
+      "repo": "sindresorhus/awesome",
+      "url": "https://github.com/sindresorhus/awesome",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "CC0-1.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/frontend-framework-repos.md"
+      ],
+      "entry_count": 3
+    },
+    {
+      "repo": "whatif-dev/skills-awesome-agent-skills",
+      "url": "https://github.com/whatif-dev/skills-awesome-agent-skills",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 6
+    },
+    {
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "group": "collestro-skills (meta / agent methodology)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-skills/sources/superpowers.md",
+        "skills/collestro-web/sources/backend-framework-repos.md",
+        "skills/collestro-web/sources/frontend-framework-repos.md"
+      ],
+      "entry_count": 4
+    }
+  ]
+}

@@ -1,13 +1,17 @@
 {
   "name": "collestro-skills",
-  "version": "2.2.0",
-  "description": "A disciplined, evidence-based skill pack for AI coding agents. Install into Claude Code, Antigravity, Kilo Code, OpenCode, Cursor, Windsurf, Cline, Roo Code, Copilot, Gemini CLI, Codex, Zed, Aider, or Continue.",
+  "version": "3.0.0",
+  "description": "A disciplined, evidence-based skill pack for AI coding agents, with a 1,000-entry Capability Atlas. Install into Claude Code, Antigravity, Kilo Code, OpenCode, Cursor, Windsurf, Cline, Roo Code, Copilot, Gemini CLI, Codex, Zed, Aider, or Continue.",
   "bin": {
-    "collestro-skills": "./bin/collestro.js"
+    "collestro-skills": "./bin/collestro.js",
+    "capabilities": "./bin/capabilities.js"
   },
   "type": "module",
   "scripts": {
-    "test": "node scripts/validate.mjs && node scripts/check-links.mjs && node scripts/build-adapters.mjs && git diff --exit-code && node scripts/smoke-tests.mjs"
+    "build:capabilities": "node scripts/build-capabilities.mjs",
+    "validate:capabilities": "node scripts/validate-capabilities.mjs",
+    "test:capabilities": "node scripts/test-capabilities.mjs",
+    "test": "node scripts/validate.mjs && node scripts/check-links.mjs && node scripts/build-adapters.mjs && node scripts/build-capabilities.mjs --check && node scripts/validate-capabilities.mjs && node scripts/test-capabilities.mjs && git diff --exit-code && node scripts/smoke-tests.mjs"
   },
   "license": "MIT",
   "author": "CrazyPeshal <crazy.peshal@gmail.com>",

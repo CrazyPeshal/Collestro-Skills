@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/readme-hero-dark.svg">
-  <img src="assets/readme-hero-light.svg" alt="Collestro-Skills — define before building, verify before claiming, gate before shipping. 11 skills, 193 depth files, 14 AI agents, 0 dependencies, 7 quality gates." width="100%">
+  <img src="assets/readme-hero-light.svg" alt="Collestro-Skills — define before building, verify before claiming, gate before shipping. 11 skills, 208 depth files, 1,000 capabilities, 14 AI agents, 0 dependencies, 7 quality gates." width="100%">
 </picture>
 
 # Collestro-Skills
@@ -10,7 +10,7 @@
 **A disciplined, evidence-based skill pack for AI coding agents. Define before building, verify before claiming, gate before shipping.**
 
 [![License: MIT](https://img.shields.io/github/license/CrazyPeshal/Collestro-Skills?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-2.2.0-E11D48?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.0.0-E11D48?style=flat-square)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/CrazyPeshal/Collestro-Skills/validate.yml?branch=main&style=flat-square&label=CI)](https://github.com/CrazyPeshal/Collestro-Skills/actions/workflows/validate.yml)
 [![Stars](https://img.shields.io/github/stars/CrazyPeshal/Collestro-Skills?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills)
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
@@ -24,7 +24,7 @@ Made by [@CrazyPeshal](https://github.com/CrazyPeshal) · MIT · 0 dependencies 
 
 > **AI agents fail in predictable ways:** they code before defining the problem, claim "done" without evidence, ship XSS sinks, and produce pages that look like every other AI page. Collestro-Skills is the countermeasure — **define before building, verify before claiming, gate before shipping.**
 
-**On this page:** [Quick start](#quick-start) · [Proof](#proof-not-promises) · [The problem](#the-problem-this-pack-fixes) · [What it is](#what-is-collestro-skills) · [The skills](#the-skills) · [How it works](#how-it-works) · [Compatibility](#works-with-14-ai-coding-agents) · [Evals](#measured-not-claimed) · [FAQ](#faq)
+**On this page:** [Quick start](#quick-start) · [Proof](#proof-not-promises) · [The problem](#the-problem-this-pack-fixes) · [What it is](#what-is-collestro-skills) · [The skills](#the-skills) · [How it works](#how-it-works) · [Compatibility](#works-with-14-ai-coding-agents) · [Evals](#measured-not-claimed) · [Atlas](#capability-atlas) · [FAQ](#faq)
 
 ---
 
@@ -97,14 +97,14 @@ Every row below is a documented failure mode with a named countermeasure inside 
 | Declares "done" when the tests never ran | Every delivery ends with an evidence block: what was run, what passed, what was **not** verified |
 | Ships XSS sinks and localStorage passwords | The S1–S7 **Security Gate** ends every UI/API handover with a report: pass/fail/N-A, exceptions, and what the server must still enforce |
 | Produces output that looks like every other AI result | The design skill ships an **anti-default fingerprint catalog** (gradients, emoji icons, invented testimonials) and a craft layer to remove them |
-| Drowns the context window in one giant prompt | A router loads **3–5 specialists** per task; the 193 depth files load only when a skill points at them |
+| Drowns the context window in one giant prompt | A router loads **3–5 specialists** per task; the 208 depth files load only when a skill points at them |
 | Over-engineers | **"Smallest sufficient change"** is a non-negotiable; over-process is itself a listed failure mode |
 
 ---
 
 ## What is Collestro-Skills?
 
-A **skill** is a Markdown instruction file (`skills/<name>/SKILL.md`) with a name, a trigger description, and a workflow your coding agent loads when a task matches. Collestro-Skills is a pack of 11 such skills plus **193 depth files** — 336,564 lines of Markdown — laws, rule catalogs, workflows, checklists, templates, examples, FAQs, and per-repository source notes — that encode the discipline of a good senior engineer as **routes, gates, and checklists**. One rule sits above all others: **every claim must be backed by evidence in the repo.**
+A **skill** is a Markdown instruction file (`skills/<name>/SKILL.md`) with a name, a trigger description, and a workflow your coding agent loads when a task matches. Collestro-Skills is a pack of 11 such skills plus **208 depth files** — 337,716 lines of Markdown — laws, rule catalogs, workflows, checklists, templates, examples, FAQs, and per-repository source notes — that encode the discipline of a good senior engineer as **routes, gates, and checklists**. One rule sits above all others: **every claim must be backed by evidence in the repo.**
 
 | Concept | What it means |
 |---|---|
@@ -129,7 +129,7 @@ The router is always loaded; it picks 3–5 specialists per task. Every entry po
 
 | Skill | Use it when | Lines |
 |---|---|---|
-| <img src="assets/icons/router.svg" width="18" alt=""> [`collestro-skills`](skills/collestro-skills/SKILL.md) | Always loaded: routes the task to the right specialist, enforces the 7 gates | 245 |
+| <img src="assets/icons/router.svg" width="18" alt=""> [`collestro-skills`](skills/collestro-skills/SKILL.md) | Always loaded: routes the task to the right specialist, enforces the 7 gates | 247 |
 | <img src="assets/icons/plan.svg" width="18" alt=""> [`collestro-plan`](skills/collestro-plan/SKILL.md) | A vague request, a refactor, or an architecture decision needs to become a defined problem + verifiable slices | 159 |
 | <img src="assets/icons/build.svg" width="18" alt=""> [`collestro-build`](skills/collestro-build/SKILL.md) | Implementing anything: small slices, test-first behavior, honest "what I did not verify" reporting | 159 |
 | <img src="assets/icons/debug.svg" width="18" alt=""> [`collestro-debug`](skills/collestro-debug/SKILL.md) | A bug that isn't explained by the first hypothesis: reproduce → evidence → ranked hypotheses → root cause + regression test | 145 |
@@ -151,6 +151,27 @@ The router is always loaded; it picks 3–5 specialists per task. Every entry po
 - **Anti-default fingerprint field guide** and six filled token sets for distinct subject worlds
 - **Per-skill laws, rule catalogs, workflows, checklists, annotated example libraries, templates, FAQs, and per-repository source notes** for 136 of the 139 source repos — see [SOURCES.md](SOURCES.md)
 - Every file is indexed in [INDEX.md](INDEX.md).
+
+---
+
+## Capability Atlas
+
+Beyond the specialist skills, v3.0.0 ships **1,000 sourced capabilities** — one capability per entry, drawn from the 139 repositories already logged in [SOURCES.md](SOURCES.md). Each entry records its source repository, license, category, value / complexity / risk / fit scores, effort, the Collestro file it integrates into, and a concrete verification check. Entries are original adaptations of documented patterns, not copied code.
+
+The atlas is a search tool, not a second prompt. The router loads it only when a specialist's depth files do not cover the concern, then asks for at most five entries and the `CAP-####` ID in the delivery evidence.
+
+```bash
+node bin/capabilities.js search "race condition" --limit 5
+node bin/capabilities.js list --category security --min-value 4 --sort risk
+node bin/capabilities.js show CAP-0042
+node bin/capabilities.js stats
+```
+
+- **[CATALOG.md](CATALOG.md)** — every capability by category, with its source.
+- **[ROADMAP.md](ROADMAP.md)** — scores and effort for all 1,000, ranked for planning.
+- **[PROGRESS.md](PROGRESS.md)** — the 40-batch integration record.
+- **[License review](capabilities/LICENSE-REVIEW.md)** — all 139 sources reviewed; 121 passed, 89 contribute entries, 18 excluded with reasons (copyleft, source-available, unconfirmed, or unavailable).
+- **[Atlas usage guide](skills/collestro-skills/atlas/README.md)** and **[full guide](docs/CAPABILITY-ATLAS.md)** — how an agent should query it without flooding context.
 
 ---
 
@@ -318,7 +339,7 @@ The execution phase is resumable in one command (see `evals/HANDOFF.md`); the fu
 <details>
 <summary><b>Is this a prompt library?</b></summary>
 
-It is Markdown, but selective Markdown. One 245-line router picks 3–5 specialists per task; the 193 depth files load only when a skill points at them. Nothing here is a single giant system prompt.
+It is Markdown, but selective Markdown. One 247-line router picks 3–5 specialists per task; the 208 depth files load only when a skill points at them. Nothing here is a single giant system prompt.
 
 </details>
 
@@ -372,6 +393,9 @@ Collestro-Skills/
 │   └── rules/              per-skill rules for cursor/windsurf/antigravity/continue
 ├── .claude-plugin/         plugin.json + marketplace.json (Claude Code /plugin)
 ├── bin/collestro.js        npx installer (same logic as install.sh / install.ps1)
+├── bin/capabilities.js     atlas CLI: search / list / show / stats / validate
+├── capabilities/           source license review, per-source budgets, shard data
+├── skills/collestro-skills/atlas/   registry.json + generated category pages
 ├── install.sh / .ps1       installers: --tool --scope --skills --mode --dry-run --uninstall
 ├── assets/                 hero (light/dark), logo (light/dark), banner, social preview,
 │                           favicon, icon, gates (light/dark), how-it-works (light/dark),
@@ -382,13 +406,17 @@ Collestro-Skills/
 │                           (+ landing page for GitHub Pages)
 ├── icons/                  favicon PNGs referenced by manifest.json
 ├── scripts/                validate.mjs, check-links.mjs, build-adapters.mjs,
-│                           smoke-tests.mjs, secrets-allowlist.txt (CI runs all)
+│                           build-capabilities.mjs, validate-capabilities.mjs,
+│                           test-capabilities.mjs, smoke-tests.mjs (CI runs all)
 ├── AGENTS.md               generated universal entry point (read by 10+ agents)
 ├── AUDIT.md                the read-only audit that started the maintenance pass
 ├── REPORT.md               the knowledge-base expansion report (counts + reasons)
 ├── SOURCES.md              ingestion log for the 139 source repositories
+├── CATALOG.md              the 1,000 capabilities, grouped by category
+├── ROADMAP.md              scores and effort for all 1,000 capabilities
+├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v2.2.0)
+├── CHANGELOG.md            semver history (currently v3.0.0)
 └── manifest.json           plugin manifest (icons, version, description)
 ```
 
@@ -398,6 +426,7 @@ Collestro-Skills/
 
 | Item | State |
 |---|---|
+| v3.0.0 Capability Atlas — 1,000 licensed, scored capabilities with CLI, tests, and router integration ([CATALOG.md](CATALOG.md)) | `shipped` |
 | Finish the execution-phase eval — 24 prompts remaining, resumable in one command (`evals/HANDOFF.md`); publish the full pass-rate table | `next up` |
 | v2.3.0 depth packs (API design, data/SQL) — added only if eval prompts in those areas fail first ([RELEASE_PLAN.md](RELEASE_PLAN.md)) | `evidence-gated` |
 | Eval automation on CI — nightly route-phase run with a diff report on PRs that touch `skills/` | `blocked until the repo has a trusted runner and key` |

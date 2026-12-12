@@ -1,0 +1,20 @@
+# Automation capabilities
+
+**13 entries.** Part of the [Capability Atlas](../README.md). Load at most five at a time; cite the capability ID and run its verification check.
+
+| ID | Capability | Source | V/F | Effort | Summary |
+|---|---|---|---|---:|---|
+| CAP-0018 | Drift Is the Default | [whatif-dev/skills-awesome-agent-skills](https://github.com/whatif-dev/skills-awesome-agent-skills) | 3/4 | S | Drift is the default. Any copy that is not regenerated from its source diverges over time. This is why gptnius/skills-library (section 5) rebuilds from upstream sources with a script instead of vendoring, and why wshobson/agents (section 7) generates harness artifacts… |
+| CAP-0163 | Redact in Artifacts | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 4/4 | S | Redact in artifacts: run CI reports with --redact so the gate report never becomes itself a leak channel. |
+| CAP-0170 | In Gate Terms Gitleaks Is One | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 3/4 | S | In gate terms, Gitleaks is one of the two secrets scanners (the other being TruffleHog, Section 11): fast, regex-based, repository-history aware, and straightforward to wire into pre-commit and CI. |
+| CAP-0171 | As a Developer Convenience | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | 3/4 | S | As a developer convenience; CI runs the authoritative scan. |
+| CAP-0295 | Every Pipeline Must Be Present and Listed | [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 4/4 | M | Every pipeline must be present and listed; a missing pipeline is a silent regression in coverage that no app-side error will reveal. |
+| CAP-0371 | Address Privacy | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 3/4 | S | Address privacy: street and district only, no house number, postcode, or coordinates; no register or VAT numbers; no phone in a real format; contacts on .example domains. |
+| CAP-0407 | Waiver Discipline | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 4/4 | S | Waiver discipline: per-file disable comments must match a finding; --report-unused-ignores fails CI on stale waivers; brand exceptions are recorded with a reason (--reason "Brand font"). Waivers are auditable, not invisible. |
+| CAP-0413 | Anti-default as Detection | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 3/4 | S | Anti-default as detection. The tells (purple-to-blue gradients, Inter everywhere, cards in cards, icon tiles above headings) are enumerated and turned into rules with IDs - the same move unslop makes, but enforced mechanically in CI. |
+| CAP-0459 | Verify the Registry Data Format Before Editing | [ibelick/ui-skills](https://github.com/ibelick/ui-skills) | 3/4 | S | Verify the registry data format before editing: entries missing rawUrl or topics break the downstream JSON, txt, and llms.txt surfaces, not just one page. |
+| CAP-0482 | Fallback Stacks Are Mandatory for a Type | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | 3/4 | S | Fallback stacks are mandatory for a type change; .woff2 is the format to serve, .woff only for an old browser matrix, .ttf/.otf only when nothing else exists. |
+| CAP-0691 | The Standard Toolchain Commands as CI Gates | [rust-lang/rust](https://github.com/rust-lang/rust) | 3/4 | S | Use the standard toolchain commands as CI gates: fmt, clippy, test, build. |
+| CAP-0751 | A Starter-pack Script Downloads Fp32 and Bfloat16 | [karpathy/llm.c](https://github.com/karpathy/llm.c) | 3/4 | M | A starter-pack script downloads fp32 and bfloat16 GPT-2 weights, a debug state for unit testing, the GPT-2 tokenizer, and tokenized tinyshakespeare. |
+| CAP-0868 | Confirm Configuration Format Against the Docs | [continuedev/continue](https://github.com/continuedev/continue) | 4/4 | M | Confirm configuration format against the docs for the version in hand : older material uses a JSON configuration, later generations use YAML; mixing them is the most common integration failure. |
+

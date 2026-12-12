@@ -2,8 +2,8 @@
   "manifest_version": 3,
   "id": "collestro-skills",
   "name": "Collestro-Skills",
-  "version": "2.2.0",
-  "description": "A disciplined, evidence-based skill system for planning, designing, building, reviewing, debugging, securing, and shipping software and interfaces, with a built-in Security Gate and craft layer. Made by @CrazyPeshal",
+  "version": "3.0.0",
+  "description": "A disciplined, evidence-based skill system for planning, designing, building, reviewing, debugging, securing, and shipping software and interfaces, plus a 1,000-entry Capability Atlas, with a built-in Security Gate and craft layer. Made by @CrazyPeshal",
   "icons": {
     "96": "icons/favicon-96x96.png",
     "192": "icons/favicon-192x192.png",

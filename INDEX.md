@@ -523,6 +523,10 @@ Original references: [debug playbooks](skills/collestro-debug/references/playboo
 
 [SOURCES.md](SOURCES.md) lists all 139 repositories from the brief with status: 136 fetched (per-repo notes in each skill's `sources/` folder), 3 unavailable (status lines only, nothing invented). [Superpowers note](skills/collestro-skills/sources/superpowers.md).
 
+## Capability Atlas
+
+The v3.0.0 capability layer: [atlas usage guide](skills/collestro-skills/atlas/README.md), [full guide](docs/CAPABILITY-ATLAS.md), [catalog](CATALOG.md), [roadmap](ROADMAP.md), [progress](PROGRESS.md), [license review](capabilities/LICENSE-REVIEW.md), and the machine registry at `skills/collestro-skills/atlas/registry.json` (query it with `bin/capabilities.js`).
+
 ## Project files
 
 [README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [REPORT.md](REPORT.md), [AUDIT.md](AUDIT.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md).

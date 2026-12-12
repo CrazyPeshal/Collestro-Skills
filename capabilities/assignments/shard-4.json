@@ -1,0 +1,299 @@
+{
+  "shard": 4,
+  "entries": 249,
+  "repos": [
+    {
+      "repo": "Aider-AI/aider",
+      "url": "https://github.com/Aider-AI/aider",
+      "group": "collestro-ai",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "All-Hands-AI/OpenHands",
+      "url": "https://github.com/All-Hands-AI/OpenHands",
+      "group": "collestro-ai",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "Kotlin/kotlinx.coroutines",
+      "url": "https://github.com/Kotlin/kotlinx.coroutines",
+      "group": "collestro-android",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 2
+    },
+    {
+      "repo": "SWE-agent/SWE-agent",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "group": "collestro-ai",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 25
+    },
+    {
+      "repo": "android/compose-samples",
+      "url": "https://github.com/android/compose-samples",
+      "group": "collestro-android",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "android/nowinandroid",
+      "url": "https://github.com/android/nowinandroid",
+      "group": "collestro-android",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 2
+    },
+    {
+      "repo": "android/sunflower",
+      "url": "https://github.com/android/sunflower",
+      "group": "collestro-android",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "chroma-core/chroma",
+      "url": "https://github.com/chroma-core/chroma",
+      "group": "collestro-ai",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "continuedev/continue",
+      "url": "https://github.com/continuedev/continue",
+      "group": "collestro-ai",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/backend-framework-repos.md"
+      ],
+      "entry_count": 25
+    },
+    {
+      "repo": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "group": "collestro-ai",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "deepset-ai/haystack",
+      "url": "https://github.com/deepset-ai/haystack",
+      "group": "collestro-ai",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 10
+    },
+    {
+      "repo": "langchain-ai/langchain",
+      "url": "https://github.com/langchain-ai/langchain",
+      "group": "collestro-ai",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 9
+    },
+    {
+      "repo": "microsoft/autogen",
+      "url": "https://github.com/microsoft/autogen",
+      "group": "collestro-ai",
+      "license": "CC-BY-4.0",
+      "license_status": "compatible",
+      "attribution_required": true,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 6
+    },
+    {
+      "repo": "milvus-io/milvus",
+      "url": "https://github.com/milvus-io/milvus",
+      "group": "collestro-ai",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 17
+    },
+    {
+      "repo": "pgvector/pgvector",
+      "url": "https://github.com/pgvector/pgvector",
+      "group": "collestro-ai",
+      "license": "PostgreSQL",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 18
+    },
+    {
+      "repo": "qdrant/qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "group": "collestro-ai",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 16
+    },
+    {
+      "repo": "robolectric/robolectric",
+      "url": "https://github.com/robolectric/robolectric",
+      "group": "collestro-android",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "run-llama/llama_index",
+      "url": "https://github.com/run-llama/llama_index",
+      "group": "collestro-ai",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 10
+    },
+    {
+      "repo": "square/okhttp",
+      "url": "https://github.com/square/okhttp",
+      "group": "collestro-android",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "square/retrofit",
+      "url": "https://github.com/square/retrofit",
+      "group": "collestro-android",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/backend-framework-repos.md"
+      ],
+      "entry_count": 1
+    }
+  ]
+}

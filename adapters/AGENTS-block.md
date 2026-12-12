@@ -1,4 +1,4 @@
-<!-- collestro:begin v2.2.0 (generated block owned by the Collestro installer — safe to move, do not edit; regenerate with `node scripts/build-adapters.mjs`) -->
+<!-- collestro:begin v3.0.0 (generated block owned by the Collestro installer — safe to move, do not edit; regenerate with `node scripts/build-adapters.mjs`) -->
 
 ## Collestro skills
 

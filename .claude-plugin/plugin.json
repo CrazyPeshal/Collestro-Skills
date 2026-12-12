@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "collestro-skills",
   "displayName": "Collestro Skills",
-  "version": "2.2.0",
-  "description": "A disciplined, evidence-based skill pack for AI coding agents: define before building, verify before claiming, gate before shipping. 11 skills, 193 depth files, 7 quality gates, and a Security Gate (S1-S7) on every UI/API delivery.",
+  "version": "3.0.0",
+  "description": "A disciplined, evidence-based skill pack for AI coding agents: define before building, verify before claiming, gate before shipping. 11 skills, 208 depth files, 7 quality gates, a 1,000-entry Capability Atlas, and a Security Gate (S1-S7) on every UI/API delivery.",
   "author": {
     "name": "CrazyPeshal",
     "url": "https://github.com/CrazyPeshal"

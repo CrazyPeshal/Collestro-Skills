@@ -1,0 +1,322 @@
+{
+  "shard": 2,
+  "entries": 236,
+  "repos": [
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "actions/runner",
+      "url": "https://github.com/actions/runner",
+      "group": "collestro-ship",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/backend-framework-repos.md",
+        "skills/collestro-web/sources/web-ecosystem-repos.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "biomejs/biome",
+      "url": "https://github.com/biomejs/biome",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/web-ecosystem-repos.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "cypress-io/cypress",
+      "url": "https://github.com/cypress-io/cypress",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/web-ecosystem-repos.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "donnemartin/system-design-primer",
+      "url": "https://github.com/donnemartin/system-design-primer",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "CC-BY-4.0",
+      "license_status": "compatible",
+      "attribution_required": true,
+      "evidence_files": [
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 2
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "url": "https://github.com/emilkowalski/skills",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-skills/sources/superpowers.md",
+        "skills/collestro-web/sources/backend-framework-repos.md"
+      ],
+      "entry_count": 25
+    },
+    {
+      "repo": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/frontend-framework-repos.md",
+        "skills/collestro-web/sources/web-ecosystem-repos.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "google/googletest",
+      "url": "https://github.com/google/googletest",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "BSD-3-Clause",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "CC-BY-4.0",
+      "license_status": "compatible",
+      "attribution_required": true,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "ibelick/ui-skills",
+      "url": "https://github.com/ibelick/ui-skills",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 24
+    },
+    {
+      "repo": "jakubkrehel/skills",
+      "url": "https://github.com/jakubkrehel/skills",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-ecosystem-repos.md",
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/component-library-repos.md",
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-design/sources/motion-and-diagramming-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-skills/sources/superpowers.md",
+        "skills/collestro-web/sources/backend-framework-repos.md"
+      ],
+      "entry_count": 25
+    },
+    {
+      "repo": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-frameworks-and-agent-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/frontend-framework-repos.md",
+        "skills/collestro-web/sources/web-ecosystem-repos.md"
+      ],
+      "entry_count": 2
+    },
+    {
+      "repo": "mockk/mockk",
+      "url": "https://github.com/mockk/mockk",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-android/sources/android-ecosystem-repos.md",
+        "skills/collestro-android/sources/android-library-repos.md",
+        "skills/collestro-android/sources/android-platform-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 13
+    },
+    {
+      "repo": "nutlope/hallmark",
+      "url": "https://github.com/nutlope/hallmark",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 19
+    },
+    {
+      "repo": "open-telemetry/opentelemetry-collector",
+      "url": "https://github.com/open-telemetry/opentelemetry-collector",
+      "group": "collestro-ship",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 26
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "group": "collestro-design (UI/UX, motion, components)",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-design/sources/design-skill-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 13
+    },
+    {
+      "repo": "postgres/postgres",
+      "url": "https://github.com/postgres/postgres",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "PostgreSQL",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-ai/sources/ai-models-inference-and-vector-repos.md",
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-secure/sources/security-tooling-repos.md",
+        "skills/collestro-ship/sources/devops-repos.md",
+        "skills/collestro-skills/sources/agent-and-learning-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 2
+    },
+    {
+      "repo": "prisma/prisma",
+      "url": "https://github.com/prisma/prisma",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "Apache-2.0",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/data-and-docs-repos.md",
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md"
+      ],
+      "entry_count": 1
+    },
+    {
+      "repo": "vitest-dev/vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "group": "collestro-build / collestro-review (testing, tooling, data)",
+      "license": "MIT",
+      "license_status": "compatible",
+      "attribution_required": false,
+      "evidence_files": [
+        "skills/collestro-build/sources/testing-and-linting-repos.md",
+        "skills/collestro-design/sources/motion-icons-tooling-repos.md",
+        "skills/collestro-skills/sources/repository-research-notes.md",
+        "skills/collestro-web/sources/backend-framework-repos.md",
+        "skills/collestro-web/sources/frontend-framework-repos.md",
+        "skills/collestro-web/sources/web-ecosystem-repos.md"
+      ],
+      "entry_count": 1
+    }
+  ]
+}
