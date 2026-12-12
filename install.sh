@@ -184,7 +184,7 @@ if [ "$UNINSTALL" = "1" ]; then
   fi
   REMOVED=""
   while IFS= read -r line; do
-    kind="${line%% *}" 
+    kind="${line%% *}"
     target="${line#* }"
     if [ "$PROJECT_DIR" = "/" ]; then p="$target"; else p="$PROJECT_DIR/$target"; fi
     case "$target" in /*) p="$target" ;; esac
