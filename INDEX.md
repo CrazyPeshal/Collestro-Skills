@@ -529,4 +529,4 @@ The v3.0.0 capability layer: [atlas usage guide](skills/collestro-skills/atlas/R
 
 ## Project files
 
-[README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [REPORT.md](REPORT.md), [AUDIT.md](AUDIT.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md).
+[README.md](README.md), [CHANGELOG.md](CHANGELOG.md), [CREDITS.md](CREDITS.md), [REPORT.md](REPORT.md), [AUDIT.md](AUDIT.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md).

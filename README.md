@@ -417,6 +417,7 @@ Collestro-Skills/
 ├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
 ├── CHANGELOG.md            semver history (currently v3.0.0)
+├── CREDITS.md              every source repository, its license, and its Atlas contribution
 └── manifest.json           plugin manifest (icons, version, description)
 ```
 
@@ -448,7 +449,7 @@ Security issues: [SECURITY.md](SECURITY.md) — do not open a public issue. Code
 
 ## Credits
 
-Built and maintained by [@CrazyPeshal](https://github.com/CrazyPeshal). The depth libraries were informed by documented patterns from 136 open-source repositories — what each one enforces and how — logged per repository in [SOURCES.md](SOURCES.md). The pack is itself a product of its own method: it ships with an [audit](AUDIT.md), a [measurement harness](evals/), and an [honest report](REPORT.md) of what did not hit its targets.
+Built and maintained by [@CrazyPeshal](https://github.com/CrazyPeshal). The depth libraries and the Capability Atlas were informed by documented patterns from 136 open-source repositories — what each one enforces and how — logged per repository in [SOURCES.md](SOURCES.md). Every source repository, its license, and its Atlas contribution is credited in [CREDITS.md](CREDITS.md), including the CC BY sources that require attribution. The pack is itself a product of its own method: it ships with an [audit](AUDIT.md), a [measurement harness](evals/), and an [honest report](REPORT.md) of what did not hit its targets.
 
 ---
 
