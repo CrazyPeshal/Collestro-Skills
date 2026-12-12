@@ -1,90 +1,70 @@
 # Collestro-Skills brand guide
 
-The brand is deliberate: heavy ink typography, hard edges, one red accent, and a
-warm paper ground. It should read like a Swiss poster or a printed manual, not a
-startup landing page. The pack argues for discipline, and the identity carries
-the same argument: nothing decorative, everything intentional.
+The brand is deliberately plain: heavy ink typography, hard edges, one red accent.
+It should look like a Swiss poster, not a startup landing page — the pack's whole
+argument is discipline, and the visual identity carries that.
 
 ## Palette
 
 | Token | Hex | Use |
 |---|---|---|
-| `ink` | `#111111` | Wordmark, mark, headline text, rules |
+| `ink` | `#111111` | Wordmark, icon bars, headline text, box strokes |
 | `ink-soft` | `#444444` | Supporting sentences |
-| `ink-faint` | `#6F6A61` | Meta lines, captions, footers |
-| `red` | `#E11D48` | The only accent: the core square, gate numbers, one headline line |
-| `paper` | `#F7F3EC` | Light surface |
-| `hairline` | `#D8D1C3` | Rules and grid on paper |
-| `dark` | `#0E0D0C` | Dark surface |
-| `dark-ink` | `#F5F1E8` | Text and mark on dark |
-| `dark-faint` | `#A39D92` | Meta lines on dark |
-| `dark-hairline` | `#2A2724` | Rules and grid on dark |
+| `ink-faint` | `#777777` | Meta lines, footers |
+| `red` | `#E11D48` | The only accent: highlights, gates, "-Skills", accent bars |
+| `white` | `#FFFFFF` | Backgrounds (light variant), inverted text on dark |
 
 Rules:
 
 - Red is an accent, never a surface. If more than ~10% of a composition is red, it is wrong.
-- No gradients, no rounded corners, no drop shadows, no emoji.
-- On dark backgrounds, `ink` becomes `dark-ink` and `paper` becomes `dark`; red stays `#E11D48`.
-- Grids are hairlines at 30–35% opacity. Frames are 1px, with registration crosses at the corners.
+- No gradients, no rounded corners, no drop shadows, no emoji in brand assets.
+- On dark backgrounds, ink becomes `#FFFFFF` and red stays `#E11D48` (contrast ≥ 4.4:1 at display sizes).
 
 ## Typography
 
-| Face | Use | License |
-|---|---|---|
-| Archivo Black | Wordmark, headlines, numerals | SIL OFL 1.1 |
-| Archivo SemiBold | Sub-lines, labels, meta rows | SIL OFL 1.1 |
+| Face | Weight | Use | License |
+|---|---|---|---|
+| Archivo Black | 400 (display) | Wordmark, headlines | SIL OFL 1.1 |
+| Archivo | 600 (instance of the variable font) | Sub-lines, meta rows | SIL OFL 1.1 |
+| System sans (`Archivo, Inter, 'Segoe UI', Arial, sans-serif`) | 400–900 | Labels inside diagrams (browser-rendered) | — |
 
-All text in the exported assets is **converted to glyph outlines** (HarfBuzz shaping,
-fontTools glyph paths), so every asset renders identically with no font installed.
-Fonts are not committed to the repository.
+The wordmark and tagline in the SVG assets are **converted to outlines** (harfbuzz
+shaping + fontTools glyph paths), so the logo renders identically everywhere with no
+font installed. Diagram text stays live `<text>` with a safe system fallback stack.
 
 ## The mark
 
-A square **C** with a **red square core**, drawn on a 512-unit grid:
-
-- Outer ring: 384 units (64-unit margin), 88-unit stroke, opening on the right.
-- Core: a 136-unit red square, centered.
-- Hard corners, no radius.
-
-The C encloses the core: principles collected and held inside a boundary. It stays
-legible down to a 16px favicon because it is only two shapes.
-
-The favicon inverts the mark: ink field, paper C, red core.
-
-## Lockup
-
-Horizontal: mark, then `Collestro` in Archivo Black ink, a small red square, then
-`Skills` in Archivo Black ink. The red square is the only red in the wordmark.
+A geometric **C** built from three ink bars, with a **red square slotting into the
+open mouth** — the next skill being collected. Drawn on a 512-unit grid
+(64pt margins, 88-unit bars, 160-unit red square, hard corners).
 
 ## Files
 
 | File | Size | Purpose |
 |---|---|---|
-| `logo-light.svg` | 620×120 | Horizontal lockup, light backgrounds |
-| `logo-dark.svg` | 620×120 | Horizontal lockup, dark backgrounds |
-| `banner.svg` | 1280×640 | Manifesto cover (social, slides) |
+| `logo-light.svg` | horizontal lockup | For light backgrounds |
+| `logo-dark.svg` | horizontal lockup | For dark backgrounds |
+| `banner.svg` | 1280×640 | Standalone cover (social, slides) |
 | `readme-hero-light.svg` | 1280×620 | README header, light mode |
 | `readme-hero-dark.svg` | 1280×620 | README header, dark mode |
-| `gates-light.svg` | 1160×170 | Seven-gate rail, light mode |
-| `gates-dark.svg` | 1160×170 | Seven-gate rail, dark mode |
-| `how-it-works.svg` | 1160×700 | Routing → execution → gates flow, light |
-| `how-it-works-dark.svg` | 1160×700 | Same diagram, dark |
-| `social-preview.png` | 1280×640 | GitHub social preview (exported from `banner.svg`) |
-| `favicon.svg` | 512 grid | Browser tab mark; source for every PNG icon |
-| `icon.png` | 512×512 | Plugin/app icon (exported from `favicon.svg`) |
+| `gates-light.svg` | 1160×170 | The seven-gate rail, light mode |
+| `gates-dark.svg` | 1160×170 | The seven-gate rail, dark mode |
+| `social-preview.png` | 1280×640 | GitHub repo social preview (Settings → Social preview) |
+| `favicon.svg` | 512 grid, mark only | Browser tabs; source for every PNG icon |
+| `icon.png` | 512×512 | Plugin manifests / app icons |
+| `how-it-works.svg` | 1160×700 | The routing → execution → gates flow diagram, light mode |
+| `how-it-works-dark.svg` | 1160×700 | The same diagram, dark mode |
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 
 ## Regenerating
 
-Assets are generated, never hand-drawn:
+Assets are generated, not hand-drawn — never edit the SVGs directly:
 
 ```bash
-COLLESTRO_FONTS=/path/to/fonts python3 scripts/gen-brand.py       # SVG only
-COLLESTRO_FONTS=/path/to/fonts python3 scripts/gen-brand.py --png # SVG + PNG
+python3 scripts/gen_brand.py     # (repo-external script; see the maintenance workspace)
+node   scripts/export_pngs.js    # SVG → PNG via sharp
 ```
 
-`COLLESTRO_FONTS` must contain `ArchivoBlack-Regular.ttf` and `Archivo-SemiBold.ttf`
-(both SIL OFL, downloadable from the Google Fonts repository). PNG export uses
-cairosvg. If you must tweak an SVG by hand, keep the palette, keep the corners
-sharp, and re-export the PNGs from the SVG rather than editing pixels.
+If you must tweak by hand: keep the palette above, keep corners sharp, and re-export
+the PNGs from the SVG source rather than editing pixels.

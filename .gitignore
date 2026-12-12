@@ -11,7 +11,6 @@ desktop.ini
 
 # Node — the repo is dependency-free; this only guards local tooling (sharp, etc.)
 node_modules/
-__pycache__/
 
 # Local env and logs — secrets never belong here (see SECURITY.md)
 .env
