@@ -76,7 +76,7 @@ is reserved for the LIVE dot, status accents, and labels.
 | `banner.svg` | 1344×756 | Default cover (same as `banner-dark.svg`) |
 | `readme-hero-light.svg` | 1344×756 | README header, light mode (same as `banner-light.svg`) |
 | `readme-hero-dark.svg` | 1344×756 | README header, dark mode (same as `banner-dark.svg`) |
-| `social-preview.png` | 1280×720 | GitHub repo social preview (Settings → Social preview), exported from the dark banner |
+| `social-preview.png` | 1344×756 | GitHub repo social preview (Settings → Social preview), native export from the dark banner |
 | `favicon.svg` | 512×512 | Rounded dark tile with white puzzle-C; source for all PNG icons |
 | `icon.png` | 512×512 | Plugin manifests / app icons |
 | `gates-light.svg` / `gates-dark.svg` | 1160×170 | The seven-gate rail |
