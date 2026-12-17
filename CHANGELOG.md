@@ -2,6 +2,15 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.0.3 (2026-12-17)
+
+Patch release: fixes a Node ESM resolution bug in two runnable examples; no skill, capability, or routing change.
+
+### Fixed
+
+- **Example scripts failed under the root `"type": "module"` package.** `examples/3-debug/verify.js` and `examples/5-review/csv-demo.js` are CommonJS on purpose, but Node treated them as ES modules and rejected `require()`. Added `examples/3-debug/package.json` and `examples/5-review/package.json` with `"type": "commonjs"` so `cd examples/3-debug && node verify.js` and the CSV verification one-liner work as documented.
+- README pair 3 command now spells out the working directory; `package.json` homepage now points at the GitHub Pages site.
+
 ## v3.0.2 (2026-12-17)
 
 Docs and visual refresh: no skill workflow, routing description, or capability changed, so the eval status is unchanged from v3.0.1.

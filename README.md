@@ -14,7 +14,7 @@
 **Define before building. Verify before claiming. Gate before shipping.**
 
 [![License: MIT](https://img.shields.io/github/license/CrazyPeshal/Collestro-Skills?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.0.2-E11D48?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.0.3-E11D48?style=flat-square)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/CrazyPeshal/Collestro-Skills/validate.yml?branch=main&style=flat-square&label=CI)](https://github.com/CrazyPeshal/Collestro-Skills/actions/workflows/validate.yml)
 [![Stars](https://img.shields.io/github/stars/CrazyPeshal/Collestro-Skills?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills)
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
@@ -166,7 +166,7 @@ Five pairs a stranger can verify in about 60 seconds. Every number names its met
 |---|---|---|
 | [1 — Landing page](examples/1-landing/) | Open both HTML files; read `FINDINGS.md` | Lighthouse 13.7.0: accessibility **90 → 100**; performance 100 → 100 (a tie, stated as a tie); 10 design fingerprints fixed; 0px horizontal overflow at 375px on both |
 | [2 — Login form](examples/2-login/) | Open both forms; run the greps in `FINDINGS.md` | 11 Security Gate findings on the before form (4 BLOCK: PII in localStorage, an innerHTML sink, account enumeration, paste blocked), all resolved in the after form |
-| [3 — Debug workflow](examples/3-debug/) | `node verify.js` | Guess-and-patch still fails **3 of 4** behavior checks; the workflow version passes **4 of 4** |
+| [3 — Debug workflow](examples/3-debug/) | `cd examples/3-debug && node verify.js` | Guess-and-patch still fails **3 of 4** behavior checks; the workflow version passes **4 of 4** |
 | [4 — Vague request](examples/4-slice-plan/) | Read `before.md`, then `after.md` | Generic answer starts with code for the unexamined solution; Collestro records 3 options, a decision, 4 verifiable slices, and an explicit not-verified list |
 | [5 — PR review](examples/5-review/) | Read `pr.diff` next to `review.md`; run the CSV demo command | 8 findings (2 BLOCK, 3 WARN, 3 NOTE), each citing a real line; the formula-injection finding is executable |
 
@@ -263,7 +263,7 @@ The router is always loaded; it picks 3–5 specialists per task. Every entry po
 
 ## 📚 Capability Atlas
 
-v3.0.2 ships **1,000 sourced capabilities**, drawn from the 139 repositories logged in [SOURCES.md](SOURCES.md). Each entry records its source repo, license, category, value / complexity / risk / fit scores, effort, the Collestro file it integrates into, and a concrete verification check. Entries are original adaptations of documented patterns, not copied code.
+v3.0.3 ships **1,000 sourced capabilities**, drawn from the 139 repositories logged in [SOURCES.md](SOURCES.md). Each entry records its source repo, license, category, value / complexity / risk / fit scores, effort, the Collestro file it integrates into, and a concrete verification check. Entries are original adaptations of documented patterns, not copied code.
 
 The atlas is a **search tool, not a second prompt**: the router loads it only when a specialist's depth files don't cover the concern, then asks for at most five entries and the `CAP-####` ID in the delivery evidence.
 
@@ -493,7 +493,7 @@ Collestro-Skills/
 ├── ROADMAP.md              scores and effort for all 1,000 capabilities
 ├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v3.0.2)
+├── CHANGELOG.md            semver history (currently v3.0.3)
 ├── CREDITS.md              every source repository, its license, and its Atlas contribution
 └── manifest.json           plugin manifest (icons, version, description)
 ```
