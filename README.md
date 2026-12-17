@@ -1,7 +1,10 @@
 <div align="center">
 
 <a href="https://github.com/CrazyPeshal/Collestro-Skills">
-  <img src="assets/banner.svg" alt="Collestro-Skills — a collection of reusable skills for AI agents" width="100%">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" alt="Collestro-Skills — a collection of reusable skills for AI agents" width="100%">
+  </picture>
 </a>
 
 # Collestro-Skills

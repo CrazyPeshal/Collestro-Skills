@@ -48,20 +48,30 @@ between pieces and the ring gap at the right mouth. The silhouette reads as a
 Traced from the supplied master logo art; paths are smooth cubic Béziers with
 `fill-rule="evenodd"`, flat fill only.
 
+The **How Collestro works** diagram (`how-it-works-dark.svg` / `how-it-works-light.svg`)
+is also self-contained SVG: four border cards (Task, Meta-Skill, Specialists, Delivery)
+with flat traced icons (terminal, gear, puzzle, shield), arrow rows, two stage pills
+(Depth Libraries, Quality Gates + Evidence) and a dashed feedback loop from Delivery
+back to Meta-Skill. Dark uses the night palette above; light uses paper `#F4F3EF`,
+white cards, ink strokes and ink icons.
+
 ## Files
 
 | File | Size | Purpose |
 |---|---|---|
-| `logo-light.svg` | 600×700, mark only | Logo for light backgrounds (`#111111`) |
-| `logo-dark.svg` | 600×700, mark only | Logo for dark backgrounds (`#FFFFFF`) |
-| `banner.svg` | 1344×756 | Cover / social banner (dark cards, title + subtitle + mark) |
-| `readme-hero-light.svg` | 1344×756 | README header, light mode (same cover) |
-| `readme-hero-dark.svg` | 1344×756 | README header, dark mode (same cover) |
-| `social-preview.png` | 1280×720 | GitHub repo social preview (Settings → Social preview) |
+| `logo-light.svg` | 600×700, mark only | Logo for light backgrounds (`#111111` ink) |
+| `logo-dark.svg` | 600×700, mark only | Logo for dark backgrounds (`#FFFFFF` mark) |
+| `banner-dark.svg` | 1344×756 | Cover banner, dark: charcoal cards, white type + white mark |
+| `banner-light.svg` | 1344×756 | Cover banner, light: paper/white cards, ink type + dark panel |
+| `banner.svg` | 1344×756 | Default cover (same as `banner-dark.svg`) |
+| `readme-hero-light.svg` | 1344×756 | README header, light mode (same as `banner-light.svg`) |
+| `readme-hero-dark.svg` | 1344×756 | README header, dark mode (same as `banner-dark.svg`) |
+| `social-preview.png` | 1280×720 | GitHub repo social preview (Settings → Social preview), exported from the dark banner |
 | `favicon.svg` | 512×512 | Rounded dark tile with white puzzle-C; source for all PNG icons |
 | `icon.png` | 512×512 | Plugin manifests / app icons |
 | `gates-light.svg` / `gates-dark.svg` | 1160×170 | The seven-gate rail |
-| `how-it-works-light.svg` / `how-it-works-dark.svg` | 1160×700 | Routing → execution → gates flow diagram |
+| `how-it-works-dark.svg` | 1344×756 | "How Collestro works" flow: Task → Meta-Skill → Specialists → Delivery, dark |
+| `how-it-works-light.svg` | 1344×756 | Same flow on a light paper card with ink art |
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 
