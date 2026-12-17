@@ -1,9 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-hero-dark.svg">
-  <img src="assets/readme-hero-light.svg" alt="Collestro-Skills — define before building, verify before claiming, gate before shipping. 11 skills, 208 depth files, 1,000 capabilities, 14 AI agents, 0 dependencies, 7 quality gates." width="100%">
-</picture>
+<a href="https://github.com/CrazyPeshal/Collestro-Skills">
+  <img src="assets/banner.svg" alt="Collestro-Skills — a collection of reusable skills for AI agents" width="100%">
+</a>
 
 # Collestro-Skills
 
@@ -512,7 +511,7 @@ Built and maintained by [@CrazyPeshal](https://github.com/CrazyPeshal). The dept
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img src="assets/logo-light.svg" alt="Collestro-Skills" width="240">
+  <img src="assets/logo-light.svg" alt="Collestro-Skills" width="120">
 </picture>
 
 **Define before building. Verify before claiming. Gate before shipping.**
