@@ -2,6 +2,17 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.1.0 (2026-12-17)
+
+Docs and visual refresh for the public landing site: no skill workflow, routing description, or capability changed, so the eval status is unchanged from v3.0.1.
+
+### Changed
+
+- **Landing site rebuilt on the new Collestro-Skills brand** (`docs/index.html`): retired the old red/white/black editorial theme (red top bar, square cards, offset receipt shadow, typographic-only comparison) and replaced it with the canonical dark-first look (near-black canvas `#1B1D20`, rounded `#131418` cards, white puzzle-C mark, plain white wordmark, red `#E11D48` reserved for small accents) plus a warm-paper light theme (`#F4F3EF`). The page keeps its interactive parts — auto/light/dark theme toggle, skill filter, Gate 4 checklist, install tabs with copy buttons, scroll progress and active-section nav — and now embeds the new banner, before/after proof, how-it-works, and seven-gates visuals with dark/light variants.
+- **Site assets exported into `docs/`** so the page is self-contained on GitHub Pages: `banner-{dark,light}.png`, `before-after.png` / `before-after-light.png`, `how-it-works-{dark,light}.png`, `gates-{dark,light}.png`, `social-preview.png`, and `favicon.svg`. Open Graph and Twitter cards now point at the Pages-hosted `social-preview.png` instead of `raw.githubusercontent.com`.
+- **Social preview corrected to 1344×756** (`assets/social-preview.png`) to match the banner's 16:9 export and the documented dimension in `assets/BRANDING.md`.
+- Version references bumped to 3.1.0 in `package.json`, `manifest.json`, the Claude Code plugin and marketplace manifests, the router skill header, the generated adapters/atlas files, the README, and the landing page.
+
 ## v3.0.3 (2026-12-17)
 
 Patch release: fixes a Node ESM resolution bug in two runnable examples; no skill, capability, or routing change.
