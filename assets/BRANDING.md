@@ -29,10 +29,10 @@ Rules:
 
 | Face | Weight | Use | License |
 |---|---|---|---|
-| Inter | 800 (ExtraBold) | Banner title (`COLLESTRO-` / `SKILLS`) | SIL OFL 1.1 |
-| Inter | 500 (Medium) | Banner sub-line (`A COLLECTION OF REUSABLE SKILLS FOR AI AGENTS.`) | SIL OFL 1.1 |
+| Inter | 400–700 | Before/after specimens, meta labels and UI type | SIL OFL 1.1 |
+| Cormorant Garamond | 700 | Headline inside the before/after after-specimen only | SIL OFL 1.1 |
 | Archivo Black | 400 | Site headlines | SIL OFL 1.1 |
-| Archivo | 400–700 | Sub-lines, meta rows | SIL OFL 1.1 |
+| Archivo | 100–900 (variable) | Site body, labels and UI; embedded in `docs/index.html` | SIL OFL 1.1 |
 
 All text in the SVG assets is **converted to outlines**, so every asset renders
 identically everywhere with no font installed. Diagram text stays live `<text>`
@@ -55,6 +55,14 @@ with flat traced icons (terminal, gear, puzzle, shield), arrow rows, two stage p
 back to Meta-Skill. Dark uses the night palette above; light uses paper `#F4F3EF`,
 white cards, ink strokes and ink icons.
 
+The **before/after proof banner** (`before-after-dark.svg` / `before-after-light.svg`)
+puts the generic purple-gradient landing page next to the Collestro design pass on the
+same ferry brief, with a Lighthouse accessibility **90 → 100** metric. The outer canvas
+is themed (night on dark, paper/white on light), the puzzle-C mark sits beside the title
+in white or ink, and the after specimen follows the active theme. Red is reserved for the
+labels, arrow medallion, metric and status accents; the before panel stays off-brand on
+purpose.
+
 ## Files
 
 | File | Size | Purpose |
@@ -72,6 +80,9 @@ white cards, ink strokes and ink icons.
 | `gates-light.svg` / `gates-dark.svg` | 1160×170 | The seven-gate rail |
 | `how-it-works-dark.svg` | 1344×756 | "How Collestro works" flow: Task → Meta-Skill → Specialists → Delivery, dark |
 | `how-it-works-light.svg` | 1344×756 | Same flow on a light paper card with ink art |
+| `before-after-dark.svg` | 1344×756 | Before/after proof banner, dark: generic AI page vs Collestro design pass |
+| `before-after-light.svg` | 1344×756 | Before/after proof banner, light: paper/white with themed after specimen |
+| `../docs/before-after.png` | 1280×720 | PNG export of the light before/after banner (docs fallback) |
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 

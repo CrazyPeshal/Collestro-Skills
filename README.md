@@ -134,9 +134,12 @@ Reviews arrive as **BLOCK / WARN / NOTE** findings with file, line, why, and the
 
 ## 🧪 Proof, not promises
 
-<img src="docs/before-after.png" alt="Before: a generic AI landing page with a purple gradient and emoji icons. After: the Collestro design pass, a live ferry departures board with real timetable content and accessible type." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/before-after-dark.svg">
+  <img src="assets/before-after-light.svg" alt="Before: a generic AI landing page with a purple gradient, rounded cards, and invented social proof. After: the Collestro design pass, a live ferry departures board with real timetable content and accessible type. Lighthouse accessibility 90 to 100." width="100%">
+</picture>
 
-Same brief, twice. **Left:** purple gradient, emoji icons, invented social proof, a testimonial band. **Right:** subject-world tokens, a live departures board as the hero, real content, and Lighthouse accessibility **90 → 100**. Both files and the Lighthouse JSON are in [`examples/1-landing/`](examples/1-landing/).
+Same brief, twice. **Left:** a generic purple gradient, rounded template cards, and invented social proof. **Right:** subject-world tokens, a live departures board as the hero, real content, and Lighthouse accessibility **90 → 100**. Both files and the Lighthouse JSON are in [`examples/1-landing/`](examples/1-landing/).
 
 Four more pairs, each stating its own measurement method:
 
