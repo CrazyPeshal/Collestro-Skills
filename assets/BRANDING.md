@@ -57,11 +57,13 @@ white cards, ink strokes and ink icons.
 
 The **before/after proof banner** (`before-after-dark.svg` / `before-after-light.svg`)
 puts the generic purple-gradient landing page next to the Collestro design pass on the
-same ferry brief, with a Lighthouse accessibility **90 → 100** metric. The outer canvas
-is themed (night on dark, paper/white on light), the puzzle-C mark sits beside the title
-in white or ink, and the after specimen follows the active theme. Red is reserved for the
-labels, arrow medallion, metric and status accents; the before panel stays off-brand on
-purpose.
+same ferry brief, with a Lighthouse accessibility **90 → 100** metric. Dark uses a
+near-black canvas (`#1F2022`) and card (`#131418`), a white puzzle-C mark beside the
+title, and keeps the after specimen light paper even on the dark banner — the before
+panel stays off-brand on purpose. Light uses a paper canvas, white card, ink mark, and a
+dark arrow medallion. Both use a circular arrow medallion between the panels (white with
+a dark glyph on dark, ink with a white glyph on light) and a matching metric arrow; red
+is reserved for the LIVE dot, status accents, and labels.
 
 ## Files
 
@@ -80,9 +82,9 @@ purpose.
 | `gates-light.svg` / `gates-dark.svg` | 1160×170 | The seven-gate rail |
 | `how-it-works-dark.svg` | 1344×756 | "How Collestro works" flow: Task → Meta-Skill → Specialists → Delivery, dark |
 | `how-it-works-light.svg` | 1344×756 | Same flow on a light paper card with ink art |
-| `before-after-dark.svg` | 1344×756 | Before/after proof banner, dark: generic AI page vs Collestro design pass |
-| `before-after-light.svg` | 1344×756 | Before/after proof banner, light: paper/white with themed after specimen |
-| `../docs/before-after.png` | 1280×720 | PNG export of the light before/after banner (docs fallback) |
+| `before-after-dark.svg` | 1344×756 | Before/after proof banner, dark canvas, light after specimen, white medallion |
+| `before-after-light.svg` | 1344×756 | Before/after proof banner, paper canvas, ink medallion, themed after specimen |
+| `../docs/before-after.png` | 1344×756 | PNG export of the dark before/after banner (README/docs fallback) |
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 

@@ -2,6 +2,18 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.0.2 (2026-12-17)
+
+Docs and visual refresh: no skill workflow, routing description, or capability changed, so the eval status is unchanged from v3.0.1.
+
+### Changed
+
+- **README rewrite**: rebuilt around the hero banner and the before/after proof banner, with a sticky-style navigation row, at-a-glance stats, three install paths, a side-by-side "without the pack / with the pack" comparison, five-pair proof table, failure-to-countermeasure table, skills table with icons, gates rail, agent compatibility badges, measured eval status, honest limitations, FAQ, repository tree, roadmap, and credits. Fixed the stale version badge (`3.0.0` → `3.0.2`).
+- **Before/after proof banners** (`assets/before-after-dark.svg`, `assets/before-after-light.svg`): rebuilt to match the canonical upload — near-black outer canvas and dark card, light paper after specimen in both themes, white circular arrow medallion between panels, white metric arrow (`90 → 100`), red reserved for accents. The light variant uses a paper canvas with an ink medallion and themed after specimen. `docs/before-after.png` is now a 1344×756 export of the dark banner used as the Markdown fallback.
+- **Hero banners** (`assets/banner-{dark,light}.svg`, `assets/banner.svg`, `assets/readme-hero-{dark,light}.svg`): refreshed night/paper palettes and a bottom meta line (`11 SKILLS · 7 GATES · 1,000 CAPABILITIES · 14 AGENTS`). `assets/social-preview.png` re-exported at 1280×720 from the dark banner.
+- `assets/BRANDING.md` updated with the new banner composition and exact PNG sizes; `docs/index.html` version strings bumped to 3.0.2.
+- Version references bumped to 3.0.2 in `package.json`, `manifest.json`, `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, the router skill header, generated adapters, and the README.
+
 ## v3.0.1 (2026-12-12)
 
 Docs-only patch: no skill, routing table, or capability changed, so the eval status is unchanged from v3.0.0 (see its release notes for the numbers).

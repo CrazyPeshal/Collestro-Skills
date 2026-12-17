@@ -1,4 +1,4 @@
-# Capability Catalog — v3.0.1
+# Capability Catalog — v3.0.2
 
 **1,000 capabilities from 89 contributing repositories (121 license-compatible).**
 
