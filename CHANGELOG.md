@@ -2,6 +2,15 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.4 (2026-12-18)
+
+Patch release: landing-page footer redesign; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
+
+### Changed
+
+- **Footer redesigned as a light colophon card.** The dark footer slab is replaced by a rounded white panel matching the page's glass surfaces: a mono "Colophon" ledger row with a release pill, a large Archivo Black statement ("Every claim in this pack is a file you can open.") with pack stats, two link columns (Repository, On this page), a seven-gate index rail with Security in the gates banner's red accent, and a compact bottom bar with copyright and Back to top. Layout is 3 columns on desktop, brand + two link columns at ≤960px, and two-column links plus a two-column gate rail with a full-width Reflection card at ≤560px; phone links use 44px touch targets. Only light-theme colors are used.
+- Version references bumped to 3.2.4 in manifests, plugin/marketplace files, the router skill header, generated adapters/atlas files, README, landing-page footer, and CHANGELOG.
+
 ## v3.2.3 (2026-12-18)
 
 Patch release: landing-page visuals move to vector SVG and the mobile gates graphic is fixed; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.

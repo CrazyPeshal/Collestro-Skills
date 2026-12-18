@@ -612,46 +612,135 @@ tr:hover .skill-icon{color:var(--accent-text)}
 .limits-foot a:hover{color:var(--accent-text)}
 
 /* ------------------------------------------------------------------ footer */
-.site-foot{
-  --foot-bg:#09090B;
-  --foot-ink:#F5F4F1;
-  --foot-soft:#B7BAC1;
-  --foot-faint:#8C9099;
-  --foot-line:#27272A;
-  background:var(--foot-bg);color:var(--foot-ink);
-  border-top:1px solid var(--foot-line);
-  padding-block:clamp(40px,5vw,60px) 34px;
+.site-foot{padding-block:0 clamp(20px,3vw,32px);color:var(--ink)}
+.foot-card{
+  --foot-red:#E11D48;--foot-red-ink:#BE123C;--foot-red-soft:#FFF1F4;
+  position:relative;padding:clamp(24px,3.6vw,40px);
+  background:linear-gradient(180deg,#FFFFFF 0%,#FBFBFC 100%);
+  border:1px solid var(--line);border-radius:var(--r-xl);
+  box-shadow:var(--shadow-2);
+}
+.foot-ledger{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding-bottom:16px;margin-bottom:clamp(22px,2.6vw,28px);
+  border-bottom:1px solid var(--line);
+  font-family:var(--font-mono);font-size:.68rem;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-faint);line-height:1.5;
+}
+.foot-ledger-mark{display:inline-flex;align-items:center;gap:8px}
+.foot-ledger-mark::before{
+  content:"";width:6px;height:6px;border-radius:50%;background:var(--ink);flex:none;
+}
+.foot-version{
+  padding:4px 11px;border:1px solid var(--line);border-radius:var(--r-pill);
+  background:var(--surface-2);color:var(--ink-soft);letter-spacing:.08em;
 }
 .foot-grid{
-  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(24px,4vw,56px);
-  align-items:start;
+  display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,.72fr) minmax(0,.72fr);
+  gap:clamp(28px,4vw,56px);align-items:start;
 }
-.foot-brand{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.foot-brand svg{width:24px;height:28px;flex:none;color:var(--foot-ink);fill:currentColor}
-.foot-brand span{font-family:var(--font-display);font-size:1rem;letter-spacing:-.01em;color:var(--foot-ink)}
-.foot-line{font-size:.88rem;color:var(--foot-soft);max-width:36ch;line-height:1.6}
-.foot-links h2,.foot-meta h2{
-  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.09em;
-  text-transform:uppercase;color:var(--foot-faint);margin-bottom:12px;
-  font-weight:400;
+.foot-brand{
+  display:inline-flex;align-items:center;gap:12px;margin-bottom:clamp(16px,2vw,22px);
+  color:var(--ink);text-decoration:none;border-radius:8px;
 }
-.foot-links ul{display:grid;gap:2px}
-.foot-links a,.foot-meta a{
-  display:inline-flex;align-items:center;min-height:34px;
-  font-size:.86rem;color:var(--foot-soft);text-decoration:none;
+.foot-brand svg{width:32px;height:38px;flex:none;color:var(--ink);fill:currentColor}
+.foot-brand span{
+  font-family:var(--font-display);font-size:clamp(1.15rem,1rem + .6vw,1.42rem);
+  line-height:1;letter-spacing:-.025em;
 }
-.foot-links a:hover,.foot-meta a:hover{color:var(--foot-ink);text-decoration:underline}
-.foot-meta p{font-family:var(--font-mono);font-size:.71rem;color:var(--foot-faint);line-height:1.8}
+.foot-statement{
+  font-family:var(--font-display);
+  font-size:clamp(1.55rem,.95rem + 2.1vw,2.35rem);
+  line-height:1.06;letter-spacing:-.03em;max-width:15ch;text-wrap:balance;
+  margin-bottom:16px;
+}
+.foot-facts{
+  display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;
+  font-family:var(--font-mono);font-size:.72rem;line-height:1.6;color:var(--ink-faint);
+}
+.foot-facts span{display:inline-flex;align-items:center;gap:10px}
+.foot-facts span + span::before{
+  content:"";width:3px;height:3px;border-radius:50%;background:var(--ink-faint);flex:none;
+}
+.foot-col h2{
+  font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-faint);line-height:1.4;
+  margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--line);
+}
+.foot-col ul{display:grid;gap:0}
+.foot-col a{
+  display:inline-flex;align-items:center;gap:6px;min-height:36px;
+  font-size:.88rem;color:var(--ink-soft);text-decoration:none;
+  transition:color var(--dur-1) var(--ease-out);
+}
+.foot-col a:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line-strong)}
+.foot-col .foot-ext{width:13px;height:13px;flex:none;color:var(--ink-faint);stroke-width:2}
+.foot-gates{
+  margin-top:clamp(22px,2.8vw,30px);padding-top:clamp(16px,2vw,20px);
+  border-top:1px solid var(--line);
+}
+.foot-gates-label{
+  display:block;margin-bottom:10px;
+  font-family:var(--font-mono);font-size:.68rem;letter-spacing:.11em;
+  text-transform:uppercase;color:var(--ink-faint);
+}
+.foot-gate-list{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.foot-gate-list li{display:flex;min-width:0}
+.foot-gate-list a{
+  display:flex;flex-direction:column;justify-content:center;gap:2px;
+  width:100%;min-height:54px;padding:8px 10px;
+  border:1px solid var(--line);border-radius:12px;background:var(--surface-2);
+  color:var(--ink);text-decoration:none;
+  transition:border-color var(--dur-1) var(--ease-out),background var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out);
+}
+.foot-gate-num{
+  font-family:var(--font-mono);font-size:.61rem;letter-spacing:.08em;
+  color:var(--ink-faint);line-height:1.2;
+}
+.foot-gate-name{
+  font-size:.74rem;font-weight:600;letter-spacing:-.005em;line-height:1.2;
+  color:var(--ink-soft);white-space:nowrap;
+}
+.foot-gate-list a:hover{background:var(--surface);border-color:var(--line-strong)}
+.foot-gate--security a{background:var(--foot-red-soft);border-color:rgba(225,29,72,.26)}
+.foot-gate--security .foot-gate-num{color:var(--foot-red-ink)}
+.foot-gate--security .foot-gate-name{color:var(--ink)}
 .foot-bottom{
-  display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;
-  margin-top:clamp(28px,4vw,44px);padding-top:20px;border-top:1px solid var(--foot-line);
-  font-family:var(--font-mono);font-size:.68rem;color:var(--foot-faint);
+  display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;
+  margin-top:clamp(16px,2vw,20px);padding-top:14px;border-top:1px solid var(--line);
+  font-family:var(--font-mono);font-size:.68rem;color:var(--ink-faint);line-height:1.7;
 }
-.foot-bottom a{
-  color:var(--foot-soft);text-decoration:none;
-  display:inline-flex;align-items:center;min-height:34px;
+.foot-bottom p{margin:0}
+.foot-bottom-right{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.foot-copy a{color:var(--ink-soft);text-decoration:none}
+.foot-copy a:hover{color:var(--ink);text-decoration:underline}
+.foot-top{
+  display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;
+  border:1px solid var(--line);border-radius:var(--r-pill);background:var(--surface);
+  color:var(--ink);font-family:var(--font-body);font-size:.8rem;font-weight:600;
+  text-decoration:none;box-shadow:var(--shadow-1);
+  transition:background var(--dur-1) var(--ease-out),border-color var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out);
 }
-.foot-bottom a:hover{color:var(--foot-ink);text-decoration:underline}
+.foot-top:hover{background:var(--surface-2);border-color:var(--line-strong)}
+@media (hover:hover){
+  .foot-gate-list a:hover{transform:translateY(-1px)}
+  .foot-top:hover{transform:translateY(-1px)}
+}
+@media (max-width:960px){
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .foot-brand-col{grid-column:1 / -1}
+  .foot-statement{max-width:20ch}
+  .foot-gate-list{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .foot-grid{gap:24px 20px}
+  .foot-statement{max-width:none}
+  .foot-gate-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-gate-list li:last-child{grid-column:1 / -1}
+  .foot-bottom{flex-direction:column;align-items:flex-start}
+  .foot-bottom-right{width:100%;justify-content:space-between;gap:8px 16px}
+  .foot-col a{min-height:44px}
+}
 
 /* ------------------------------------------------------------------- toast */
 .toast{
@@ -698,8 +787,6 @@ tr:hover .skill-icon{color:var(--accent-text)}
   td,th{padding-inline:13px}
   .skill-when{font-size:.9rem}
   .limits-grid{grid-template-columns:1fr}
-  .foot-grid{grid-template-columns:1fr 1fr}
-  .foot-grid > div:first-child{grid-column:1 / -1}
 }
 @media (max-width:560px){
   .skill-icon{display:none}
@@ -882,7 +969,6 @@ th{background:var(--glass-2)}
   -webkit-mask:var(--i-check-circle) center/contain no-repeat;mask:var(--i-check-circle) center/contain no-repeat;
 }
 
-.site-foot{box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
 
 @media (hover:hover){
   .gate-list li:not(.reveal){transition:transform var(--dur-2) var(--ease-out),border-color var(--dur-2) var(--ease-out)}
@@ -916,9 +1002,6 @@ th{background:var(--glass-2)}
   .filter-bar label{grid-column:1;grid-row:1}
   .filter-bar .filter-count{grid-column:2;grid-row:1;justify-self:end}
   .filter-bar .search{grid-column:1 / -1;grid-row:2;width:100%;flex:none}
-  .foot-grid{grid-template-columns:1fr}
-  .foot-grid > div:first-child{grid-column:auto}
-  .foot-bottom{flex-direction:column;align-items:flex-start;gap:6px}
 }
 
 @media (prefers-reduced-motion:reduce){
@@ -932,11 +1015,10 @@ th{background:var(--glass-2)}
   .table-wrap,.gate-demo,.compare-card,.compat-card,.limits-grid > div,.shot .frame,.hero-cover .frame{border-color:CanvasText}
 }
 @media print{
-  .site-head,.toast,.hero-actions,.filter-bar,.tabs,.copy,.foot-bottom a,.progress{display:none !important}
+  .site-head,.toast,.hero-actions,.filter-bar,.tabs,.copy,.foot-top,.progress{display:none !important}
   body{background:#FFFFFF;color:#141416}
   .sec{padding-block:24px}
-  .shot .frame,.hero-cover .frame,.gate-demo,.compare-card{box-shadow:none;break-inside:avoid}
-  .site-foot{background:#FFFFFF;color:#141416}
+  .shot .frame,.hero-cover .frame,.gate-demo,.compare-card,.foot-card{box-shadow:none;break-inside:avoid}
 }
 
 </style>
@@ -1560,34 +1642,70 @@ th{background:var(--glass-2)}
 
 <footer class="site-foot">
   <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <div class="foot-brand">
-          <svg viewBox="0 0 600 700" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
-          <span>Collestro-Skills</span>
+    <div class="foot-card">
+      <div class="foot-ledger">
+        <span class="foot-ledger-mark">Colophon</span>
+        <span class="foot-version">v3.2.4 · MIT</span>
+      </div>
+
+      <div class="foot-grid">
+        <div class="foot-brand-col">
+          <a class="foot-brand" href="#top" aria-label="Collestro-Skills, back to top">
+            <svg viewBox="0 0 600 700" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
+            <span>Collestro-Skills</span>
+          </a>
+          <p class="foot-statement">Every claim in this pack is a file you can open.</p>
+          <p class="foot-facts">
+            <span>11 skills</span>
+            <span>208 depth files</span>
+            <span>1,000 capabilities</span>
+          </p>
         </div>
-        <p class="foot-line">Every claim in this pack is a file you can open.</p>
+
+        <nav class="foot-col" aria-labelledby="foot-repo-title">
+          <h2 id="foot-repo-title">Repository</h2>
+          <ul>
+            <li><a href="https://github.com/CrazyPeshal/Collestro-Skills">GitHub<svg class="ico foot-ext" aria-hidden="true" focusable="false"><use href="#i-external"/></svg></a></li>
+            <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/docs/getting-started.md">Getting started</a></li>
+            <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/docs/COMPATIBILITY.md">Compatibility</a></li>
+            <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/tree/main/examples">Examples</a></li>
+            <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/CHANGELOG.md">Changelog</a></li>
+            <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/CONTRIBUTING.md">Contributing</a></li>
+          </ul>
+        </nav>
+
+        <nav class="foot-col" aria-labelledby="foot-page-title">
+          <h2 id="foot-page-title">On this page</h2>
+          <ul>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#gates">Gates</a></li>
+            <li><a href="#proof">Proof</a></li>
+            <li><a href="#install">Install</a></li>
+            <li><a href="#limits">Limits</a></li>
+          </ul>
+        </nav>
       </div>
-      <div class="foot-links">
-        <h2>Repository</h2>
-        <ul>
-          <li><a href="https://github.com/CrazyPeshal/Collestro-Skills">GitHub</a></li>
-          <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/docs/getting-started.md">Getting started</a></li>
-          <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/tree/main/examples">Examples</a></li>
-          <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/docs/COMPATIBILITY.md">Compatibility</a></li>
-          <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/CHANGELOG.md">Changelog</a></li>
-          <li><a href="https://github.com/CrazyPeshal/Collestro-Skills/blob/main/CONTRIBUTING.md">Contributing</a></li>
-        </ul>
+
+      <div class="foot-gates">
+        <span class="foot-gates-label" id="foot-gates-title">The seven gates</span>
+        <ol class="foot-gate-list" aria-labelledby="foot-gates-title">
+          <li><a href="#gates"><span class="foot-gate-num">01</span><span class="foot-gate-name">Definition</span></a></li>
+          <li><a href="#gates"><span class="foot-gate-num">02</span><span class="foot-gate-name">Design</span></a></li>
+          <li><a href="#gates"><span class="foot-gate-num">03</span><span class="foot-gate-name">Implementation</span></a></li>
+          <li><a href="#gates"><span class="foot-gate-num">04</span><span class="foot-gate-name">Verification</span></a></li>
+          <li class="foot-gate--security"><a href="#gates"><span class="foot-gate-num">05</span><span class="foot-gate-name">Security</span></a></li>
+          <li><a href="#gates"><span class="foot-gate-num">06</span><span class="foot-gate-name">Release</span></a></li>
+          <li><a href="#gates"><span class="foot-gate-num">07</span><span class="foot-gate-name">Reflection</span></a></li>
+        </ol>
       </div>
-      <div class="foot-meta">
-        <h2>Release</h2>
-        <p>v3.2.3 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
-        <p><a href="https://github.com/CrazyPeshal">@CrazyPeshal</a></p>
+
+      <div class="foot-bottom">
+        <p class="foot-motto">Define before building · Verify before claiming · Gate before shipping</p>
+        <div class="foot-bottom-right">
+          <p class="foot-copy">© 2026 <a href="https://github.com/CrazyPeshal">@CrazyPeshal</a></p>
+          <a class="foot-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
       </div>
-    </div>
-    <div class="foot-bottom">
-      <span>Define before building · Verify before claiming · Gate before shipping</span>
-      <a href="#top">Back to top ↑</a>
     </div>
   </div>
 </footer>
