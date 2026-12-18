@@ -20,5 +20,5 @@ assets/*.svg linguist-generated
 assets/icons/*.svg linguist-generated
 assets/*.png linguist-generated
 icons/*.png linguist-generated
-docs/before-after.png -linguist-diffable
+docs/before-after-light.png -linguist-diffable
 examples/1-landing/screenshots/*.png -linguist-diffable

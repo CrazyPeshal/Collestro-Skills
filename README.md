@@ -1,10 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/CrazyPeshal/Collestro-Skills">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Collestro-Skills — a collection of reusable skills for AI agents" width="100%">
-  </picture>
+  <img src="assets/banner-light.svg" alt="Collestro-Skills — a collection of reusable skills for AI agents" width="100%">
 </a>
 
 # Collestro-Skills
@@ -14,7 +11,7 @@
 **Define before building. Verify before claiming. Gate before shipping.**
 
 [![License: MIT](https://img.shields.io/github/license/CrazyPeshal/Collestro-Skills?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.2.1-E11D48?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.2.2-E11D48?style=flat-square)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/CrazyPeshal/Collestro-Skills/validate.yml?branch=main&style=flat-square&label=CI)](https://github.com/CrazyPeshal/Collestro-Skills/actions/workflows/validate.yml)
 [![Stars](https://img.shields.io/github/stars/CrazyPeshal/Collestro-Skills?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills)
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
@@ -30,11 +27,7 @@
 
 ## 🖼️ Before vs after
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/before-after-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/before-after-light.svg">
-  <img src="docs/before-after.png" alt="Before: a generic AI landing page with a purple gradient, rounded cards, and invented social proof. After: the Collestro design pass, a live ferry departures board with real timetable content and accessible type. Lighthouse accessibility 90 to 100." width="100%">
-</picture>
+<img src="assets/before-after-light.svg" alt="Before: a generic AI landing page with a purple gradient, rounded cards, and invented social proof. After: the Collestro design pass, a live ferry departures board with real timetable content and accessible type. Lighthouse accessibility 90 to 100." width="100%">
 
 > **Same brief, twice.**
 > **Left:** purple gradient, generic rounded cards, invented social proof.
@@ -200,10 +193,7 @@ A **skill** is a Markdown file (`skills/<name>/SKILL.md`) with a name, a trigger
 | 🚦 **Gates** | Definition, Design, Implementation, Verification, Security, Release, Reflection — each pass / fail / N-A. |
 | 🔬 **Evidence** | Agents state what was verified, what was not, and show the command or file behind each claim. Unbacked claims are bugs — file them. |
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/gates-dark.svg">
-  <img src="assets/gates-light.svg" alt="The seven quality gates: definition, design, implementation, verification, security, release, reflection. Every gate is marked pass, fail, or N-A." width="100%">
-</picture>
+<img src="assets/gates-light.svg" alt="The seven quality gates: definition, design, implementation, verification, security, release, reflection. Every gate is marked pass, fail, or N-A." width="100%">
 
 *Seven gates, each marked pass / fail / N-A. The Security Gate ends every UI/API handover with a `SECURITY:` report line.*
 
@@ -247,10 +237,7 @@ The router is always loaded; it picks 3–5 specialists per task. Every entry po
 
 ## 🗺️ How it works
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works-dark.svg">
-  <img src="assets/how-it-works-light.svg" alt="How Collestro works: a task is routed by the meta-skill to specialists backed by depth libraries, then delivered through quality gates with evidence." width="100%">
-</picture>
+<img src="assets/how-it-works-light.svg" alt="How Collestro works: a task is routed by the meta-skill to specialists backed by depth libraries, then delivered through quality gates with evidence." width="100%">
 
 1. **Task** — you ask for a feature, fix, review, or bug hunt. Vague requests hit the definition gate first.
 2. **Route** — the meta-skill picks 3–5 specialists from the routing table; nothing else loads.
@@ -493,7 +480,7 @@ Collestro-Skills/
 ├── ROADMAP.md              scores and effort for all 1,000 capabilities
 ├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v3.2.1)
+├── CHANGELOG.md            semver history (currently v3.2.2)
 ├── CREDITS.md              every source repository, its license, and its Atlas contribution
 └── manifest.json           plugin manifest (icons, version, description)
 ```
@@ -537,10 +524,7 @@ Built and maintained by [@CrazyPeshal](https://github.com/CrazyPeshal). The dept
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-  <img src="assets/logo-light.svg" alt="Collestro-Skills" width="120">
-</picture>
+<img src="assets/logo-light.svg" alt="Collestro-Skills" width="120">
 
 **Define before building. Verify before claiming. Gate before shipping.**
 

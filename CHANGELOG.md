@@ -2,6 +2,17 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.2 (2026-12-18)
+
+Patch release: landing-page theme cleanup and gates-image fix; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
+
+### Fixed
+
+- **Landing page is light/white themed only.** Removed the dark token palette, the `prefers-color-scheme: dark` fallback, the pre-paint theme script, the header theme toggle button and its JS/localStorage state. `<meta name="color-scheme">` is now `light`, and the page renders the same light theme on every OS/browser setting.
+- **Gates image rebuilt as a light-only seven-gates banner.** The old 1160×170 rail is replaced with a 1920×1080 light banner: white outer canvas, soft gray panel, clean ink puzzle-C mark, seven numbered gate cards, and red reserved for the Security gate (with the same Definition→Reflection order and footer copy). Exported to `assets/gates-light.svg` and `docs/gates-light.png`; the dark gates pair (`assets/gates-dark.svg`, `docs/gates-dark.png`) was removed. On ≤720 px the gates frame scrolls horizontally so the cards stay legible.
+- **Single light visual per section.** The landing page now references only `banner-light.png`, `before-after-light.png`, `how-it-works-light.png`, and `gates-light.png`; unused dark exports were deleted from `docs/`. README `<picture>` blocks with dark sources were replaced by the light SVGs, and `assets/BRANDING.md` documents the light-only website theme and new gates banner.
+- Version references bumped to 3.2.2 in manifests, plugin/marketplace files, the router skill header, generated adapters/atlas files, README, landing-page footer, and CHANGELOG.
+
 ## v3.2.1 (2026-12-18)
 
 Patch release: landing-page bug fixes; no skill, capability, or routing change, so the eval status is unchanged from v3.0.1.

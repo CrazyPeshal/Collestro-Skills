@@ -1,4 +1,4 @@
-# Capability Atlas Progress — v3.2.1
+# Capability Atlas Progress — v3.2.2
 
 **1,000 of 1,000 capabilities integrated in 40 of 40 batches.**
 

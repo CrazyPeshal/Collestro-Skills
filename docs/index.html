@@ -6,7 +6,7 @@
 <title>Collestro-Skills — done is a claim, evidence is proof</title>
 <meta name="description" content="A pack of 11 Markdown skills that makes AI coding agents define the problem, verify the work, and pass seven quality gates before claiming it shipped. 1,000 capabilities. 0 dependencies. MIT.">
 <meta name="author" content="CrazyPeshal">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta name="theme-color" content="#E8E8EA">
 <link rel="canonical" href="https://crazypeshal.github.io/Collestro-Skills/">
 <meta property="og:title" content="Collestro-Skills — done is a claim, evidence is proof">
@@ -24,17 +24,6 @@
 <meta name="twitter:image" content="https://crazypeshal.github.io/Collestro-Skills/social-preview.png">
 <meta name="twitter:image:alt" content="Collestro-Skills cover: a ring of six interlocking puzzle pieces beside the title.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
-<script>
-(function(){
-  var m = 'auto';
-  try { m = localStorage.getItem('collestro-theme') || 'auto'; } catch (e) {}
-  if (m !== 'light' && m !== 'dark') m = 'auto';
-  var dark = m === 'dark' || (m === 'auto' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  var el = document.documentElement;
-  el.setAttribute('data-theme-mode', m);
-  el.setAttribute('data-theme', dark ? 'dark' : 'light');
-})();
-</script>
 <style>
 @font-face{
   font-family:'Archivo';
@@ -94,55 +83,6 @@
   --dur-1:130ms; --dur-2:240ms;
   --head-h:96px;
 }
-:root[data-theme="dark"]{
-  color-scheme:dark;
-  --bg:#050506; --bg-soft:#0B0B0D;
-  --surface:#111113; --surface-2:#18181B; --surface-3:#222226;
-  --ink:#F4F4F5; --ink-soft:#B8B8C0; --ink-faint:#8E8E97;
-  --line:rgba(255,255,255,.10); --line-strong:rgba(255,255,255,.24);
-  --accent:#F4F4F5; --accent-text:#F4F4F5; --accent-soft:rgba(255,255,255,.12);
-  --paper:#F4F4F5; --paper-ink:#09090B; --paper-muted:#52525B; --paper-line:rgba(9,9,11,.12);
-  --paper-red:#09090B; --paper-red-soft:#EDEDEF;
-  --btn-bg:linear-gradient(180deg,#FFFFFF 0%,#D4D4D8 100%);
-  --btn-bg-hover:linear-gradient(180deg,#FFFFFF 0%,#E4E4E7 100%);
-  --btn-ink:#09090B; --btn-edge:rgba(255,255,255,.7);
-  --btn-shadow:inset 0 1px 0 #FFFFFF,0 12px 30px -12px rgba(255,255,255,.28);
-  --code-bg:#0A0A0C; --code-ink:#F2F2F3; --code-muted:#9B9DA4; --code-line:#2D3037;
-  --glass:rgba(255,255,255,.06); --glass-2:rgba(255,255,255,.035); --glass-head:rgba(8,8,10,.62);
-  --glass-line:rgba(255,255,255,.12); --glass-hi:rgba(255,255,255,.18); --hover:rgba(255,255,255,.09);
-  --blur:blur(22px) saturate(140%);
-  --orb-1:rgba(255,255,255,.17); --orb-2:rgba(255,255,255,.09); --orb-3:rgba(255,255,255,.12);
-  --bg-grid:rgba(255,255,255,.06); --grain:.09;
-  --shadow-1:0 1px 0 rgba(255,255,255,.04),0 14px 32px -18px rgba(0,0,0,.85);
-  --shadow-2:0 44px 84px -34px rgba(0,0,0,.95);
-  --focus:#F4F4F5; --toast-bg:rgba(244,244,245,.92); --toast-ink:#09090B;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]):not([data-theme="dark"]){
-  color-scheme:dark;
-  --bg:#050506; --bg-soft:#0B0B0D;
-  --surface:#111113; --surface-2:#18181B; --surface-3:#222226;
-  --ink:#F4F4F5; --ink-soft:#B8B8C0; --ink-faint:#8E8E97;
-  --line:rgba(255,255,255,.10); --line-strong:rgba(255,255,255,.24);
-  --accent:#F4F4F5; --accent-text:#F4F4F5; --accent-soft:rgba(255,255,255,.12);
-  --paper:#F4F4F5; --paper-ink:#09090B; --paper-muted:#52525B; --paper-line:rgba(9,9,11,.12);
-  --paper-red:#09090B; --paper-red-soft:#EDEDEF;
-  --btn-bg:linear-gradient(180deg,#FFFFFF 0%,#D4D4D8 100%);
-  --btn-bg-hover:linear-gradient(180deg,#FFFFFF 0%,#E4E4E7 100%);
-  --btn-ink:#09090B; --btn-edge:rgba(255,255,255,.7);
-  --btn-shadow:inset 0 1px 0 #FFFFFF,0 12px 30px -12px rgba(255,255,255,.28);
-  --code-bg:#0A0A0C; --code-ink:#F2F2F3; --code-muted:#9B9DA4; --code-line:#2D3037;
-  --glass:rgba(255,255,255,.06); --glass-2:rgba(255,255,255,.035); --glass-head:rgba(8,8,10,.62);
-  --glass-line:rgba(255,255,255,.12); --glass-hi:rgba(255,255,255,.18); --hover:rgba(255,255,255,.09);
-  --blur:blur(22px) saturate(140%);
-  --orb-1:rgba(255,255,255,.17); --orb-2:rgba(255,255,255,.09); --orb-3:rgba(255,255,255,.12);
-  --bg-grid:rgba(255,255,255,.06); --grain:.09;
-  --shadow-1:0 1px 0 rgba(255,255,255,.04),0 14px 32px -18px rgba(0,0,0,.85);
-  --shadow-2:0 44px 84px -34px rgba(0,0,0,.95);
-  --focus:#F4F4F5; --toast-bg:rgba(244,244,245,.92); --toast-ink:#09090B;
-  }
-}
-
 /* -------------------------------------------------------------------- base */
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -182,10 +122,6 @@ main:focus{outline:none}
   position:absolute;width:1px;height:1px;padding:0;margin:-1px;
   overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
 }
-.img-dark{display:none}
-.img-light{display:block}
-:root[data-theme="dark"] .img-dark{display:block}
-:root[data-theme="dark"] .img-light{display:none}
 
 /* ----------------------------------------------------------------- buttons */
 .btn{
@@ -248,20 +184,6 @@ main:focus{outline:none}
   border-radius:50%;background:var(--accent);
 }
 .head-tools{display:flex;align-items:center;gap:8px;flex:none}
-.theme-btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:7px;
-  min-height:44px;padding:0 12px;
-  background:var(--surface);color:var(--ink);
-  border:1px solid var(--line-strong);border-radius:var(--r-pill);
-  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;
-  text-transform:uppercase;cursor:pointer;
-  transition:border-color var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out),background var(--dur-1) var(--ease-out);
-}
-.theme-btn:hover{border-color:var(--ink-faint);background:var(--surface-2)}
-.theme-ico{width:15px;height:15px;flex:none}
-:root[data-theme-mode="auto"] .ico-light,:root[data-theme-mode="auto"] .ico-dark{display:none}
-:root[data-theme-mode="light"] .ico-auto,:root[data-theme-mode="light"] .ico-dark{display:none}
-:root[data-theme-mode="dark"] .ico-auto,:root[data-theme-mode="dark"] .ico-light{display:none}
 .progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;overflow:hidden;pointer-events:none}
 .progress span{display:block;width:100%;height:100%;background:var(--accent);transform:scaleX(0);transform-origin:left center;will-change:transform}
 
@@ -477,6 +399,10 @@ tr:hover .skill-icon{color:var(--accent-text)}
   box-shadow:var(--shadow-1);
 }
 .gates-shot img{width:100%;height:auto}
+@media (max-width:720px){
+  .gates-shot .frame{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .gates-shot img{width:auto;min-width:960px;max-width:none}
+}
 .gates-grid{
   display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
   gap:clamp(26px,4vw,52px);align-items:start;
@@ -778,7 +704,6 @@ tr:hover .skill-icon{color:var(--accent-text)}
   .skill-icon{display:none}
   .stats dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   h1{font-size:clamp(2.35rem,1.1rem + 8vw,3.4rem)}
-  .theme-btn{padding:0 10px}
   .status-pill{font-size:.72rem;border-radius:var(--r-md);line-height:1.4}
 }
 /* ------------------------------------------------------------------ polish */
@@ -850,14 +775,14 @@ body::after{
 
 /* glass surfaces */
 .status-pill,.hero-cover .frame,.shot .frame,.compare-card--claim,.table-wrap,.gate-demo,.compat-card,
-.limits-grid > div,.filter-count,.gate-score,.theme-btn,.btn--ghost,.search,.hero-chips li,.gate-list li,
+.limits-grid > div,.filter-count,.gate-score,.btn--ghost,.search,.hero-chips li,.gate-list li,
 .stats dl > div,.eyebrow,.site-nav{
   background:var(--glass);
   -webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
   border:1px solid var(--glass-line);
   box-shadow:var(--shadow-1),inset 0 1px 0 var(--glass-hi);
 }
-.theme-btn:hover,.btn--ghost:hover{background:var(--hover);border-color:var(--line-strong)}
+.btn--ghost:hover{background:var(--hover);border-color:var(--line-strong)}
 
 /* header + pill nav */
 .site-head{
@@ -971,7 +896,7 @@ th{background:var(--glass-2)}
 /* no backdrop-filter support: fall back to solid surfaces */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   .status-pill,.hero-cover .frame,.shot .frame,.compare-card--claim,.table-wrap,.gate-demo,.compat-card,
-  .limits-grid > div,.filter-count,.gate-score,.theme-btn,.btn--ghost,.search,.hero-chips li,.gate-list li,
+  .limits-grid > div,.filter-count,.gate-score,.btn--ghost,.search,.hero-chips li,.gate-list li,
   .stats dl > div,.eyebrow,.site-nav{background:var(--surface)}
   .site-head{background:var(--bg)}
 }
@@ -1072,12 +997,6 @@ th{background:var(--glass-2)}
       <a href="#limits">Limits</a>
     </nav>
     <div class="head-tools">
-      <button class="theme-btn" id="theme-btn" type="button" aria-label="Color theme: auto. Activate to switch to light.">
-        <svg class="theme-ico ico-auto" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 2a6 6 0 0 1 0 12z" fill="currentColor"/></svg>
-        <svg class="theme-ico ico-light" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" fill="currentColor"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.5 1.5M11.5 11.5L13 13M13 3l-1.5 1.5M4.5 11.5L3 13" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
-        <svg class="theme-ico ico-dark" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M13.4 9.6A5.7 5.7 0 0 1 6.4 2.6a5.8 5.8 0 1 0 7 7z" fill="currentColor"/></svg>
-        <span id="theme-label">Auto</span>
-      </button>
       <a class="btn btn--sm" href="#install">Install</a>
     </div>
   </div>
@@ -1113,8 +1032,7 @@ th{background:var(--glass-2)}
 
         <figure class="hero-cover">
           <div class="frame">
-            <img class="img-dark" src="banner-dark.png" alt="Collestro-Skills cover: a white C-shaped ring of six interlocking puzzle pieces beside the title, with the line: a collection of reusable skills for AI agents." width="1344" height="756" fetchpriority="high" decoding="async">
-            <img class="img-light" src="banner-light.png" alt="Collestro-Skills cover: a white C-shaped ring of six interlocking puzzle pieces on a dark panel beside the title, with the line: a collection of reusable skills for AI agents." width="1344" height="756" fetchpriority="high" decoding="async">
+            <img src="banner-light.png" alt="Collestro-Skills cover: a white C-shaped ring of six interlocking puzzle pieces on a dark panel beside the title, with the line: a collection of reusable skills for AI agents." width="1344" height="756" fetchpriority="high" decoding="async">
           </div>
         </figure>
       </div>
@@ -1147,8 +1065,7 @@ th{background:var(--glass-2)}
 
       <figure class="shot proof-shot">
         <div class="frame">
-          <img class="img-dark" src="before-after.png" alt="Before and after: a generic ferry landing page with a purple gradient and invented social proof next to a clean ferry departures board with real timetable rows, labelled Lighthouse accessibility 90 to 100." width="1344" height="756" loading="lazy" decoding="async">
-          <img class="img-light" src="before-after-light.png" alt="Before and after: a generic ferry landing page with a purple gradient and invented social proof next to a clean ferry departures board with real timetable rows, labelled Lighthouse accessibility 90 to 100." width="1344" height="756" loading="lazy" decoding="async">
+          <img src="before-after-light.png" alt="Before and after: a generic ferry landing page with a purple gradient and invented social proof next to a clean ferry departures board with real timetable rows, labelled Lighthouse accessibility 90 to 100." width="1344" height="756" loading="lazy" decoding="async">
         </div>
         <figcaption>
           <span>Both HTML files, the findings, and the Lighthouse JSON live in <code>examples/1-landing</code>.</span>
@@ -1190,8 +1107,7 @@ th{background:var(--glass-2)}
 
       <figure class="shot flow-figure" aria-label="How a task moves through the pack">
         <div class="frame">
-          <img class="img-dark" src="how-it-works-dark.png" alt="How Collestro works: Task, Meta-Skill, Specialists, and Delivery, with depth libraries behind the specialists and quality gates plus evidence before delivery, and a feedback loop from delivery back to the meta-skill." width="1344" height="756" loading="lazy" decoding="async">
-          <img class="img-light" src="how-it-works-light.png" alt="How Collestro works: Task, Meta-Skill, Specialists, and Delivery, with depth libraries behind the specialists and quality gates plus evidence before delivery, and a feedback loop from delivery back to the meta-skill." width="1344" height="756" loading="lazy" decoding="async">
+          <img src="how-it-works-light.png" alt="How Collestro works: Task, Meta-Skill, Specialists, and Delivery, with depth libraries behind the specialists and quality gates plus evidence before delivery, and a feedback loop from delivery back to the meta-skill." width="1344" height="756" loading="lazy" decoding="async">
         </div>
       </figure>
 
@@ -1320,8 +1236,7 @@ th{background:var(--glass-2)}
 
       <figure class="shot gates-shot">
         <div class="frame">
-          <img class="img-dark" src="gates-dark.png" alt="The seven gates: Definition, Design, Implementation, Verification, Security, Release, Reflection — pass, fail, or N-A, no silent skips." width="1160" height="170" loading="lazy" decoding="async">
-          <img class="img-light" src="gates-light.png" alt="The seven gates: Definition, Design, Implementation, Verification, Security, Release, Reflection — pass, fail, or N-A, no silent skips." width="1160" height="170" loading="lazy" decoding="async">
+          <img src="gates-light.png" alt="The seven gates: Definition, Design, Implementation, Verification, Security, Release, Reflection — pass, fail, or N-A, no silent skips." width="1920" height="1080" loading="lazy" decoding="async">
         </div>
       </figure>
 
@@ -1588,7 +1503,7 @@ th{background:var(--glass-2)}
       </div>
       <div class="foot-meta">
         <h2>Release</h2>
-        <p>v3.2.1 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
+        <p>v3.2.2 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
         <p><a href="https://github.com/CrazyPeshal">@CrazyPeshal</a></p>
       </div>
     </div>
@@ -1606,42 +1521,6 @@ th{background:var(--glass-2)}
   "use strict";
 
   var root = document.documentElement;
-
-  /* theme */
-  var themeBtn = document.getElementById('theme-btn');
-  var themeLabel = document.getElementById('theme-label');
-  var themeMeta = document.querySelector('meta[name="theme-color"]');
-  var mqDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-  var MODES = ['auto','light','dark'];
-
-  function storedMode(){
-    var m = 'auto';
-    try { m = localStorage.getItem('collestro-theme') || 'auto'; } catch (e) {}
-    return MODES.indexOf(m) === -1 ? 'auto' : m;
-  }
-  function nextMode(mode){ return MODES[(MODES.indexOf(mode) + 1) % MODES.length]; }
-  function applyTheme(mode, persist){
-    var resolved = mode === 'auto' ? (mqDark && mqDark.matches ? 'dark' : 'light') : mode;
-    root.setAttribute('data-theme-mode', mode);
-    root.setAttribute('data-theme', resolved);
-    if(themeLabel) themeLabel.textContent = mode.charAt(0).toUpperCase() + mode.slice(1);
-    if(themeBtn) themeBtn.setAttribute('aria-label', 'Color theme: ' + mode + '. Activate to switch to ' + nextMode(mode) + '.');
-    if(themeMeta) themeMeta.setAttribute('content', resolved === 'dark' ? '#050506' : '#E8E8EA');
-    if(persist){
-      try { localStorage.setItem('collestro-theme', mode); } catch (e) {}
-    }
-  }
-  if(themeBtn){
-    themeBtn.addEventListener('click', function(){
-      applyTheme(nextMode(storedMode()), true);
-    });
-  }
-  if(mqDark){
-    var onSchemeChange = function(){ if(storedMode() === 'auto') applyTheme('auto', false); };
-    if(mqDark.addEventListener) mqDark.addEventListener('change', onSchemeChange);
-    else if(mqDark.addListener) mqDark.addListener(onSchemeChange);
-  }
-  applyTheme(storedMode(), false);
 
   /* toast + copy */
   var toast = document.getElementById('toast');

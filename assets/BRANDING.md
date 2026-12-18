@@ -79,23 +79,25 @@ is reserved for the LIVE dot, status accents, and labels.
 | `social-preview.png` | 1344×756 | GitHub repo social preview (Settings → Social preview), native export from the dark banner |
 | `favicon.svg` | 512×512 | Rounded dark tile with white puzzle-C; source for all PNG icons |
 | `icon.png` | 512×512 | Plugin manifests / app icons |
-| `gates-light.svg` / `gates-dark.svg` | 1160×170 | The seven-gate rail |
+| `gates-light.svg` | 1920×1080 | Light-only seven-gates banner: white canvas, ink cards/type, red Security accent |
 | `how-it-works-dark.svg` | 1344×756 | "How Collestro works" flow: Task → Meta-Skill → Specialists → Delivery, dark |
 | `how-it-works-light.svg` | 1344×756 | Same flow on a light paper card with ink art |
 | `before-after-dark.svg` | 1344×756 | Before/after proof banner, dark canvas, light after specimen, white medallion |
 | `before-after-light.svg` | 1344×756 | Before/after proof banner, paper canvas, ink medallion, themed after specimen |
-| `../docs/before-after.png` | 1344×756 | PNG export of the dark before/after banner (README/docs fallback) |
+| `../docs/before-after-light.png` | 1344×756 | PNG export of the light before/after banner (site asset) |
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 
 ## Website theme (`docs/index.html`)
 
-The GitHub Pages landing page applies a monochrome glass layer over the cover art:
-dark canvas `#050506` / light canvas `#E8E8EA`, translucent glass surfaces with a
-`backdrop-filter` blur (and a solid `--surface` fallback), ink-only accents
-(`#F4F4F5` on dark, `#09090B` on light), an inline SVG icon sprite, and
-scroll-reveal motion that is skipped under `prefers-reduced-motion` or no-JS.
-The embedded PNGs are the dark/light exports of the brand SVGs above.
+The GitHub Pages landing page is **light-only** (`color-scheme: light`): `#E8E8EA`
+canvas, white glass surfaces with a `backdrop-filter` blur (and a solid `--surface`
+fallback), ink accents (`#09090B`), an inline SVG icon sprite, and scroll-reveal
+motion that is skipped under `prefers-reduced-motion` or no-JS. There is no dark
+palette, no `prefers-color-scheme` switch, and no theme toggle. The embedded PNGs
+in `docs/` are the light exports of the brand SVGs above. The seven-gates banner
+(`assets/gates-light.svg` / `docs/gates-light.png`) is 1920×1080, light-only, with
+a clean ink puzzle-C mark and red reserved for the Security gate.
 
 ## Updating assets
 
