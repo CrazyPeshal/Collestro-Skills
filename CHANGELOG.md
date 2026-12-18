@@ -2,6 +2,17 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.6 (2026-12-18)
+
+Patch release: restore dark-mode visuals in the repository README while keeping the landing page light-only; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
+
+### Fixed
+
+- **README dark-mode visuals restored.** The README `<picture>` blocks again serve dark/light SVG pairs for the banner, before/after proof, seven-gates banner, how-it-works diagram, and footer logo via `prefers-color-scheme`. The before/after fallback now points at `assets/before-after-light.svg` instead of the removed docs PNG export; only the website (`docs/index.html`) is fixed to the light theme.
+- **Dark seven-gates banner added.** `assets/gates-dark.svg` is the 1440×810 dark counterpart of `assets/gates-light.svg`, with a charcoal canvas, dark panel/cards, light outline type, and red Security accent (accessible text variants), matching the light layout; outlined text only, no external references. The validator now requires both gates SVGs.
+- **Docs clarified.** `assets/BRANDING.md` and `examples/README.md` describe the dark/light SVG pair for the repo and the light-only website separately; the README remains theme-aware.
+- Version references bumped to 3.2.6 in manifests, plugin/marketplace files, the router skill header, generated adapters/atlas files, README, landing-page footer, and CHANGELOG.
+
 ## v3.2.5 (2026-12-18)
 
 Patch release: footer returns to the dark three-column layout with light polish and no gate rail; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.

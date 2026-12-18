@@ -79,7 +79,8 @@ is reserved for the LIVE dot, status accents, and labels.
 | `social-preview.png` | 1344×756 | GitHub repo social preview (Settings → Social preview), native export from the dark banner |
 | `favicon.svg` | 512×512 | Rounded dark tile with white puzzle-C; source for all PNG icons |
 | `icon.png` | 512×512 | Plugin manifests / app icons |
-| `gates-light.svg` | 1440×810 | Light-only seven-gates banner: white canvas, ink cards/type, red Security accent |
+| `gates-light.svg` | 1440×810 | Light seven-gates banner: white canvas, ink cards/type, red Security accent (README light mode) |
+| `gates-dark.svg` | 1440×810 | Dark seven-gates banner: charcoal canvas, dark cards, light type, red Security accent (README dark mode) |
 | `how-it-works-dark.svg` | 1344×756 | "How Collestro works" flow: Task → Meta-Skill → Specialists → Delivery, dark |
 | `how-it-works-light.svg` | 1344×756 | Same flow on a light paper card with ink art |
 | `before-after-dark.svg` | 1344×756 | Before/after proof banner, dark canvas, light after specimen, white medallion |
@@ -104,8 +105,11 @@ seven-gates figure is an inline responsive SVG with a wide 1440×810 card banner
 (above 900px) and a compact 420×560 single-column gate list (≤900px), a clean ink
 puzzle-C mark, and red reserved for the Security gate. `docs/social-preview.png` is
 the only raster asset left, reserved for Open Graph / Twitter cards. The standalone
-`assets/gates-light.svg` (1440×810) is the self-contained outlined-text version for
-the README.
+`assets/gates-light.svg` and `assets/gates-dark.svg` (both 1440×810) are the
+self-contained outlined-text versions for the README. The README is theme-aware:
+its `<picture>` blocks serve the dark or light SVG assets through
+`prefers-color-scheme`, while the landing page itself stays fixed to the light
+theme.
 
 ## Updating assets
 

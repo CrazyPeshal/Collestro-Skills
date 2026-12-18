@@ -12,7 +12,7 @@ No claims below are unverified; each pair states its own verification steps. Rea
 
 ## Measured in this repo, verifiable by you
 
-- Proof banner: `assets/before-after-light.svg` and `docs/before-after-light.svg` visualise pair 1 — same brief, two deliveries, `90 → 100` accessibility.
+- Proof banner: `assets/before-after-{dark,light}.svg` visualise pair 1 — same brief, two deliveries, `90 → 100` accessibility.
 - Landing pair: `cd examples/1-landing && python3 -m http.server 8123` then `npx lighthouse http://localhost:8123/after.html --only-categories=accessibility` (Lighthouse rejects `file://`; JSON results are committed under `1-landing/lighthouse/`).
 - Debug pair: `cd examples/3-debug && node verify.js`.
 - CSV finding: the command inside `5-review/review.md` § verification.
