@@ -2,6 +2,19 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.1 (2026-12-18)
+
+Patch release: landing-page bug fixes; no skill, capability, or routing change, so the eval status is unchanged from v3.0.1.
+
+### Fixed
+
+- **Brand mark was invisible in dark mode**: the shared puzzle-C `<path>` had no `fill`, so it painted default black on the dark header and footer. Both `.brand-mark` and `.foot-brand svg` now set `fill: currentColor`, matching the theme ink on dark and light.
+- **Skill search overflowed narrow phones**: the `.search` flex item had no `min-width: 0`, so the input's intrinsic width pushed past the right padding. Added `min-width: 0` / `max-width: 100%` and right padding, shortened the placeholder to `Try “debug”, “security”, “AI”`, and on ≤560 px the filter bar becomes a two-row grid (label + count on row 1, full-width search on row 2).
+- **Mobile nav clipped links mid-word**: the horizontally scrolling nav now has edge fade masks, inline safe padding and `scroll-snap` alignment; the active-link scroll is clamped to the scroll range and guards `scrollTo`.
+- **Sticky header hid section headings on anchor jumps**: replaced fixed `scroll-margin-top` values with `html { scroll-padding-top: calc(var(--head-h) + 16px) }`. The script measures the real header height into `--head-h` on load, resize and via `ResizeObserver`.
+- **Cramped mobile footer**: the two-column footer at ≤560 px is now single-column, with a stacked bottom row so release stats and links no longer wrap into broken fragments.
+- Version references bumped to 3.2.1 in manifests, plugin/marketplace files, router skill header, generated adapters/atlas files, README, landing-page footer and CHANGELOG.
+
 ## v3.2.0 (2026-12-18)
 
 Docs and visual refresh: monochrome glass landing site; no skill workflow, routing description, or capability changed, so the eval status is unchanged from v3.0.1.
