@@ -79,12 +79,15 @@ is reserved for the LIVE dot, status accents, and labels.
 | `social-preview.png` | 1344×756 | GitHub repo social preview (Settings → Social preview), native export from the dark banner |
 | `favicon.svg` | 512×512 | Rounded dark tile with white puzzle-C; source for all PNG icons |
 | `icon.png` | 512×512 | Plugin manifests / app icons |
-| `gates-light.svg` | 1920×1080 | Light-only seven-gates banner: white canvas, ink cards/type, red Security accent |
+| `gates-light.svg` | 1440×810 | Light-only seven-gates banner: white canvas, ink cards/type, red Security accent |
 | `how-it-works-dark.svg` | 1344×756 | "How Collestro works" flow: Task → Meta-Skill → Specialists → Delivery, dark |
 | `how-it-works-light.svg` | 1344×756 | Same flow on a light paper card with ink art |
 | `before-after-dark.svg` | 1344×756 | Before/after proof banner, dark canvas, light after specimen, white medallion |
 | `before-after-light.svg` | 1344×756 | Before/after proof banner, paper canvas, ink medallion, themed after specimen |
-| `../docs/before-after-light.png` | 1344×756 | PNG export of the light before/after banner (site asset) |
+| `../docs/banner-light.svg` | 1344×756 | Light cover banner served by the landing page (copy of `banner-light.svg`) |
+| `../docs/before-after-light.svg` | 1344×756 | Light before/after proof served by the landing page (copy of `before-after-light.svg`) |
+| `../docs/how-it-works-light.svg` | 1344×756 | Light flow figure served by the landing page (copy of `how-it-works-light.svg`) |
+| `../docs/social-preview.png` | 1344×756 | Open Graph / Twitter card image (raster required by social platforms) |
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 
@@ -94,10 +97,15 @@ The GitHub Pages landing page is **light-only** (`color-scheme: light`): `#E8E8E
 canvas, white glass surfaces with a `backdrop-filter` blur (and a solid `--surface`
 fallback), ink accents (`#09090B`), an inline SVG icon sprite, and scroll-reveal
 motion that is skipped under `prefers-reduced-motion` or no-JS. There is no dark
-palette, no `prefers-color-scheme` switch, and no theme toggle. The embedded PNGs
-in `docs/` are the light exports of the brand SVGs above. The seven-gates banner
-(`assets/gates-light.svg` / `docs/gates-light.png`) is 1920×1080, light-only, with
-a clean ink puzzle-C mark and red reserved for the Security gate.
+palette, no `prefers-color-scheme` switch, and no theme toggle. The landing page
+uses SVG graphics only: `docs/banner-light.svg`, `docs/before-after-light.svg`, and
+`docs/how-it-works-light.svg` are light exports of the brand SVGs above, and the
+seven-gates figure is an inline responsive SVG with a wide 1440×810 card banner
+(above 900px) and a compact 420×560 single-column gate list (≤900px), a clean ink
+puzzle-C mark, and red reserved for the Security gate. `docs/social-preview.png` is
+the only raster asset left, reserved for Open Graph / Twitter cards. The standalone
+`assets/gates-light.svg` (1440×810) is the self-contained outlined-text version for
+the README.
 
 ## Updating assets
 

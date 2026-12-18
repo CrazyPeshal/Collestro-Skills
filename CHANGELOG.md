@@ -2,6 +2,17 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.3 (2026-12-18)
+
+Patch release: landing-page visuals move to vector SVG and the mobile gates graphic is fixed; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
+
+### Fixed
+
+- **Gates graphic no longer explodes into a cropped image on phones.** The 1920×1080 `<img>` with `width:auto; min-width:960px` resolved to its intrinsic 1920px width inside the mobile frame (the bug in the screenshot). The gates figure is now an inline `<svg>` with two art-directed compositions: a wide 1440×810 seven-card banner above 900px, and a 420×560 compact single-column gate list at ≤900px. There is no horizontal scrolling; vector text stays crisp at every DPR and zoom, with `role="img"`, `<title>`, and `<desc>`.
+- **All landing-page graphics are SVG, not PNG images.** `banner-light.svg`, `before-after-light.svg`, and `how-it-works-light.svg` are served from `docs/` and referenced directly; the old `docs/banner-light.png`, `docs/before-after-light.png`, `docs/how-it-works-light.png`, and `docs/gates-light.png` were removed. `docs/social-preview.png` remains only for Open Graph / Twitter cards.
+- **`assets/gates-light.svg` re-laid out at 1440×810** with larger relative type, cleaner card spacing, and the clean ink puzzle-C mark, matching the inline wide gates art used by the landing page. `assets/BRANDING.md` and the README tree describe the SVG site assets.
+- Version references bumped to 3.2.3 in manifests, plugin/marketplace files, the router skill header, generated adapters/atlas files, README, landing-page footer, and CHANGELOG.
+
 ## v3.2.2 (2026-12-18)
 
 Patch release: landing-page theme cleanup and gates-image fix; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.

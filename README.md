@@ -11,7 +11,7 @@
 **Define before building. Verify before claiming. Gate before shipping.**
 
 [![License: MIT](https://img.shields.io/github/license/CrazyPeshal/Collestro-Skills?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.2.2-E11D48?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.2.3-E11D48?style=flat-square)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/CrazyPeshal/Collestro-Skills/validate.yml?branch=main&style=flat-square&label=CI)](https://github.com/CrazyPeshal/Collestro-Skills/actions/workflows/validate.yml)
 [![Stars](https://img.shields.io/github/stars/CrazyPeshal/Collestro-Skills?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills)
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
@@ -462,12 +462,12 @@ Collestro-Skills/
 ├── skills/collestro-skills/atlas/   registry.json + generated category pages
 ├── install.sh / .ps1       installers: --tool --scope --skills --mode --dry-run --uninstall
 ├── assets/                 hero + readme banners, logos, before/after proof banners,
-│                           gates rail, how-it-works, social preview, favicon, icon,
+│                           gates banner, how-it-works, social preview, favicon, icon,
 │                           skill icons, BRANDING.md
 ├── evals/                  prompts.json (30), RUBRIC.md, run.mjs, score.mjs, runs/
 ├── examples/               5 verifiable before/after pairs
 ├── docs/                   getting-started, COMPATIBILITY, ADDING-A-TOOL, the
-│                           landing page + its dark/light visual exports (GitHub Pages)
+│                           landing page + its light SVG visual assets (GitHub Pages)
 ├── icons/                  favicon PNGs referenced by manifest.json
 ├── scripts/                validate.mjs, check-links.mjs, build-adapters.mjs,
 │                           build-capabilities.mjs, validate-capabilities.mjs,
@@ -480,7 +480,7 @@ Collestro-Skills/
 ├── ROADMAP.md              scores and effort for all 1,000 capabilities
 ├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v3.2.2)
+├── CHANGELOG.md            semver history (currently v3.2.3)
 ├── CREDITS.md              every source repository, its license, and its Atlas contribution
 └── manifest.json           plugin manifest (icons, version, description)
 ```

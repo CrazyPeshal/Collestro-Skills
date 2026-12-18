@@ -398,10 +398,11 @@ tr:hover .skill-icon{color:var(--accent-text)}
   border:1px solid var(--line);background:var(--surface);
   box-shadow:var(--shadow-1);
 }
-.gates-shot img{width:100%;height:auto}
-@media (max-width:720px){
-  .gates-shot .frame{overflow-x:auto;-webkit-overflow-scrolling:touch}
-  .gates-shot img{width:auto;min-width:960px;max-width:none}
+.gates-art{width:100%;height:auto;border-radius:calc(var(--r-md) - 8px)}
+.gates-art--compact{display:none}
+@media (max-width:900px){
+  .gates-art--wide{display:none}
+  .gates-art--compact{display:block;max-width:440px;margin-inline:auto}
 }
 .gates-grid{
   display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);
@@ -810,7 +811,6 @@ h1 .accent{color:var(--ink-faint)}
 .hero-cover .frame,.shot .frame{padding:8px}
 .hero-cover img,.shot img{border-radius:calc(var(--r-xl) - 8px)}
 .flow-figure img{border-radius:calc(var(--r-lg) - 8px)}
-.gates-shot img{border-radius:calc(var(--r-md) - 8px)}
 
 /* stats */
 .stats dl{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible;gap:12px}
@@ -1032,7 +1032,7 @@ th{background:var(--glass-2)}
 
         <figure class="hero-cover">
           <div class="frame">
-            <img src="banner-light.png" alt="Collestro-Skills cover: a white C-shaped ring of six interlocking puzzle pieces on a dark panel beside the title, with the line: a collection of reusable skills for AI agents." width="1344" height="756" fetchpriority="high" decoding="async">
+            <img src="banner-light.svg" alt="Collestro-Skills cover: a white C-shaped ring of six interlocking puzzle pieces on a dark panel beside the title, with the line: a collection of reusable skills for AI agents." width="1344" height="756" fetchpriority="high" decoding="async">
           </div>
         </figure>
       </div>
@@ -1065,7 +1065,7 @@ th{background:var(--glass-2)}
 
       <figure class="shot proof-shot">
         <div class="frame">
-          <img src="before-after-light.png" alt="Before and after: a generic ferry landing page with a purple gradient and invented social proof next to a clean ferry departures board with real timetable rows, labelled Lighthouse accessibility 90 to 100." width="1344" height="756" loading="lazy" decoding="async">
+          <img src="before-after-light.svg" alt="Before and after: a generic ferry landing page with a purple gradient and invented social proof next to a clean ferry departures board with real timetable rows, labelled Lighthouse accessibility 90 to 100." width="1344" height="756" loading="lazy" decoding="async">
         </div>
         <figcaption>
           <span>Both HTML files, the findings, and the Lighthouse JSON live in <code>examples/1-landing</code>.</span>
@@ -1107,7 +1107,7 @@ th{background:var(--glass-2)}
 
       <figure class="shot flow-figure" aria-label="How a task moves through the pack">
         <div class="frame">
-          <img src="how-it-works-light.png" alt="How Collestro works: Task, Meta-Skill, Specialists, and Delivery, with depth libraries behind the specialists and quality gates plus evidence before delivery, and a feedback loop from delivery back to the meta-skill." width="1344" height="756" loading="lazy" decoding="async">
+          <img src="how-it-works-light.svg" alt="How Collestro works: Task, Meta-Skill, Specialists, and Delivery, with depth libraries behind the specialists and quality gates plus evidence before delivery, and a feedback loop from delivery back to the meta-skill." width="1344" height="756" loading="lazy" decoding="async">
         </div>
       </figure>
 
@@ -1236,7 +1236,85 @@ th{background:var(--glass-2)}
 
       <figure class="shot gates-shot">
         <div class="frame">
-          <img src="gates-light.png" alt="The seven gates: Definition, Design, Implementation, Verification, Security, Release, Reflection — pass, fail, or N-A, no silent skips." width="1920" height="1080" loading="lazy" decoding="async">
+          <!-- Seven gates artwork: inline SVG, wide and compact compositions (no raster image) -->
+          <svg class="gates-art gates-art--wide" viewBox="0 0 1440 810" role="img" aria-labelledby="gates-art-wide-title gates-art-wide-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="gates-art-wide-title">The seven gates: Definition, Design, Implementation, Verification, Security, Release, Reflection</title>
+            <desc id="gates-art-wide-desc">Pass, fail, or N-A — every gate marked, no silent skips.</desc>
+            <rect width="1440" height="810" fill="#FFFFFF"/>
+            <rect x="36" y="36" width="1368" height="738" rx="30" fill="#F7F7F8" stroke="#E4E4E7" stroke-width="2"/>
+            <use href="#mark" x="64" y="100" width="47.143" height="55" fill="#111111"/>
+            <text x="119" y="153" font-family="'Archivo Black','Arial Black',sans-serif" font-weight="400" font-size="58" fill="#111111" letter-spacing="-1.2">THE SEVEN GATES</text>
+            <text x="64" y="210" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18.5" fill="#52525B" letter-spacing="1.8">PASS / FAIL / N-A — EVERY GATE MARKED, NO SILENT SKIPS</text>
+            <rect x="64.00" y="270" width="180.57" height="344" rx="22" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2.0"/>
+            <rect x="76.00" y="288" width="20" height="20" rx="3" fill="#111111"/>
+            <text x="106.00" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#52525B" letter-spacing="0.8">01</text>
+            <text x="76.00" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#111111" letter-spacing="0.15">DEFINITION</text>
+            <rect x="252.57" y="270" width="180.57" height="344" rx="22" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2.0"/>
+            <rect x="264.57" y="288" width="20" height="20" rx="3" fill="#111111"/>
+            <text x="294.57" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#52525B" letter-spacing="0.8">02</text>
+            <text x="264.57" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#111111" letter-spacing="0.15">DESIGN</text>
+            <rect x="441.14" y="270" width="180.57" height="344" rx="22" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2.0"/>
+            <rect x="453.14" y="288" width="20" height="20" rx="3" fill="#111111"/>
+            <text x="483.14" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#52525B" letter-spacing="0.8">03</text>
+            <text x="453.14" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#111111" letter-spacing="0.15">IMPLEMENTATION</text>
+            <rect x="629.71" y="270" width="180.57" height="344" rx="22" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2.0"/>
+            <rect x="641.71" y="288" width="20" height="20" rx="3" fill="#111111"/>
+            <text x="671.71" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#52525B" letter-spacing="0.8">04</text>
+            <text x="641.71" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#111111" letter-spacing="0.15">VERIFICATION</text>
+            <rect x="818.29" y="270" width="180.57" height="344" rx="22" fill="#FFF1F4" stroke="#E11D48" stroke-width="3.0"/>
+            <rect x="830.29" y="288" width="20" height="20" rx="3" fill="#E11D48"/>
+            <text x="860.29" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#E11D48" letter-spacing="0.8">05</text>
+            <text x="830.29" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#E11D48" letter-spacing="0.15">SECURITY</text>
+            <rect x="1006.86" y="270" width="180.57" height="344" rx="22" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2.0"/>
+            <rect x="1018.86" y="288" width="20" height="20" rx="3" fill="#111111"/>
+            <text x="1048.86" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#52525B" letter-spacing="0.8">06</text>
+            <text x="1018.86" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#111111" letter-spacing="0.15">RELEASE</text>
+            <rect x="1195.43" y="270" width="180.57" height="344" rx="22" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="2.0"/>
+            <rect x="1207.43" y="288" width="20" height="20" rx="3" fill="#111111"/>
+            <text x="1237.43" y="306" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="18" fill="#52525B" letter-spacing="0.8">07</text>
+            <text x="1207.43" y="582" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16.5" fill="#111111" letter-spacing="0.15">REFLECTION</text>
+            <text x="64" y="682" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="23" fill="#3F3F46">Vague requests stop at the definition gate.</text>
+            <text x="64" y="728" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="21" fill="#71717A">UI and API work ends with the Security Gate's S1–S7 report.</text>
+          </svg>
+          <svg class="gates-art gates-art--compact" viewBox="0 0 420 560" role="img" aria-labelledby="gates-art-compact-title gates-art-compact-desc" xmlns="http://www.w3.org/2000/svg">
+            <title id="gates-art-compact-title">The seven gates: Definition, Design, Implementation, Verification, Security, Release, Reflection</title>
+            <desc id="gates-art-compact-desc">Pass, fail, or N-A — every gate marked, no silent skips.</desc>
+            <rect width="420" height="560" fill="#FFFFFF"/>
+            <rect x="8" y="8" width="404" height="544" rx="20" fill="#F7F7F8" stroke="#E4E4E7" stroke-width="1.5"/>
+            <use href="#mark" x="24" y="24" width="24.000" height="28" fill="#111111"/>
+            <text x="56" y="46" font-family="'Archivo Black','Arial Black',sans-serif" font-weight="400" font-size="28" fill="#111111" letter-spacing="-0.6">THE SEVEN GATES</text>
+            <text x="24" y="74" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="12" fill="#52525B" letter-spacing="0.15">PASS / FAIL / N-A — EVERY GATE MARKED, NO SILENT SKIPS</text>
+            <rect x="24" y="90" width="372" height="44" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.2"/>
+            <rect x="38" y="105" width="14" height="14" rx="2.5" fill="#111111"/>
+            <text x="60" y="118" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#52525B" letter-spacing="0.6">01</text>
+            <text x="94" y="118" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#111111" letter-spacing="0.2">DEFINITION</text>
+            <rect x="24" y="140" width="372" height="44" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.2"/>
+            <rect x="38" y="155" width="14" height="14" rx="2.5" fill="#111111"/>
+            <text x="60" y="168" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#52525B" letter-spacing="0.6">02</text>
+            <text x="94" y="168" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#111111" letter-spacing="0.2">DESIGN</text>
+            <rect x="24" y="190" width="372" height="44" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.2"/>
+            <rect x="38" y="205" width="14" height="14" rx="2.5" fill="#111111"/>
+            <text x="60" y="218" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#52525B" letter-spacing="0.6">03</text>
+            <text x="94" y="218" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#111111" letter-spacing="0.2">IMPLEMENTATION</text>
+            <rect x="24" y="240" width="372" height="44" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.2"/>
+            <rect x="38" y="255" width="14" height="14" rx="2.5" fill="#111111"/>
+            <text x="60" y="268" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#52525B" letter-spacing="0.6">04</text>
+            <text x="94" y="268" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#111111" letter-spacing="0.2">VERIFICATION</text>
+            <rect x="24" y="290" width="372" height="44" rx="12" fill="#FFF1F4" stroke="#E11D48" stroke-width="2.2"/>
+            <rect x="38" y="305" width="14" height="14" rx="2.5" fill="#E11D48"/>
+            <text x="60" y="318" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#E11D48" letter-spacing="0.6">05</text>
+            <text x="94" y="318" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#E11D48" letter-spacing="0.2">SECURITY</text>
+            <rect x="24" y="340" width="372" height="44" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.2"/>
+            <rect x="38" y="355" width="14" height="14" rx="2.5" fill="#111111"/>
+            <text x="60" y="368" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#52525B" letter-spacing="0.6">06</text>
+            <text x="94" y="368" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#111111" letter-spacing="0.2">RELEASE</text>
+            <rect x="24" y="390" width="372" height="44" rx="12" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.2"/>
+            <rect x="38" y="405" width="14" height="14" rx="2.5" fill="#111111"/>
+            <text x="60" y="418" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13" fill="#52525B" letter-spacing="0.6">07</text>
+            <text x="94" y="418" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#111111" letter-spacing="0.2">REFLECTION</text>
+            <text x="24" y="474" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="16" fill="#3F3F46">Vague requests stop at the definition gate.</text>
+            <text x="24" y="500" font-family="'Archivo','Helvetica Neue',Arial,sans-serif" font-weight="600" font-size="13.2" fill="#71717A">UI and API work ends with the Security Gate's S1–S7 report.</text>
+          </svg>
         </div>
       </figure>
 
@@ -1503,7 +1581,7 @@ th{background:var(--glass-2)}
       </div>
       <div class="foot-meta">
         <h2>Release</h2>
-        <p>v3.2.2 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
+        <p>v3.2.3 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
         <p><a href="https://github.com/CrazyPeshal">@CrazyPeshal</a></p>
       </div>
     </div>
