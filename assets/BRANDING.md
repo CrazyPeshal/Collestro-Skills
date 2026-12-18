@@ -88,6 +88,15 @@ is reserved for the LIVE dot, status accents, and labels.
 | `icons/*.svg` | 32 grid | 11 skill glyphs used by the README skills table |
 | `../icons/favicon-{96,192,512}.png` | PNG | Referenced by `manifest.json` |
 
+## Website theme (`docs/index.html`)
+
+The GitHub Pages landing page applies a monochrome glass layer over the cover art:
+dark canvas `#050506` / light canvas `#E8E8EA`, translucent glass surfaces with a
+`backdrop-filter` blur (and a solid `--surface` fallback), ink-only accents
+(`#F4F4F5` on dark, `#09090B` on light), an inline SVG icon sprite, and
+scroll-reveal motion that is skipped under `prefers-reduced-motion` or no-JS.
+The embedded PNGs are the dark/light exports of the brand SVGs above.
+
 ## Updating assets
 
 Assets are generated from the master art, not hand-edited:

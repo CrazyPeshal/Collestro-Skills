@@ -2,6 +2,18 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.0 (2026-12-18)
+
+Docs and visual refresh: monochrome glass landing site; no skill workflow, routing description, or capability changed, so the eval status is unchanged from v3.0.1.
+
+### Changed
+
+- **Landing page (`docs/index.html`) redesigned in a monochrome glass style**: dark `#050506` / light `#E8E8EA` canvases with translucent glass surfaces and a drifting backdrop (solid-surface fallback when `backdrop-filter` is unavailable), an inline SVG icon sprite, section eyebrow labels, icon tiles in the stats/gates/limits blocks, hero value chips, a search-icon filter field, a Gate 4 progress meter, copy-button "Copied" feedback with plugin-specific toast wording, horizontal mobile-nav auto-scroll, rAF-throttled scroll progress, and scroll-reveal animations skipped under reduced motion or no-JS. The v3.1.0 red-accent theme is retired.
+- **Preserved from v3.1.0**: self-hosted visuals (`banner-*.png`, `before-after*.png`, `how-it-works-*.png`, `gates-*.png`, `favicon.svg`, `social-preview.png`), auto/light/dark theme toggle (`collestro-theme` only), skill filter, Gate 4 checklist, install tabs, and landmarks/focus/reduced-motion/forced-colors/print styles.
+- **Search field focus**: the filter's container now draws a 3px focus outline via `:focus-within`, so the search input has a clear visible focus indicator when its inner outline is suppressed.
+- `assets/BRANDING.md` now records the landing-page theme tokens alongside the cover/asset palette.
+- Version bumped to 3.2.0 in `package.json`, `manifest.json`, the Claude Code plugin and marketplace manifests, the router skill header, the generated adapters/atlas files, README, the landing page footer, and CHANGELOG.
+
 ## v3.1.0 (2026-12-17)
 
 Docs and visual refresh for the public landing site: no skill workflow, routing description, or capability changed, so the eval status is unchanged from v3.0.1.

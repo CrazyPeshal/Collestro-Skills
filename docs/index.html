@@ -6,7 +6,8 @@
 <title>Collestro-Skills — done is a claim, evidence is proof</title>
 <meta name="description" content="A pack of 11 Markdown skills that makes AI coding agents define the problem, verify the work, and pass seven quality gates before claiming it shipped. 1,000 capabilities. 0 dependencies. MIT.">
 <meta name="author" content="CrazyPeshal">
-<meta name="theme-color" content="#F4F3EF">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#E8E8EA">
 <link rel="canonical" href="https://crazypeshal.github.io/Collestro-Skills/">
 <meta property="og:title" content="Collestro-Skills — done is a claim, evidence is proof">
 <meta property="og:description" content="11 skills. 208 depth files. 7 quality gates. A pack of Markdown that makes your AI agent plan, verify, and gate before it says done.">
@@ -15,10 +16,13 @@
 <meta property="og:image" content="https://crazypeshal.github.io/Collestro-Skills/social-preview.png">
 <meta property="og:image:width" content="1344">
 <meta property="og:image:height" content="756">
+<meta property="og:image:alt" content="Collestro-Skills cover: a ring of six interlocking puzzle pieces beside the title.">
+<meta property="og:site_name" content="Collestro-Skills">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Collestro-Skills — done is a claim, evidence is proof">
 <meta name="twitter:description" content="11 skills. 208 depth files. 7 quality gates. A pack of Markdown that makes your AI agent plan, verify, and gate before it says done.">
 <meta name="twitter:image" content="https://crazypeshal.github.io/Collestro-Skills/social-preview.png">
+<meta name="twitter:image:alt" content="Collestro-Skills cover: a ring of six interlocking puzzle pieces beside the title.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script>
 (function(){
@@ -49,37 +53,28 @@
 /* ------------------------------------------------------------------ tokens */
 :root{
   color-scheme:light;
-  --bg:#F4F3EF;
-  --bg-soft:#ECEAE3;
-  --surface:#FFFFFF;
-  --surface-2:#F7F6F2;
-  --surface-3:#ECEAE3;
-  --ink:#141416;
-  --ink-soft:#4B4A47;
-  --ink-faint:#6B6963;
-  --line:#DEDAD0;
-  --line-strong:#C6C1B5;
-  --accent:#E11D48;
-  --accent-text:#B3123A;
-  --accent-soft:#FBE7EC;
-  --paper:#FFFFFF;
-  --paper-ink:#141416;
-  --paper-muted:#5E5C56;
-  --paper-line:#E3E0D8;
-  --paper-red:#BE123C;
-  --paper-red-soft:#FBE7EC;
-  --btn-bg:#141416;
-  --btn-ink:#FFFFFF;
-  --btn-bg-hover:#2B2B30;
-  --code-bg:#0E0F12;
-  --code-ink:#F2F1EE;
-  --code-muted:#9B9DA4;
-  --code-line:#2D3037;
-  --shadow-1:0 1px 2px rgba(20,20,22,.05);
-  --shadow-2:0 22px 55px -22px rgba(20,20,22,.30);
-  --focus:#B3123A;
-  --toast-bg:#141416;
-  --toast-ink:#F5F4F1;
+  --bg:#E8E8EA; --bg-soft:#DCDCDF;
+  --surface:#FFFFFF; --surface-2:#F2F2F3; --surface-3:#E4E4E7;
+  --ink:#09090B; --ink-soft:#3F3F46; --ink-faint:#63636B;
+  --line:rgba(9,9,11,.10); --line-strong:rgba(9,9,11,.24);
+  --accent:#09090B; --accent-text:#09090B; --accent-soft:rgba(9,9,11,.08);
+  --paper:#FFFFFF; --paper-ink:#09090B; --paper-muted:#52525B; --paper-line:rgba(9,9,11,.12);
+  --paper-red:#09090B; --paper-red-soft:#EDEDEF;
+  --btn-bg:linear-gradient(180deg,#3B3B41 0%,#09090B 100%);
+  --btn-bg-hover:linear-gradient(180deg,#4B4B53 0%,#18181B 100%);
+  --btn-ink:#FFFFFF; --btn-edge:rgba(255,255,255,.16);
+  --btn-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 12px 26px -12px rgba(9,9,11,.65);
+  --code-bg:#0A0A0C; --code-ink:#F2F2F3; --code-muted:#9B9DA4; --code-line:#2D3037;
+  --glass:rgba(255,255,255,.52); --glass-2:rgba(255,255,255,.34); --glass-head:rgba(236,236,238,.72);
+  --glass-line:rgba(9,9,11,.09); --glass-hi:rgba(255,255,255,.95); --hover:rgba(255,255,255,.62);
+  --blur:blur(20px) saturate(150%);
+  --orb-1:rgba(255,255,255,.95); --orb-2:rgba(9,9,11,.20); --orb-3:rgba(9,9,11,.15);
+  --bg-grid:rgba(9,9,11,.07); --grain:.07;
+  --shadow-1:0 1px 2px rgba(9,9,11,.05),0 12px 30px -16px rgba(9,9,11,.22);
+  --shadow-2:0 2px 4px rgba(9,9,11,.04),0 36px 72px -32px rgba(9,9,11,.40);
+  --focus:#09090B; --toast-bg:rgba(9,9,11,.88); --toast-ink:#FAFAFA;
+  --i-check-circle:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%2712%27%20cy%3D%2712%27%20r%3D%279%27/%3E%3Cpath%20d%3D%27m8.5%2012.2%202.4%202.4%204.6-5%27/%3E%3C/svg%3E");
+  --i-plug:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%271.8%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M9%202v6M15%202v6%27/%3E%3Cpath%20d%3D%27M6%208h12v4a6%206%200%200%201-12%200Z%27/%3E%3Cpath%20d%3D%27M12%2018v4%27/%3E%3C/svg%3E");
 
   --font-display:'Archivo Black','Arial Black','Helvetica Neue',Impact,sans-serif;
   --font-body:'Archivo','Inter','Segoe UI',Arial,sans-serif;
@@ -100,68 +95,50 @@
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --bg:#1B1D20;
-  --bg-soft:#16181B;
-  --surface:#131418;
-  --surface-2:#191B1F;
-  --surface-3:#22252A;
-  --ink:#F5F4F1;
-  --ink-soft:#B7BAC1;
-  --ink-faint:#8C9099;
-  --line:#2B2E34;
-  --line-strong:#3D4149;
-  --accent:#E11D48;
-  --accent-text:#FF7A93;
-  --accent-soft:#2B141B;
-  --paper:#F4F3EF;
-  --paper-ink:#141416;
-  --paper-muted:#5E5C56;
-  --paper-line:#E3E0D8;
-  --paper-red:#BE123C;
-  --paper-red-soft:#FBE7EC;
-  --btn-bg:#F5F4F1;
-  --btn-ink:#131418;
-  --btn-bg-hover:#FFFFFF;
-  --code-bg:#0E0F12;
-  --code-ink:#F2F1EE;
-  --code-muted:#9B9DA4;
-  --code-line:#2D3037;
-  --shadow-1:0 1px 0 rgba(255,255,255,.03);
-  --shadow-2:0 26px 65px -24px rgba(0,0,0,.70);
-  --focus:#FF8FA3;
-  --toast-bg:#F5F4F1;
-  --toast-ink:#131418;
+  --bg:#050506; --bg-soft:#0B0B0D;
+  --surface:#111113; --surface-2:#18181B; --surface-3:#222226;
+  --ink:#F4F4F5; --ink-soft:#B8B8C0; --ink-faint:#8E8E97;
+  --line:rgba(255,255,255,.10); --line-strong:rgba(255,255,255,.24);
+  --accent:#F4F4F5; --accent-text:#F4F4F5; --accent-soft:rgba(255,255,255,.12);
+  --paper:#F4F4F5; --paper-ink:#09090B; --paper-muted:#52525B; --paper-line:rgba(9,9,11,.12);
+  --paper-red:#09090B; --paper-red-soft:#EDEDEF;
+  --btn-bg:linear-gradient(180deg,#FFFFFF 0%,#D4D4D8 100%);
+  --btn-bg-hover:linear-gradient(180deg,#FFFFFF 0%,#E4E4E7 100%);
+  --btn-ink:#09090B; --btn-edge:rgba(255,255,255,.7);
+  --btn-shadow:inset 0 1px 0 #FFFFFF,0 12px 30px -12px rgba(255,255,255,.28);
+  --code-bg:#0A0A0C; --code-ink:#F2F2F3; --code-muted:#9B9DA4; --code-line:#2D3037;
+  --glass:rgba(255,255,255,.06); --glass-2:rgba(255,255,255,.035); --glass-head:rgba(8,8,10,.62);
+  --glass-line:rgba(255,255,255,.12); --glass-hi:rgba(255,255,255,.18); --hover:rgba(255,255,255,.09);
+  --blur:blur(22px) saturate(140%);
+  --orb-1:rgba(255,255,255,.17); --orb-2:rgba(255,255,255,.09); --orb-3:rgba(255,255,255,.12);
+  --bg-grid:rgba(255,255,255,.06); --grain:.09;
+  --shadow-1:0 1px 0 rgba(255,255,255,.04),0 14px 32px -18px rgba(0,0,0,.85);
+  --shadow-2:0 44px 84px -34px rgba(0,0,0,.95);
+  --focus:#F4F4F5; --toast-bg:rgba(244,244,245,.92); --toast-ink:#09090B;
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]):not([data-theme="dark"]){
-    color-scheme:dark;
-    --bg:#1B1D20;
-    --bg-soft:#16181B;
-    --surface:#131418;
-    --surface-2:#191B1F;
-    --surface-3:#22252A;
-    --ink:#F5F4F1;
-    --ink-soft:#B7BAC1;
-    --ink-faint:#8C9099;
-    --line:#2B2E34;
-    --line-strong:#3D4149;
-    --accent:#E11D48;
-    --accent-text:#FF7A93;
-    --accent-soft:#2B141B;
-    --paper:#F4F3EF;
-    --paper-ink:#141416;
-    --paper-muted:#5E5C56;
-    --paper-line:#E3E0D8;
-    --paper-red:#BE123C;
-    --paper-red-soft:#FBE7EC;
-    --btn-bg:#F5F4F1;
-    --btn-ink:#131418;
-    --btn-bg-hover:#FFFFFF;
-    --shadow-1:0 1px 0 rgba(255,255,255,.03);
-    --shadow-2:0 26px 65px -24px rgba(0,0,0,.70);
-    --focus:#FF8FA3;
-    --toast-bg:#F5F4F1;
-    --toast-ink:#131418;
+  color-scheme:dark;
+  --bg:#050506; --bg-soft:#0B0B0D;
+  --surface:#111113; --surface-2:#18181B; --surface-3:#222226;
+  --ink:#F4F4F5; --ink-soft:#B8B8C0; --ink-faint:#8E8E97;
+  --line:rgba(255,255,255,.10); --line-strong:rgba(255,255,255,.24);
+  --accent:#F4F4F5; --accent-text:#F4F4F5; --accent-soft:rgba(255,255,255,.12);
+  --paper:#F4F4F5; --paper-ink:#09090B; --paper-muted:#52525B; --paper-line:rgba(9,9,11,.12);
+  --paper-red:#09090B; --paper-red-soft:#EDEDEF;
+  --btn-bg:linear-gradient(180deg,#FFFFFF 0%,#D4D4D8 100%);
+  --btn-bg-hover:linear-gradient(180deg,#FFFFFF 0%,#E4E4E7 100%);
+  --btn-ink:#09090B; --btn-edge:rgba(255,255,255,.7);
+  --btn-shadow:inset 0 1px 0 #FFFFFF,0 12px 30px -12px rgba(255,255,255,.28);
+  --code-bg:#0A0A0C; --code-ink:#F2F2F3; --code-muted:#9B9DA4; --code-line:#2D3037;
+  --glass:rgba(255,255,255,.06); --glass-2:rgba(255,255,255,.035); --glass-head:rgba(8,8,10,.62);
+  --glass-line:rgba(255,255,255,.12); --glass-hi:rgba(255,255,255,.18); --hover:rgba(255,255,255,.09);
+  --blur:blur(22px) saturate(140%);
+  --orb-1:rgba(255,255,255,.17); --orb-2:rgba(255,255,255,.09); --orb-3:rgba(255,255,255,.12);
+  --bg-grid:rgba(255,255,255,.06); --grain:.09;
+  --shadow-1:0 1px 0 rgba(255,255,255,.04),0 14px 32px -18px rgba(0,0,0,.85);
+  --shadow-2:0 44px 84px -34px rgba(0,0,0,.95);
+  --focus:#F4F4F5; --toast-bg:rgba(244,244,245,.92); --toast-ink:#09090B;
   }
 }
 
@@ -187,9 +164,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1.5px}
 img,svg{display:block;max-width:100%}
 code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
-::selection{background:var(--accent);color:#FFFFFF}
+::selection{background:var(--ink);color:var(--bg)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 [hidden]{display:none !important}
+main:focus{outline:none}
 .sprite{position:absolute;width:0;height:0;overflow:hidden}
 .wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:clamp(20px,4.5vw,56px)}
 .skip{
@@ -219,8 +197,12 @@ code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
   transition:background var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out),border-color var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out);
 }
 .btn:hover{background:var(--btn-bg-hover)}
+.btn svg{flex:none;transition:transform var(--dur-2) var(--ease-out)}
+@media (hover:hover){
+  .btn:hover{transform:translateY(-1px)}
+  .btn:hover .ico-arrow{transform:translateX(3px)}
+}
 .btn:active{transform:translateY(1px)}
-.btn svg{flex:none}
 .btn--ghost{background:transparent;color:var(--ink);border-color:var(--line-strong)}
 .btn--ghost:hover{background:var(--surface-2);border-color:var(--ink-faint)}
 .btn--sm{min-height:44px;padding:.45em 1.05em;font-size:.86rem}
@@ -251,9 +233,9 @@ code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
   font-family:var(--font-display);font-size:1rem;letter-spacing:-.02em;
   white-space:nowrap;
 }
-.site-nav{display:flex;align-items:center;gap:2px;margin-inline-start:auto}
+.site-nav{display:flex;align-items:center;gap:2px;margin-inline-start:auto;position:relative}
 .site-nav a{
-  display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 12px;
+  position:relative;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 11px;
   border-radius:var(--r-pill);
   font-size:.9rem;font-weight:500;color:var(--ink-soft);text-decoration:none;white-space:nowrap;
   transition:color var(--dur-1) var(--ease-out),background var(--dur-1) var(--ease-out);
@@ -261,7 +243,8 @@ code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
 .site-nav a:hover{color:var(--ink);background:var(--surface-2)}
 .site-nav a[aria-current="true"]{color:var(--ink);font-weight:600;background:var(--surface-2)}
 .site-nav a[aria-current="true"]::before{
-  content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none;
+  content:"";position:absolute;left:50%;bottom:4px;width:5px;height:5px;margin-left:-2.5px;
+  border-radius:50%;background:var(--accent);
 }
 .head-tools{display:flex;align-items:center;gap:8px;flex:none}
 .theme-btn{
@@ -269,7 +252,7 @@ code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
   min-height:44px;padding:0 12px;
   background:var(--surface);color:var(--ink);
   border:1px solid var(--line-strong);border-radius:var(--r-pill);
-  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.06em;
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.06em;
   text-transform:uppercase;cursor:pointer;
   transition:border-color var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out),background var(--dur-1) var(--ease-out);
 }
@@ -279,7 +262,7 @@ code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
 :root[data-theme-mode="light"] .ico-auto,:root[data-theme-mode="light"] .ico-dark{display:none}
 :root[data-theme-mode="dark"] .ico-auto,:root[data-theme-mode="dark"] .ico-light{display:none}
 .progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;overflow:hidden;pointer-events:none}
-.progress span{display:block;width:0;height:100%;background:var(--accent)}
+.progress span{display:block;width:100%;height:100%;background:var(--accent);transform:scaleX(0);transform-origin:left center;will-change:transform}
 
 /* -------------------------------------------------------------------- hero */
 .hero{padding-block:clamp(40px,5.4vw,76px) clamp(36px,4.6vw,56px)}
@@ -291,7 +274,7 @@ code,kbd,samp,pre{font-family:var(--font-mono);font-size:.9em}
   display:inline-flex;align-items:center;gap:9px;
   padding:7px 14px;margin-bottom:clamp(20px,2.6vw,28px);
   background:var(--surface);border:1px solid var(--line);border-radius:var(--r-pill);
-  font-family:var(--font-mono);font-size:.71rem;color:var(--ink-soft);
+  font-family:var(--font-mono);font-size:.76rem;color:var(--ink-soft);
   box-shadow:var(--shadow-1);
 }
 .status-pill .dot{
@@ -313,7 +296,7 @@ h1 .accent{color:var(--accent-text)}
 .lede strong{color:var(--ink);font-weight:600}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(24px,3vw,32px)}
 .hero-fine{
-  margin-top:18px;font-family:var(--font-mono);font-size:.72rem;
+  margin-top:18px;font-family:var(--font-mono);font-size:.78rem;
   color:var(--ink-faint);line-height:1.6;
 }
 .hero-cover{min-width:0}
@@ -337,7 +320,7 @@ h1 .accent{color:var(--accent-text)}
   background:var(--surface);min-width:0;
 }
 .stats dt{
-  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.07em;
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.07em;
   text-transform:uppercase;color:var(--ink-faint);
 }
 .stats dd{
@@ -395,7 +378,7 @@ section[id],main[id]{scroll-margin-top:92px}
 }
 .compare-label{
   display:flex;align-items:center;justify-content:space-between;gap:10px;
-  font-family:var(--font-mono);font-size:.67rem;letter-spacing:.09em;
+  font-family:var(--font-mono);font-size:.72rem;letter-spacing:.09em;
   text-transform:uppercase;color:var(--ink-faint);margin-bottom:18px;
 }
 .compare-card--claim .compare-label{justify-content:flex-start}
@@ -428,7 +411,7 @@ section[id],main[id]{scroll-margin-top:92px}
 .flow-figure .frame{border-radius:var(--r-lg);box-shadow:var(--shadow-1)}
 .filter-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
 .filter-bar label{
-  font-family:var(--font-mono);font-size:.68rem;letter-spacing:.08em;
+  font-family:var(--font-mono);font-size:.74rem;letter-spacing:.08em;
   text-transform:uppercase;color:var(--ink-faint);
 }
 .filter-bar input{
@@ -451,7 +434,7 @@ section[id],main[id]{scroll-margin-top:92px}
 table{width:100%;border-collapse:collapse;font-size:.93rem}
 caption{text-align:left}
 th{
-  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.09em;
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.09em;
   text-transform:uppercase;color:var(--ink-faint);text-align:left;
   padding:14px 18px;border-bottom:1px solid var(--line);
   white-space:nowrap;background:var(--surface-2);
@@ -459,6 +442,7 @@ th{
 th:last-child,td:last-child{text-align:right}
 td{padding:14px 18px;border-bottom:1px solid var(--line);vertical-align:top}
 tbody tr:last-child td{border-bottom:0}
+#skill-table tbody tr.is-last td{border-bottom:0}
 tbody tr{transition:background var(--dur-1) var(--ease-out)}
 @media (hover:hover){
   tbody tr:hover{background:var(--surface-2)}
@@ -466,6 +450,7 @@ tbody tr{transition:background var(--dur-1) var(--ease-out)}
 .skill-cell{display:flex;align-items:flex-start;gap:10px;min-width:0}
 .skill-icon{width:20px;height:20px;flex:none;margin-top:2px;color:var(--ink-soft);transition:color var(--dur-1) var(--ease-out)}
 tr:hover .skill-icon{color:var(--accent-text)}
+#skill-table tbody tr:hover td:first-child,#skill-table tbody tr:focus-within td:first-child{box-shadow:inset 3px 0 0 var(--accent)}
 .skill-name{font-family:var(--font-mono);font-size:.82rem;font-weight:600;color:var(--ink);white-space:nowrap}
 .skill-name a{text-decoration:none}
 .skill-name a:hover{text-decoration:underline;color:var(--accent-text)}
@@ -477,7 +462,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
 .empty-row td{color:var(--ink-soft);padding-block:28px;text-align:left}
 .empty-row a{color:var(--ink);font-weight:600}
 .table-note{
-  margin-top:14px;font-family:var(--font-mono);font-size:.71rem;
+  margin-top:14px;font-family:var(--font-mono);font-size:.76rem;
   color:var(--ink-faint);line-height:1.65;
 }
 .table-note code{padding:2px 6px;border-radius:6px;background:var(--surface-2);border:1px solid var(--line)}
@@ -519,7 +504,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
 }
 .gate-demo-head .t{font-family:var(--font-display);font-size:1.05rem;letter-spacing:-.01em}
 .gate-demo-head .t small{
-  display:block;font-family:var(--font-mono);font-size:.61rem;letter-spacing:.09em;
+  display:block;font-family:var(--font-mono);font-size:.68rem;letter-spacing:.09em;
   color:var(--ink-faint);margin-top:4px;font-weight:400;text-transform:uppercase;
 }
 .gate-score{
@@ -581,7 +566,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   .proof-table td:first-child{margin-top:0;font-size:1.04rem}
   .proof-table td::before{
     content:attr(data-label);display:block;
-    font-family:var(--font-mono);font-size:.61rem;letter-spacing:.09em;
+    font-family:var(--font-mono);font-size:.68rem;letter-spacing:.09em;
     text-transform:uppercase;color:var(--ink-faint);margin-bottom:3px;
   }
 }
@@ -628,10 +613,9 @@ tr:hover .skill-icon{color:var(--accent-text)}
 }
 .install-copy ul{margin-top:18px;display:grid;gap:10px}
 .install-copy li{
-  display:grid;grid-template-columns:16px 1fr;gap:8px;
-  font-size:.88rem;color:var(--ink-soft);line-height:1.5;overflow-wrap:anywhere;
+  display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;
+  font-size:.9rem;color:var(--ink-soft);line-height:1.5;overflow-wrap:anywhere;
 }
-.install-copy li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:8px}
 .terminal{
   border-radius:var(--r-lg);overflow:hidden;
   border:1px solid var(--line);background:var(--code-bg);box-shadow:var(--shadow-2);
@@ -653,7 +637,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   margin:0;font-size:.79rem;line-height:1.75;white-space:pre-wrap;
   word-break:break-word;color:var(--code-ink);
 }
-.term pre .p{color:var(--code-muted)}
+.term pre .p{color:var(--code-muted);-webkit-user-select:none;user-select:none}
 .term pre .c{color:var(--code-muted)}
 .term-copy-row{display:flex;justify-content:flex-end}
 .copy{
@@ -661,7 +645,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   margin-bottom:10px;min-height:40px;padding:6px 12px;
   background:transparent;color:var(--code-muted);
   border:1px solid var(--code-line);border-radius:var(--r-pill);
-  font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.07em;
   text-transform:uppercase;cursor:pointer;
   transition:border-color var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out);
 }
@@ -669,7 +653,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
 .copy:active{transform:translateY(1px)}
 .copy svg{flex:none}
 .install-note{
-  margin-top:16px;font-family:var(--font-mono);font-size:.71rem;line-height:1.65;
+  margin-top:16px;font-family:var(--font-mono);font-size:.76rem;line-height:1.65;
   color:var(--ink-faint);
 }
 .install-note a{color:var(--ink)}
@@ -700,11 +684,11 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
 /* ------------------------------------------------------------------ footer */
 .site-foot{
-  --foot-bg:#131418;
+  --foot-bg:#09090B;
   --foot-ink:#F5F4F1;
   --foot-soft:#B7BAC1;
   --foot-faint:#8C9099;
-  --foot-line:#2B2E34;
+  --foot-line:#27272A;
   background:var(--foot-bg);color:var(--foot-ink);
   border-top:1px solid var(--foot-line);
   padding-block:clamp(40px,5vw,60px) 34px;
@@ -718,7 +702,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
 .foot-brand span{font-family:var(--font-display);font-size:1rem;letter-spacing:-.01em;color:var(--foot-ink)}
 .foot-line{font-size:.88rem;color:var(--foot-soft);max-width:36ch;line-height:1.6}
 .foot-links h2,.foot-meta h2{
-  font-family:var(--font-mono);font-size:.65rem;letter-spacing:.09em;
+  font-family:var(--font-mono);font-size:.7rem;letter-spacing:.09em;
   text-transform:uppercase;color:var(--foot-faint);margin-bottom:12px;
   font-weight:400;
 }
@@ -742,7 +726,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
 /* ------------------------------------------------------------------- toast */
 .toast{
-  position:fixed;left:50%;bottom:24px;z-index:300;
+  position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));z-index:300;
   transform:translate(-50%,16px);opacity:0;pointer-events:none;
   background:var(--toast-bg);color:var(--toast-ink);
   border:1px solid var(--line-strong);border-radius:var(--r-pill);
@@ -758,8 +742,8 @@ tr:hover .skill-icon{color:var(--accent-text)}
   .hero-cover{max-width:640px}
   .stats dl{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-@media (max-width:860px){
-  section[id],main[id]{scroll-margin-top:148px}
+@media (max-width:1120px){
+  section[id],main[id]{scroll-margin-top:168px}
   .head-row{flex-wrap:wrap;padding-block:10px 8px;gap:8px 12px;min-height:0}
   .site-nav{
     order:3;width:100%;margin-inline-start:0;gap:4px;
@@ -768,6 +752,8 @@ tr:hover .skill-icon{color:var(--accent-text)}
   .site-nav::-webkit-scrollbar{display:none}
   .site-nav a{font-size:.84rem;padding-inline:10px}
   .head-tools{margin-inline-start:auto}
+}
+@media (max-width:860px){
   .brand-word{font-size:.94rem}
   .sec-head--split{grid-template-columns:1fr}
   .compat-groups{grid-template-columns:1fr}
@@ -779,20 +765,215 @@ tr:hover .skill-icon{color:var(--accent-text)}
   .gate-demo{max-width:600px}
 }
 @media (max-width:720px){
-  th:nth-child(3),td:nth-child(3){display:none}
+  #skill-table th:nth-child(3),#skill-table td:nth-child(3){display:none}
   td,th{padding-inline:13px}
-  .skill-icon{display:none}
   .skill-when{font-size:.9rem}
   .limits-grid{grid-template-columns:1fr}
   .foot-grid{grid-template-columns:1fr 1fr}
   .foot-grid > div:first-child{grid-column:1 / -1}
 }
 @media (max-width:560px){
+  .skill-icon{display:none}
   .stats dl{grid-template-columns:repeat(2,minmax(0,1fr))}
   h1{font-size:clamp(2.35rem,1.1rem + 8vw,3.4rem)}
   .theme-btn{padding:0 10px}
-  .status-pill{font-size:.67rem}
+  .status-pill{font-size:.72rem;border-radius:var(--r-md);line-height:1.4}
 }
+/* ------------------------------------------------------------------ polish */
+.hero{position:relative;isolation:isolate}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.8;
+  background-image:radial-gradient(circle at 1px 1px,var(--line-strong) 1px,transparent 0);
+  background-size:24px 24px;
+  -webkit-mask-image:radial-gradient(ellipse 85% 75% at 50% 25%,#000 20%,transparent 72%);
+  mask-image:radial-gradient(ellipse 85% 75% at 50% 25%,#000 20%,transparent 72%);
+}
+.gate-meter{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:14px 0 6px}
+.gate-meter span{height:6px;border-radius:var(--r-pill);background:var(--line);transition:background var(--dur-2) var(--ease-out)}
+.gate-meter span.on{background:var(--ink)}
+.gate-meter.is-complete span.on{background:var(--accent)}
+.copy.is-done{border-color:var(--code-ink);color:var(--code-ink)}
+@media (hover:hover){
+  .compat-card,.limits-grid > div{
+    transition:transform var(--dur-2) var(--ease-out),box-shadow var(--dur-2) var(--ease-out),border-color var(--dur-2) var(--ease-out);
+  }
+  .compat-card:hover,.limits-grid > div:hover{
+    transform:translateY(-3px);box-shadow:var(--shadow-2);border-color:var(--line-strong);
+  }
+  .chips span{transition:border-color var(--dur-1) var(--ease-out),background var(--dur-1) var(--ease-out)}
+  .chips span:hover{border-color:var(--line-strong);background:var(--surface)}
+}
+/* scroll reveal: classes are added by script, so no-JS visitors always see everything */
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .65s var(--ease-out),transform .65s var(--ease-out)}
+.reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}}
+@media print{.reveal{opacity:1 !important;transform:none !important}}
+
+/* ================================================================ monochrome glass */
+body::before{
+  content:"";position:fixed;inset:-12%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(38% 34% at 12% 10%,var(--orb-1),transparent 70%),
+    radial-gradient(34% 30% at 90% 22%,var(--orb-2),transparent 70%),
+    radial-gradient(42% 38% at 16% 92%,var(--orb-3),transparent 70%),
+    radial-gradient(30% 28% at 84% 80%,var(--orb-2),transparent 70%),
+    radial-gradient(26% 24% at 52% 50%,var(--orb-1),transparent 72%);
+  animation:bg-drift 26s ease-in-out infinite alternate;
+  will-change:transform;
+}
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .6 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    linear-gradient(var(--bg-grid) 1px,transparent 1px),
+    linear-gradient(90deg,var(--bg-grid) 1px,transparent 1px);
+  background-size:160px 160px,64px 64px,64px 64px;
+  opacity:1;
+  -webkit-mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 25%,transparent 85%);
+  mask-image:radial-gradient(ellipse 90% 80% at 50% 30%,#000 25%,transparent 85%);
+}
+@keyframes bg-drift{
+  0%{transform:translate3d(-2%,-1%,0) scale(1)}
+  100%{transform:translate3d(3%,2%,0) scale(1.1)}
+}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
+.hero::before{display:none}
+.ico{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ico-tile{
+  display:inline-grid;place-items:center;width:40px;height:40px;flex:none;border-radius:12px;color:var(--ink);
+  background:linear-gradient(180deg,var(--glass-hi),var(--glass-2));
+  border:1px solid var(--glass-line);
+  box-shadow:inset 0 1px 0 var(--glass-hi),0 10px 18px -12px rgba(0,0,0,.5);
+}
+
+/* glass surfaces */
+.status-pill,.hero-cover .frame,.shot .frame,.compare-card--claim,.table-wrap,.gate-demo,.compat-card,
+.limits-grid > div,.filter-count,.gate-score,.theme-btn,.btn--ghost,.search,.hero-chips li,.gate-list li,
+.stats dl > div,.eyebrow,.site-nav{
+  background:var(--glass);
+  -webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  border:1px solid var(--glass-line);
+  box-shadow:var(--shadow-1),inset 0 1px 0 var(--glass-hi);
+}
+.theme-btn:hover,.btn--ghost:hover{background:var(--hover);border-color:var(--line-strong)}
+
+/* header + pill nav */
+.site-head{
+  background:var(--glass-head);
+  -webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  border-bottom:1px solid var(--glass-line);
+}
+.site-nav{padding:4px;border-radius:var(--r-pill)}
+.site-nav a:hover{background:var(--hover);color:var(--ink)}
+.site-nav a[aria-current="true"]{background:var(--ink);color:var(--bg)}
+.site-nav a[aria-current="true"]::before{display:none}
+
+/* buttons */
+.btn{border-color:var(--btn-edge);box-shadow:var(--btn-shadow)}
+.btn--ghost{color:var(--ink);border-color:var(--glass-line);box-shadow:var(--shadow-1),inset 0 1px 0 var(--glass-hi)}
+
+/* hero */
+h1 .accent{color:var(--ink-faint)}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.hero-chips li{
+  display:inline-flex;align-items:center;gap:8px;padding:8px 14px 8px 11px;
+  border-radius:var(--r-pill);font-size:.82rem;font-weight:500;color:var(--ink-soft);
+}
+.hero-chips .ico{width:16px;height:16px;color:var(--ink)}
+.hero-cover .frame,.shot .frame{padding:8px}
+.hero-cover img,.shot img{border-radius:calc(var(--r-xl) - 8px)}
+.flow-figure img{border-radius:calc(var(--r-lg) - 8px)}
+.gates-shot img{border-radius:calc(var(--r-md) - 8px)}
+
+/* stats */
+.stats dl{background:none;border:0;box-shadow:none;border-radius:0;overflow:visible;gap:12px}
+.stats dl > div{border-radius:var(--r-md);gap:12px}
+.stats dd{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+
+/* eyebrow labels */
+.eyebrow{
+  display:flex;align-items:center;gap:8px;width:fit-content;margin:0 0 18px;padding:6px 14px 6px 10px;
+  border-radius:var(--r-pill);font-family:var(--font-mono);font-size:.72rem;letter-spacing:.09em;
+  text-transform:uppercase;color:var(--ink-soft);
+}
+.eyebrow .ico{width:16px;height:16px;color:var(--ink)}
+
+/* compare */
+.compare-label .ico{width:16px;height:16px}
+.compare-card--claim .compare-label::before{display:none}
+.compare-label .lbl{display:inline-flex;align-items:center;gap:8px}
+.compare-card--live{box-shadow:var(--shadow-2),inset 0 1px 0 #FFFFFF}
+.evidence .w{background:var(--paper-ink);color:var(--paper);padding:1px 7px;border-radius:5px}
+
+/* search */
+.search{position:relative;flex:1 1 240px;display:flex;align-items:center;min-height:48px;border-radius:var(--r-pill)}
+.search > .ico{position:absolute;left:18px;width:18px;height:18px;color:var(--ink-faint);pointer-events:none}
+.search input{flex:1 1 auto;width:100%;min-width:0;background:transparent;border:0;box-shadow:none;padding-left:46px;border-radius:var(--r-pill)}
+.search:focus-within{border-color:var(--ink);outline:3px solid var(--focus);outline-offset:2px}
+.search input:focus-visible{outline:none}
+
+/* skills table */
+th{background:var(--glass-2)}
+.skill-icon{
+  width:36px;height:36px;padding:8px;margin-top:0;border-radius:11px;color:var(--ink);
+  background:linear-gradient(180deg,var(--glass-hi),var(--glass-2));
+  border:1px solid var(--glass-line);box-shadow:inset 0 1px 0 var(--glass-hi);
+}
+@media (hover:hover){ tbody tr:hover{background:var(--hover)} }
+
+/* gates */
+.gate-list{border-top:0;display:grid;gap:10px}
+.gate-list li{grid-template-columns:44px minmax(0,1fr) auto;align-items:start;gap:14px;padding:14px 16px;border-radius:var(--r-md)}
+.gate-list .gn{font-family:var(--font-mono);font-size:.74rem;color:var(--ink-faint);padding-top:4px;font-variant-numeric:tabular-nums}
+.gate-status{background:var(--glass-2)}
+.gate-meter span{background:var(--line-strong)}
+.gate-meter.is-complete span.on{background:var(--ink)}
+
+/* compat chips */
+.chips span{background:var(--glass-2);border-color:var(--glass-line);box-shadow:inset 0 1px 0 var(--glass-hi)}
+.chips--native span::before,.chips--adapter span::before{
+  width:16px;height:16px;border:0;border-radius:0;background:currentColor;
+  -webkit-mask:var(--i-check-circle) center/contain no-repeat;mask:var(--i-check-circle) center/contain no-repeat;
+}
+.chips--adapter span::before{-webkit-mask-image:var(--i-plug);mask-image:var(--i-plug)}
+
+/* install */
+.install-copy .ico-tile{width:36px;height:36px;border-radius:11px}
+.install-copy .ico-tile .ico{width:18px;height:18px}
+.terminal{border-color:var(--glass-line);box-shadow:var(--shadow-2),inset 0 1px 0 rgba(255,255,255,.14)}
+.tabs button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.tabs .ico{width:15px;height:15px}
+
+/* limits */
+.limits-grid dt{flex-direction:column;align-items:flex-start;gap:16px}
+.limits-grid dt::before{content:none}
+
+/* toast */
+.toast{display:flex;align-items:center;gap:10px;-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);border-color:var(--glass-line)}
+.toast::before{
+  content:"";width:16px;height:16px;flex:none;background:currentColor;
+  -webkit-mask:var(--i-check-circle) center/contain no-repeat;mask:var(--i-check-circle) center/contain no-repeat;
+}
+
+.site-foot{box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+
+@media (hover:hover){
+  .gate-list li:not(.reveal){transition:transform var(--dur-2) var(--ease-out),border-color var(--dur-2) var(--ease-out)}
+  .gate-list li:not(.reveal):hover{transform:translateY(-2px);border-color:var(--line-strong)}
+}
+@media (max-width:560px){
+  .gate-list li{grid-template-columns:44px minmax(0,1fr)}
+  .gate-list .gn{display:none}
+}
+
+/* no backdrop-filter support: fall back to solid surfaces */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .status-pill,.hero-cover .frame,.shot .frame,.compare-card--claim,.table-wrap,.gate-demo,.compat-card,
+  .limits-grid > div,.filter-count,.gate-score,.theme-btn,.btn--ghost,.search,.hero-chips li,.gate-list li,
+  .stats dl > div,.eyebrow,.site-nav{background:var(--surface)}
+  .site-head{background:var(--bg)}
+}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{
     animation-duration:.01ms !important;animation-iteration-count:1 !important;
@@ -820,6 +1001,37 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <symbol id="mark" viewBox="0 0 600 700">
     <path d="M214.4 16.3C217.9 14.8 222.7 14 226.5 14.5C230.3 14.9 234.7 17 237.3 19.1C239.9 21.1 240.5 21.9 242.2 26.6C244 31.3 246.4 43.3 247.8 47.4C249.3 51.5 249.8 50.4 251.2 51.4C252.5 52.4 253.3 53.2 255.8 53.6C258.2 54 255.2 55.2 265.9 53.8C276.7 52.3 308.4 46.3 320.2 44.8C332 43.3 332.5 44.3 336.8 44.7C341.1 45.1 343.8 46.1 346 47.1C348.2 48.1 349 49.2 350.1 50.7C351.1 52.1 351.6 50 352.2 55.9C352.8 61.8 352.6 79.1 353.5 86C354.4 92.9 355.5 94.7 357.6 97.3C359.6 99.9 361.5 101.3 365.9 101.8C370.3 102.3 379.9 100.6 384.1 100.5C388.2 100.4 388.9 100.7 391 101.4C393.1 102.2 395 103.2 396.6 104.9C398.2 106.5 399.8 108.1 400.4 111.3C401 114.6 400.9 121.4 400.4 124.5C400 127.6 398.7 128.6 397.6 130.1C396.5 131.6 395.9 132.7 393.8 133.6C391.7 134.6 389.8 136 385 135.9C380.1 135.8 369 133.4 364.8 133.3C360.5 133.2 360.9 134.2 359.4 135.1C357.9 136 357 136.1 355.7 138.6C354.4 141.1 352.6 143.4 351.6 150.2C350.6 156.9 350.5 172.9 349.5 179.1C348.6 185.2 347.6 184.8 345.9 186.8C344.1 188.8 343.7 189.3 339.1 190.8C334.5 192.2 323 194 318.4 195.7C313.7 197.4 312.5 198.7 311.2 200.9C309.9 203.1 309.3 205.2 310.4 208.8C311.6 212.5 316.5 219.2 318.1 222.7C319.7 226.2 320 227.4 320.2 229.8C320.5 232.2 320.1 234.9 319.4 237.1C318.7 239.3 317.8 241.1 316.1 242.9C314.4 244.6 312.1 246.6 309.4 247.7C306.8 248.8 303.1 249.6 300.2 249.7C297.3 249.7 294.3 249.1 291.9 247.9C289.5 246.8 287.9 247.1 285.7 242.7C283.5 238.3 280.7 226.1 278.7 221.6C276.7 217.1 276 216.8 273.6 215.8C271.2 214.9 269.1 214 264.3 215.9C259.4 217.9 249.1 225.4 244.6 227.5C240 229.6 240.1 229.5 237.1 228.6C234.1 227.8 231.4 226.5 226.7 222.4C222 218.3 212.1 208.3 208.7 204.3C205.3 200.3 206.5 200.3 206.3 198.5C206 196.7 204.3 196.7 207.3 193.6C210.2 190.4 220.4 183.8 224 179.7C227.6 175.5 228.4 172.9 228.9 168.8C229.4 164.7 228.8 159.1 227 155C225.3 150.9 221.6 146.7 218.3 144C215.1 141.3 211.2 139.8 207.4 139C203.5 138.3 198.7 138.7 195.3 139.7C191.9 140.6 190.3 141.5 187 144.6C183.7 147.7 178.3 155.7 175.3 158.3C172.3 160.9 170.8 160.2 168.9 160.1C166.9 160.1 165.6 159.3 163.6 157.9C161.5 156.5 159.5 154.9 156.4 151.8C153.4 148.7 147.8 142.7 145.2 139.5C142.6 136.2 141.5 134.7 140.9 132.1C140.4 129.6 140.4 126.9 142.1 124C143.7 121 145.4 119.2 151 114.5C156.6 109.9 166.1 102.4 175.5 96C184.8 89.7 200.6 80.9 206.9 76.6C213.3 72.3 212.1 72.1 213.5 70.2C214.9 68.3 215.1 66.9 215.3 65.2C215.5 63.5 216.5 63.6 214.7 59.9C212.9 56.3 206.5 47.6 204.4 43.3C202.3 39 202 37.2 202.2 33.9C202.3 30.7 203.3 26.6 205.4 23.6C207.4 20.7 210.9 17.9 214.4 16.3Z M490 31C492.4 29.3 494.7 29 497.2 28.7C499.8 28.4 502.5 28.5 505.1 29.1C507.7 29.8 510.7 31.1 512.9 32.5C515.1 33.9 516.9 35.6 518.3 37.8C519.7 39.9 521 42.8 521.4 45.4C521.9 47.9 521.8 50.6 521.2 53C520.7 55.5 520.5 56.4 518.2 60C515.9 63.6 509.3 71.2 507.3 74.6C505.4 78 506.2 78.6 506.2 80.5C506.3 82.3 506.4 83.6 507.7 85.7C509.1 87.8 506.4 86.5 514.2 93.1C522.1 99.8 545.7 117.7 554.8 125.5C563.9 133.4 565.6 136.4 568.9 140.2C572.2 144.1 573.5 146.4 574.5 148.7C575.6 151 575.5 152.2 575.3 154C575 155.8 577.2 154.8 572.8 159.5C568.3 164.1 553.4 176.5 548.5 181.9C543.6 187.3 543.6 188.7 543.2 191.9C542.8 195.1 542.6 196.7 546 200.9C549.4 205.2 560.2 213.5 563.5 217.4C566.7 221.2 565.3 221.5 565.5 223.9C565.8 226.2 565.6 229.1 564.9 231.5C564.3 233.9 563.1 236.2 561.5 238.2C559.9 240.3 557.5 242.3 555.3 243.6C553 244.9 550.5 245.7 548 246.1C545.5 246.4 543.1 246.7 540.3 245.7C537.5 244.7 534.7 244.2 531.1 240.1C527.6 235.9 521.7 224.7 519 221.1C516.2 217.5 516.4 219.1 514.9 218.5C513.3 218 512.2 217.4 509.6 218C507 218.6 505.1 218.5 499.4 222.2C493.7 225.9 481.1 236.8 475.5 240.1C470 243.4 469.3 242.6 466.1 242C463 241.4 460.8 239.9 456.6 236.4C452.4 233 444.1 225 441.2 221.2C438.3 217.5 438.8 216.4 439.1 213.9C439.4 211.3 440.8 209.5 443 206.1C445.2 202.6 450.4 197.4 452.1 193.3C453.9 189.2 454.1 185.3 453.4 181.5C452.6 177.8 450.5 173.5 447.6 170.6C444.7 167.7 439.7 165.3 435.9 164.1C432.1 163 428.3 163.1 425 163.8C421.8 164.5 418.6 166.2 416.4 168.1C414.1 170 413.3 171 411.4 175C409.6 179 407.1 188.3 405 192C402.9 195.6 401.4 196 398.9 196.9C396.4 197.8 394.2 197.8 390 197.2C385.8 196.7 377.6 194.8 373.6 193.6C369.7 192.5 368.1 191.5 366.1 190.1C364.2 188.8 363 187.4 361.9 185.4C360.8 183.4 360 181.3 359.4 177.9C358.9 174.5 358.6 169.2 358.6 165C358.6 160.7 358.9 155.6 359.5 152.3C360 148.9 360.6 146.7 362 144.8C363.5 143 363.9 141.5 368 141.3C372.1 141 381.6 143.5 386.5 143.4C391.4 143.3 394.2 142.6 397.4 140.6C400.6 138.7 403.9 135.4 405.9 131.6C407.9 127.8 409.1 122.3 409.1 117.9C409.2 113.4 408 108.5 406.2 104.9C404.4 101.3 401.3 98.2 398.3 96.2C395.2 94.3 392.8 93.5 388 93.1C383.1 92.7 373.4 94.3 369.3 93.9C365.3 93.5 365 93.3 363.5 90.6C362 88 360.5 83.5 360.3 77.9C360.1 72.2 361.5 61.3 362.3 56.9C363 52.5 363.6 53 364.6 51.5C365.7 50 366.8 48.8 368.5 47.9C370.2 47 372.2 46.3 374.6 46C377 45.7 376.6 45.2 382.8 45.9C389 46.7 399.5 47.5 411.9 50.4C424.2 53.4 448 61.1 457.2 63.4C466.5 65.7 464.5 64.9 467.5 64.2C470.4 63.5 472.5 63.5 475.1 59.2C477.7 54.9 480.5 43.3 483 38.6C485.4 33.9 487.6 32.6 490 31Z M124.3 141.3C128.4 137.4 127.8 139.4 129.6 139.4C131.4 139.3 130.3 137.1 135 141C139.6 144.9 152 158.2 157.5 162.7C162.9 167.3 164.9 167.3 167.5 168.2C170.1 169.2 171.4 168.8 173.2 168.5C175 168.2 175.3 169.4 178.5 166.3C181.6 163.3 188.5 153.5 192.3 150.2C196 146.8 198.5 146.7 201.1 146.2C203.7 145.6 205.5 146.1 207.7 146.8C209.9 147.5 212.3 148.7 214.2 150.3C216.1 151.8 217.8 153.8 219 155.9C220.2 158.1 221 160.8 221.3 163C221.6 165.2 221.3 167.2 220.9 169C220.4 170.7 221.9 170.6 218.6 173.7C215.4 176.8 204.8 184.4 201.4 187.5C198 190.6 199.1 190.7 198.5 192.3C197.9 193.9 197 194.4 197.8 197.2C198.6 200 198.5 203.1 203.2 209.2C207.9 215.3 222 228.7 226.1 233.7C230.3 238.7 227.9 237.5 228.1 239.3C228.2 241.1 229 241.1 227 244.5C225.1 248 219.7 256.3 216.5 259.9C213.4 263.5 210.8 265.2 208.2 266.2C205.6 267.2 204.5 267.3 200.9 265.7C197.3 264.2 190.3 258.9 186.6 257.1C182.9 255.3 181.5 255 178.6 254.9C175.7 254.8 172.1 255.2 169.2 256.5C166.3 257.8 163.4 259.6 161.2 262.8C159 265.9 156.5 271.1 155.9 275.3C155.4 279.5 156 284.6 157.6 288.1C159.3 291.6 161.2 294.2 165.7 296.5C170.2 298.8 180.5 300.6 184.6 302.2C188.6 303.7 188.6 303.9 189.9 305.7C191.3 307.5 192.4 309.5 192.6 312.9C192.9 316.3 192.4 322.1 191.6 326.3C190.8 330.6 189.6 335.4 187.8 338.4C186 341.4 184.7 343 180.9 344.5C177.1 346 170.6 347 164.8 347.3C159.1 347.6 150.4 346.8 146.5 346.1C142.6 345.5 142.5 344.7 141.2 343.5C139.9 342.4 138.9 343.3 138.7 339.3C138.4 335.2 140.1 324.4 139.8 319.3C139.4 314.1 138.3 311.6 136.4 308.6C134.5 305.6 131.6 302.9 128.2 301.2C124.8 299.4 120.2 298.1 115.9 298C111.7 297.9 106.4 298.6 102.6 300.4C98.8 302.1 95.2 305.4 93.1 308.4C91 311.4 90.2 313.6 89.8 318.5C89.4 323.4 91.2 333.5 90.7 337.8C90.2 342 88.6 342.6 86.7 344.1C84.8 345.6 82.7 346.2 79.2 346.7C75.8 347.2 70.1 347.4 65.9 347.3C61.7 347.1 57 346.7 53.9 345.9C50.7 345.1 48.7 344.4 47 342.6C45.2 340.7 43.8 338.3 43.1 334.8C42.5 331.3 42.4 328 43 321.4C43.6 314.8 44.7 305.3 46.6 295.2C48.5 285 53 268 54.3 260.5C55.5 253 54.6 252.8 54.2 250.3C53.8 247.9 53.1 247 52 245.7C51 244.4 52.8 244.3 48 242.4C43.2 240.4 28.1 236.4 23.1 234.1C18.1 231.8 19.4 230.6 18.2 228.5C17 226.3 16.3 223.7 16 221.1C15.7 218.6 16 215.7 16.5 213.2C17.1 210.7 18.2 208.1 19.6 206C20.9 203.9 22.7 201.9 24.7 200.5C26.7 199 28.3 197.7 31.5 197.3C34.7 196.9 38.4 196.2 43.8 198.2C49.1 200.3 59.3 207.7 63.5 209.6C67.6 211.5 67 210 68.7 209.6C70.4 209.2 71.8 208.7 73.6 207.3C75.3 205.8 74.1 208.3 79.4 200.9C84.6 193.4 97.5 172.5 105 162.6C112.5 152.6 120.2 145.2 124.3 141.3Z M103.7 308.4C105.4 307.3 107.8 306.2 110.1 305.7C112.3 305.2 115 305.1 117.3 305.5C119.6 305.8 122.1 306.6 124 307.6C125.9 308.6 127.3 309.2 128.6 311.4C129.9 313.6 131.6 315.9 131.9 321C132.2 326.1 130.5 337.7 130.5 342.1C130.6 346.4 131.4 345.5 132.3 346.9C133.2 348.3 133.5 349.4 136 350.5C138.5 351.7 140.1 353.2 147.2 354C154.3 354.9 172.6 355.2 178.9 355.9C185.2 356.7 183.1 357.3 184.8 358.7C186.5 360.1 187.8 360.6 189 364.3C190.3 367.9 192.3 376 192.5 380.6C192.7 385.1 191.4 389.2 190.1 391.7C188.7 394.1 188.7 394 184.4 395.5C180 397.1 168.4 399.4 164.3 400.9C160.1 402.5 160.6 403.2 159.3 404.7C157.9 406.3 156.7 407 156 410.1C155.3 413.1 154.3 419 155 423.1C155.8 427.3 158.3 431.9 160.4 434.8C162.6 437.7 165.3 439.3 168 440.5C170.7 441.7 173.9 442 176.7 441.9C179.5 441.9 181 441.6 184.8 439.9C188.6 438.3 195.9 433.2 199.6 431.9C203.3 430.5 204 430.2 206.9 431.6C209.8 433 214 436.8 217.1 440.3C220.2 443.7 223.7 449 225.5 452.1C227.4 455.2 228 456.6 228.4 458.8C228.8 461 228.6 463 227.7 465.4C226.8 467.7 226.3 468.8 222.9 472.7C219.5 476.6 211.5 485.2 207.5 488.8C203.4 492.4 201.3 493.5 198.8 494.2C196.3 494.8 195.3 495.4 192.3 492.8C189.3 490.1 184.2 481.8 180.8 478.5C177.5 475.1 175.5 473.9 172.1 472.8C168.8 471.7 164.5 471.1 160.7 471.7C156.9 472.2 152.6 473.9 149.4 476.1C146.2 478.3 143.3 481.5 141.3 484.8C139.4 488.1 138.1 492.1 137.8 495.8C137.5 499.5 138.1 503.8 139.6 507.1C141 510.5 143.3 512.7 146.5 515.8C149.7 518.9 156.6 523.3 159 525.6C161.3 527.8 160.4 528 160.6 529.4C160.7 530.8 160.9 532 159.8 534.2C158.7 536.3 157.2 539 153.9 542.6C150.6 546.1 143.6 552.6 140.2 555.4C136.8 558.2 135.5 558.8 133.3 559.5C131.2 560.2 129.8 560.5 127.5 559.7C125.2 558.9 122.8 557.7 119.4 554.5C116.1 551.4 112 546.5 107.5 540.8C103 535 97.4 527.7 92.3 520C87.2 512.3 80.4 499.8 76.9 494.5C73.3 489.2 72.8 489.6 71 488.3C69.2 486.9 67.8 486.5 66.1 486.2C64.4 485.9 64.8 484.6 60.9 486.5C56.9 488.4 47.3 495.4 42.5 497.6C37.7 499.7 35 499.2 32.3 499.2C29.6 499.1 28.1 498.3 26.3 497.5C24.5 496.6 22.7 495.4 21.2 494C19.8 492.5 18.5 490.9 17.4 489C16.4 487 15.4 485 15 482.1C14.6 479.3 14.3 475 15.1 471.8C16 468.7 18 465.5 19.9 463.5C21.9 461.4 22.3 461.1 26.7 459.5C31.2 458 42.7 455.6 46.7 454.1C50.7 452.7 49.6 452.2 50.6 450.9C51.7 449.6 52.4 448.8 52.8 446.4C53.2 444.1 54.5 447.1 52.9 436.6C51.3 426 44.9 394.2 43.3 383.1C41.6 372 42.6 373.5 42.8 370C43.1 366.5 44 363.9 44.8 362C45.6 360.1 46.4 359.4 47.7 358.4C49.1 357.4 46.8 356.8 52.8 356C58.9 355.3 77.1 354.9 84.2 353.8C91.2 352.6 92.6 351.4 95.1 349.2C97.6 347.1 98.7 346.1 99.1 340.8C99.5 335.5 97.5 322.2 97.6 317.4C97.7 312.6 98.9 313.5 100 312C101 310.5 102 309.4 103.7 308.4Z M467.6 453.2C472.9 449.1 472.5 450.6 475 450.6C477.6 450.6 478.3 450.3 482.9 453.1C487.5 455.9 498.1 463.7 502.6 467.6C507.1 471.5 508.7 474.3 510.1 476.4C511.5 478.6 511 479.3 511 480.7C510.9 482.2 512.2 481.9 509.7 484.9C507.3 487.9 499.1 494.7 496.2 498.6C493.2 502.5 492.4 504.4 492.1 508.1C491.7 511.8 492.3 517 494 520.6C495.6 524.3 498.8 527.8 502.1 530.1C505.3 532.4 509.6 534 513.5 534.4C517.4 534.9 522.3 534 525.5 532.6C528.7 531.3 530 530.1 532.8 526.4C535.6 522.6 539.7 513.3 542.5 510.1C545.3 506.9 546.9 507.1 549.5 507.2C552.2 507.2 554.3 507.9 558.3 510.3C562.4 512.7 569.8 518.4 573.7 521.5C577.7 524.6 580.2 526.8 582.1 529.1C584 531.4 585.2 532.5 585 535.4C584.9 538.2 584.4 541.1 581 546C577.6 551 570.8 558.6 564.5 565.1C558.3 571.6 552 577.8 543.4 585C534.9 592.3 519.1 603.5 513.1 608.6C507.1 613.6 508.7 613.2 507.6 615.1C506.4 617.1 506.1 618.5 506 620.4C505.9 622.3 505.1 623 507.1 626.4C509.1 629.8 515.7 637.3 518.1 641C520.4 644.7 520.7 646.1 521.3 648.6C521.8 651.2 521.8 653.7 521.3 656.2C520.7 658.7 519.5 661.5 517.9 663.7C516.3 665.9 514.3 667.8 511.8 669.2C509.3 670.7 505.9 671.9 502.9 672.4C500 672.9 496.8 672.7 494.2 672.1C491.6 671.5 489.3 670.5 487.3 668.8C485.3 667.1 484.3 666.4 482.3 661.9C480.3 657.5 477.1 646.1 475.4 642.2C473.7 638.3 473.4 639.4 471.9 638.4C470.4 637.4 469.2 636.5 466.6 636.3C464.1 636.1 467.9 634.4 456.9 637C445.8 639.7 412.5 649.2 400.5 652C388.4 654.8 388.6 653.9 384.3 653.9C380 654 377 653.3 374.7 652.5C372.4 651.7 371.7 650.7 370.6 649.3C369.5 647.9 369.1 650 368.1 644.1C367.1 638.1 366 620.5 364.6 613.7C363.2 606.8 362 605.4 359.8 603C357.5 600.5 355.8 599.2 351.2 599C346.7 598.9 336.7 601.6 332.3 602C327.9 602.3 327.4 602.1 324.9 601.1C322.5 600 319.5 598 317.8 595.5C316.1 593 314.9 589.5 314.7 586.2C314.4 582.9 315.1 578.5 316.4 575.6C317.7 572.7 320.2 570.3 322.6 568.8C324.9 567.3 325.8 566.8 330.4 566.6C335 566.4 345.7 568.1 350.3 567.4C354.9 566.6 356.1 565 358 562.2C359.8 559.4 360.8 557.4 361.3 550.5C361.9 543.5 360.6 527.1 361.4 520.5C362.1 514 363.9 513.5 366 511.3C368 509 367.4 509.4 373.6 507.2C379.9 505 395.1 501.2 403.5 498C411.8 494.9 417.1 492.1 423.7 488.3C430.4 484.4 436 480.8 443.4 474.9C450.7 469.1 462.3 457.2 467.6 453.2Z M233.2 474.1C238.3 470 237.3 472 239.5 472C241.6 471.9 242.4 471.6 246 473.6C249.6 475.6 257.6 481 261.2 483.9C264.8 486.8 266.4 488.4 267.6 490.9C268.8 493.4 269.7 495 268.3 499C266.8 503 260.8 510.7 258.9 515C257.1 519.2 256.8 521.1 257.1 524.5C257.5 527.9 258.7 532.4 261 535.5C263.3 538.5 267.2 541.5 271 543.1C274.7 544.6 279.7 545.2 283.6 544.8C287.4 544.4 291.5 542.6 294.2 540.6C296.8 538.7 297.6 537.7 299.4 533.1C301.2 528.6 303.7 517.2 305.1 513.3C306.5 509.5 306.7 510.9 308 509.9C309.2 509 309.7 508.2 312.7 507.8C315.7 507.3 321.3 507 326.1 507.5C330.9 508 338 509.3 341.7 510.6C345.4 511.8 346.5 512.9 348.3 515C350 517.1 351.1 518.2 352.1 523.2C353.1 528.2 354.3 539.4 354.2 545C354.1 550.6 352.7 554.3 351.3 556.7C350 559.2 350.1 559.4 346.2 559.8C342.3 560.2 332.6 558.8 327.8 559.3C323.1 559.7 320.7 560.5 317.7 562.5C314.7 564.5 311.6 567.6 309.9 571.3C308.1 575 307 580.3 307.1 584.7C307.2 589.2 308.4 594.3 310.4 598C312.3 601.7 315.7 605.1 319 607C322.3 608.9 325.1 609.6 330.1 609.6C335 609.7 344.6 607.1 348.8 607.2C352.9 607.4 353.4 608.8 354.9 610.6C356.4 612.3 357.1 614.5 357.8 617.7C358.5 621 358.9 626.1 359 630.1C359.1 634.1 358.8 638.7 358.3 641.9C357.7 645.1 357.4 647.2 355.7 649.3C354.1 651.5 351.9 653.7 348.4 654.8C344.8 656 341.4 656.5 334.6 656.4C327.7 656.3 316.6 655.5 307.1 654.2C297.5 653 285.1 650.3 277.4 648.9C269.7 647.6 265.2 646.2 260.9 646C256.6 645.7 254.1 646.4 251.7 647.6C249.3 648.8 248.3 648.9 246.5 653.2C244.8 657.4 243 668.6 241.2 673.2C239.5 677.9 237.6 679.4 235.8 681.3C234 683.1 232.4 683.6 230.5 684.3C228.5 685 227.3 685.8 224.1 685.5C221 685.2 215 684.3 211.5 682.6C208.1 680.8 205.4 677.9 203.6 675C201.9 672.1 201.1 668.2 201.1 665.1C201 662 201.2 660.6 203.3 656.4C205.3 652.2 211.8 643.6 213.6 639.9C215.5 636.3 214.4 636.4 214.3 634.7C214.1 633 213.8 631.6 212.5 629.7C211.1 627.8 211.6 627.2 205.9 623.3C200.2 619.3 186.5 611.6 178.3 606C170 600.5 161.9 594.3 156.3 590C150.8 585.6 147.5 582.7 144.9 579.9C142.3 577 141.1 575.5 140.8 572.9C140.5 570.4 139.1 569.5 142.9 564.4C146.7 559.3 159.3 547.9 163.7 542.3C168 536.7 168.2 533.6 169 530.9C169.8 528.1 169.1 527.5 168.6 525.9C168.1 524.2 168.7 523.6 165.9 520.9C163 518.3 154.5 513 151.3 510.1C148.1 507.3 147.4 506.4 146.5 503.7C145.6 501 145 497 145.7 493.9C146.4 490.8 148.2 487.4 150.5 485.1C152.8 482.7 156.5 480.5 159.7 479.7C162.8 478.8 166.7 479.3 169.5 480.1C172.2 480.9 172.9 481.2 176 484.4C179.1 487.7 185.3 496.6 188.1 499.5C190.8 502.4 190.8 501.3 192.5 501.8C194.1 502.2 195.2 503 198 502.2C200.8 501.3 203.3 501.4 209.2 496.7C215.1 492 228.2 478.2 233.2 474.1Z"/>
   </symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2.2h12.4a1.5 1.5 0 0 0 1.3-2.2L14 9V3"/><path d="M7.5 15h9"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2.2 2.2L15.5 10"/></symbol>
+  <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3 13 9 5 9-5"/><path d="m3 17.5 9 5 9-5"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11 3l1.9 5.6L18.5 10.5l-5.6 1.9L11 18l-1.9-5.6L3.5 10.5l5.6-1.9Z"/><path d="M19 3v4M17 5h4"/><path d="M19 17v4M17 19h4"/></symbol>
+  <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4.5"/><circle cx="12" cy="3.6" r=".9"/><path d="M9 13.5v1.5M15 13.5v1.5"/><path d="M2 13v3M22 13v3"/></symbol>
+  <symbol id="i-package" viewBox="0 0 24 24"><path d="m3.5 7.5 8.5 4.5 8.5-4.5"/><path d="M12 22V12"/><path d="M21 16V8a1 1 0 0 0-.5-.9l-8-4.4a1 1 0 0 0-1 0l-8 4.4A1 1 0 0 0 3 8v8a1 1 0 0 0 .5.9l8 4.4a1 1 0 0 0 1 0l8-4.4a1 1 0 0 0 .5-.9Z"/></symbol>
+  <symbol id="i-columns" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M12 4v16"/></symbol>
+  <symbol id="i-checksq" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3.5"/><path d="m8 12.2 3 3 5-6"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-terminal" viewBox="0 0 24 24"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5"/><path d="M12 16.5h.01"/></symbol>
+  <symbol id="i-xcircle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/></symbol>
+  <symbol id="i-checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.2 2.4 2.4 4.6-5"/></symbol>
+  <symbol id="i-eyeoff" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 6.1A10.7 10.7 0 0 1 12 6c5.5 0 9 6 9 6a16 16 0 0 1-3.1 3.7"/><path d="M6.4 7.6C4 9.2 3 12 3 12s3.5 6 9 6a9 9 0 0 0 3.5-.7"/><path d="M9.9 10a3 3 0 0 0 4.1 4.1"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><path d="M16 5a3 3 0 0 1 0 6"/><path d="M18 14.5A5.5 5.5 0 0 1 21 20"/></symbol>
+  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20v-7M12 20V5M18 20v-10"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx=".8"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></symbol>
+  <symbol id="i-branch" viewBox="0 0 24 24"><path d="M6 3v12"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></symbol>
+  <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18 14 14 0 0 1 0-18Z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v6M15 2v6"/><path d="M6 8h12v4a6 6 0 0 1-12 0Z"/><path d="M12 18v4"/></symbol>
 </svg>
 
 <header class="site-head">
@@ -833,7 +1045,9 @@ tr:hover .skill-icon{color:var(--accent-text)}
       <a href="#skills">Skills</a>
       <a href="#gates">Gates</a>
       <a href="#proof">Proof</a>
+      <a href="#works-with">Agents</a>
       <a href="#install">Install</a>
+      <a href="#limits">Limits</a>
     </nav>
     <div class="head-tools">
       <button class="theme-btn" id="theme-btn" type="button" aria-label="Color theme: auto. Activate to switch to light.">
@@ -855,7 +1069,6 @@ tr:hover .skill-icon{color:var(--accent-text)}
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="status-pill"><span class="dot" aria-hidden="true"></span>v3.1.0 · 11 Markdown skills for AI coding agents</p>
           <h1 id="hero-title">Done is a claim.<br>Evidence is proof<span class="accent">.</span></h1>
           <p class="lede">
             Collestro-Skills is a pack of Markdown skills that makes an AI coding agent
@@ -865,11 +1078,15 @@ tr:hover .skill-icon{color:var(--accent-text)}
           <div class="hero-actions">
             <a class="btn" href="#install">
               Install the pack
-              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="ico-arrow" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2.5 8h10M8.5 3.5 13 8l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-            <a class="btn btn--ghost" href="https://github.com/CrazyPeshal/Collestro-Skills">Read the repo</a>
+            <a class="btn btn--ghost" href="https://github.com/CrazyPeshal/Collestro-Skills"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-branch"/></svg>Read the repo</a>
           </div>
-          <p class="hero-fine">Define before building · Verify before claiming · Gate before shipping</p>
+          <ul class="hero-chips">
+            <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-target"/></svg>Define before building</li>
+            <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-flask"/></svg>Verify before claiming</li>
+            <li><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg>Gate before shipping</li>
+          </ul>
         </div>
 
         <figure class="hero-cover">
@@ -882,12 +1099,12 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
       <section class="stats" aria-label="What is in the pack">
         <dl>
-          <div><dt>skills</dt><dd>11</dd></div>
-          <div><dt>depth files</dt><dd>208</dd></div>
-          <div><dt>capabilities</dt><dd>1,000</dd></div>
-          <div><dt>quality gates</dt><dd>7</dd></div>
-          <div><dt>agents</dt><dd>14</dd></div>
-          <div><dt>dependencies</dt><dd>0</dd></div>
+          <div><dt>skills</dt><dd><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg></span>11</dd></div>
+          <div><dt>depth files</dt><dd><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-file"/></svg></span>208</dd></div>
+          <div><dt>capabilities</dt><dd><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-sparkles"/></svg></span>1,000</dd></div>
+          <div><dt>quality gates</dt><dd><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span>7</dd></div>
+          <div><dt>agents</dt><dd><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg></span>14</dd></div>
+          <div><dt>dependencies</dt><dd><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-package"/></svg></span>0</dd></div>
         </dl>
       </section>
     </div>
@@ -896,6 +1113,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- difference -->
   <section class="sec" id="difference" aria-labelledby="difference-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-columns"/></svg>The difference</p>
       <div class="sec-head sec-head--split">
         <h2 id="difference-title">Same brief. Two deliveries. One is auditable.</h2>
         <p>
@@ -918,12 +1136,12 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
       <div class="compare">
         <div class="compare-card compare-card--claim">
-          <p class="compare-label">Without the pack</p>
+          <p class="compare-label"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-xcircle"/></svg>Without the pack</p>
           <blockquote class="quote">“Done! I redesigned the landing page. It looks much better now.”</blockquote>
           <p class="compare-note">No command was run. Nothing was measured. “Better” is the whole argument.</p>
         </div>
         <div class="compare-card compare-card--live">
-          <p class="compare-label"><span>With the pack</span><span class="live-word"><span class="live-dot" aria-hidden="true"></span>Live evidence</span></p>
+          <p class="compare-label"><span class="lbl"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-checkc"/></svg>With the pack</span><span class="live-word"><span class="live-dot" aria-hidden="true"></span>Live evidence</span></p>
 <pre class="evidence"><span class="k">SKILLS:</span> <span class="v">collestro-plan, collestro-build, collestro-secure</span>
 <span class="k">Verified:</span> <span class="v">npm test (41 passed), tsc --noEmit clean</span>
 <span class="k">Not verified:</span> <span class="w">mobile Safari rendering — no device here</span>
@@ -939,6 +1157,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- skills -->
   <section class="sec" id="skills" aria-labelledby="skills-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg>Skills</p>
       <div class="sec-head sec-head--split">
         <h2 id="skills-title">Eleven skills. Three to five per task.</h2>
         <p>
@@ -956,7 +1175,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
       <div class="filter-bar">
         <label for="skill-filter">Filter</label>
-        <input id="skill-filter" type="search" placeholder="Try “debug”, “security”, “AI”, “refactor”" autocomplete="off" spellcheck="false" aria-describedby="skill-count">
+        <div class="search"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-search"/></svg><input id="skill-filter" type="search" placeholder="Try “debug”, “security”, “AI”, “refactor”" autocomplete="off" spellcheck="false" aria-describedby="skill-count"></div>
         <span class="filter-count" id="skill-count" role="status" aria-live="polite">11 skills</span>
       </div>
 
@@ -1068,6 +1287,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- gates -->
   <section class="sec" id="gates" aria-labelledby="gates-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-checksq"/></svg>Gates</p>
       <div class="sec-head sec-head--split">
         <h2 id="gates-title">Seven gates, each marked pass, fail, or N-A.</h2>
         <p>
@@ -1085,13 +1305,13 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
       <div class="gates-grid">
         <ol class="gate-list">
-          <li><span class="n">01</span><div><h3>Definition</h3><p>Problem, user, observable outcome, scope, non-goals, acceptance criteria, first testable slice.</p></div></li>
-          <li><span class="n">02</span><div><h3>Design</h3><p>At least two options, named trade-offs, failure modes and recovery, security, accessibility, performance.</p></div></li>
-          <li><span class="n">03</span><div><h3>Implementation</h3><p>Small focused change, project conventions, loading / empty / error states, no secrets or dead code.</p></div></li>
-          <li><span class="n">04</span><div><h3>Verification</h3><p>The tests pass, the app was run, the boundaries were tried, the logs were read, accessibility was checked.</p></div></li>
-          <li><span class="n">05</span><div><h3>Security</h3><p>Injection and output safety, no secrets or real personal data, auth enforced server-side, third parties pinned.</p></div></li>
-          <li><span class="n">06</span><div><h3>Release</h3><p>Monitoring live, rollback tested, support prepared, changelog written, go / no-go recorded.</p></div></li>
-          <li><span class="n">07</span><div><h3>Reflection</h3><p>The decision and its rationale are recorded, along with what would change your mind.</p></div></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-target"/></svg></span><div><h3>Definition</h3><p>Problem, user, observable outcome, scope, non-goals, acceptance criteria, first testable slice.</p></div><span class="gn" aria-hidden="true">01</span></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-pen"/></svg></span><div><h3>Design</h3><p>At least two options, named trade-offs, failure modes and recovery, security, accessibility, performance.</p></div><span class="gn" aria-hidden="true">02</span></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-code"/></svg></span><div><h3>Implementation</h3><p>Small focused change, project conventions, loading / empty / error states, no secrets or dead code.</p></div><span class="gn" aria-hidden="true">03</span></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-flask"/></svg></span><div><h3>Verification</h3><p>The tests pass, the app was run, the boundaries were tried, the logs were read, accessibility was checked.</p></div><span class="gn" aria-hidden="true">04</span></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-shield"/></svg></span><div><h3>Security</h3><p>Injection and output safety, no secrets or real personal data, auth enforced server-side, third parties pinned.</p></div><span class="gn" aria-hidden="true">05</span></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg></span><div><h3>Release</h3><p>Monitoring live, rollback tested, support prepared, changelog written, go / no-go recorded.</p></div><span class="gn" aria-hidden="true">06</span></li>
+          <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-repeat"/></svg></span><div><h3>Reflection</h3><p>The decision and its rationale are recorded, along with what would change your mind.</p></div><span class="gn" aria-hidden="true">07</span></li>
         </ol>
 
         <div class="gate-demo" role="group" aria-labelledby="gate-demo-title">
@@ -1099,6 +1319,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
             <p class="t" id="gate-demo-title">Gate 4<small>Verification</small></p>
             <p class="gate-score"><b id="gate-count">0</b> / 5 checked</p>
           </div>
+          <div class="gate-meter" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
           <ul class="checks">
             <li><label><input type="checkbox" data-gate><span>Tests relevant to the change pass.</span></label></li>
             <li><label><input type="checkbox" data-gate><span>The app ran and the change was exercised.</span></label></li>
@@ -1119,6 +1340,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- proof -->
   <section class="sec" id="proof" aria-labelledby="proof-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-activity"/></svg>Proof</p>
       <div class="sec-head sec-head--split">
         <h2 id="proof-title">Measured, not claimed.</h2>
         <p>
@@ -1164,7 +1386,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
       </div>
 
       <div class="proof-foot">
-        <a class="btn btn--ghost btn--sm" href="https://github.com/CrazyPeshal/Collestro-Skills/tree/main/examples">Open all five pairs</a>
+        <a class="btn btn--ghost btn--sm" href="https://github.com/CrazyPeshal/Collestro-Skills/tree/main/examples">Open all five pairs<svg class="ico" aria-hidden="true" focusable="false"><use href="#i-external"/></svg></a>
         <p class="caveat">
           Route phase complete (30/30); execution phase 6/30 at session cutoff and resumable — one model,
           one sample per arm. The pass-rate table and every raw output live under <code>evals/</code>.
@@ -1176,6 +1398,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- compatibility -->
   <section class="sec" id="works-with" aria-labelledby="compat-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bot"/></svg>Works with</p>
       <div class="sec-head sec-head--split">
         <h2 id="compat-title">Fourteen agents. One source of truth.</h2>
         <p>
@@ -1217,6 +1440,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- install -->
   <section class="sec" id="install" aria-labelledby="install-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-terminal"/></svg>Install</p>
       <div class="sec-head sec-head--split">
         <h2 id="install-title">One command. No build step.</h2>
         <p>
@@ -1229,26 +1453,26 @@ tr:hover .skill-icon{color:var(--accent-text)}
         <div class="install-copy">
           <p>Swap <code>opencode</code> for <code>claude</code>, <code>cursor</code>, <code>windsurf</code>, <code>codex</code>, or any of the fourteen ids. Use <code>all</code> for every tool at once.</p>
           <ul>
-            <li>Install a subset with <code>--skills collestro-secure,collestro-review</code>.</li>
-            <li>Install at user level with <code>--scope global</code>.</li>
-            <li>Preview every path with <code>--dry-run</code>.</li>
-            <li>Remove it with <code>--uninstall</code>.</li>
+            <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-list"/></svg></span><span>Install a subset with <code>--skills collestro-secure,collestro-review</code>.</span></li>
+            <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-globe"/></svg></span><span>Install at user level with <code>--scope global</code>.</span></li>
+            <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-eye"/></svg></span><span>Preview every path with <code>--dry-run</code>.</span></li>
+            <li><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-trash"/></svg></span><span>Remove it with <code>--uninstall</code>.</span></li>
           </ul>
         </div>
 
         <div>
           <div class="terminal">
             <div class="tabs" role="group" aria-label="Install method">
-              <button type="button" aria-pressed="true" data-tab="npx">npx</button>
-              <button type="button" aria-pressed="false" data-tab="clone">Clone</button>
-              <button type="button" aria-pressed="false" data-tab="plugin">Claude plugin</button>
+              <button type="button" aria-pressed="true" data-tab="npx"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-terminal"/></svg>npx</button>
+              <button type="button" aria-pressed="false" data-tab="clone"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-branch"/></svg>Clone</button>
+              <button type="button" aria-pressed="false" data-tab="plugin"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-plug"/></svg>Claude plugin</button>
             </div>
 
             <div class="term" data-panel="npx">
               <div class="term-copy-row">
                 <button class="copy" type="button" data-copy="npx github:CrazyPeshal/Collestro-Skills add --tool opencode" aria-label="Copy the npx install command">
                   <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="5" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 5V2H2v9h3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-                  Copy
+                  <span class="copy-label">Copy</span>
                 </button>
               </div>
               <pre><span class="p">$</span> npx github:CrazyPeshal/Collestro-Skills add --tool opencode</pre>
@@ -1258,7 +1482,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
               <div class="term-copy-row">
                 <button class="copy" type="button" data-copy="git clone https://github.com/CrazyPeshal/Collestro-Skills &amp;&amp; cd Collestro-Skills &amp;&amp; ./install.sh --tool claude" aria-label="Copy the clone and install commands">
                   <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="5" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 5V2H2v9h3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-                  Copy
+                  <span class="copy-label">Copy</span>
                 </button>
               </div>
               <pre><span class="p">$</span> git clone https://github.com/CrazyPeshal/Collestro-Skills
@@ -1270,7 +1494,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
               <div class="term-copy-row">
                 <button class="copy" type="button" data-copy="/plugin marketplace add CrazyPeshal/Collestro-Skills&#10;/plugin install collestro-skills@collestro-skills" aria-label="Copy the Claude Code plugin commands">
                   <svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><rect x="5" y="5" width="9" height="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 5V2H2v9h3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
-                  Copy
+                  <span class="copy-label">Copy</span>
                 </button>
               </div>
               <pre><span class="p">&gt;</span> /plugin marketplace add CrazyPeshal/Collestro-Skills
@@ -1290,24 +1514,25 @@ tr:hover .skill-icon{color:var(--accent-text)}
   <!-- limits -->
   <section class="sec" id="limits" aria-labelledby="limits-title">
     <div class="wrap">
+      <p class="eyebrow"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg>Limits</p>
       <div class="sec-head">
         <h2 id="limits-title">What it will not do.</h2>
       </div>
       <dl class="limits-grid">
         <div>
-          <dt>It cannot verify for you.</dt>
+          <dt><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-eyeoff"/></svg></span>It cannot verify for you.</dt>
           <dd>It forces the agent to verify and to name what it could not. A gate ticked without evidence is the most useful bug report you can file.</dd>
         </div>
         <div>
-          <dt>It does not replace review.</dt>
+          <dt><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span>It does not replace review.</dt>
           <dd>It gives reviewers a shared vocabulary — BLOCK, WARN, NOTE — and asks the design to be judged before the syntax.</dd>
         </div>
         <div>
-          <dt>It is not proven at scale.</dt>
+          <dt><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-bars"/></svg></span>It is not proven at scale.</dt>
           <dd>One sample per arm, one model, 30 prompts. The harness is a simulation, not a live agent session, and the execution phase is still running.</dd>
         </div>
         <div>
-          <dt>It is not free context.</dt>
+          <dt><span class="ico-tile" aria-hidden="true"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-cpu"/></svg></span>It is not free context.</dt>
           <dd>Routing loads three to five specialists per task. That is a deliberate budget: the pack spends tokens on discipline, not on every file it owns.</dd>
         </div>
       </dl>
@@ -1341,7 +1566,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
       </div>
       <div class="foot-meta">
         <h2>Release</h2>
-        <p>v3.1.0 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
+        <p>v3.2.0 · MIT<br>11 skills · 208 depth files<br>1,000 capabilities · 7 gates</p>
         <p><a href="https://github.com/CrazyPeshal">@CrazyPeshal</a></p>
       </div>
     </div>
@@ -1379,7 +1604,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
     root.setAttribute('data-theme', resolved);
     if(themeLabel) themeLabel.textContent = mode.charAt(0).toUpperCase() + mode.slice(1);
     if(themeBtn) themeBtn.setAttribute('aria-label', 'Color theme: ' + mode + '. Activate to switch to ' + nextMode(mode) + '.');
-    if(themeMeta) themeMeta.setAttribute('content', resolved === 'dark' ? '#1B1D20' : '#F4F3EF');
+    if(themeMeta) themeMeta.setAttribute('content', resolved === 'dark' ? '#050506' : '#E8E8EA');
     if(persist){
       try { localStorage.setItem('collestro-theme', mode); } catch (e) {}
     }
@@ -1424,8 +1649,19 @@ tr:hover .skill-icon{color:var(--accent-text)}
   Array.prototype.forEach.call(document.querySelectorAll('[data-copy]'), function(btn){
     btn.addEventListener('click', function(){
       var text = btn.getAttribute('data-copy');
+      var isPlugin = text.indexOf('/plugin') === 0;
       var done = function(ok){
-        say(ok ? 'Copied. Paste it into your terminal.' : 'Copy blocked. Select the command and copy it by hand.');
+        say(ok ? (isPlugin ? 'Copied. Paste each line into Claude Code.' : 'Copied. Paste it into your terminal.') : 'Copy blocked. Select the command and copy it by hand.');
+        if(ok){
+          var lab = btn.querySelector('.copy-label');
+          btn.classList.add('is-done');
+          if(lab) lab.textContent = 'Copied';
+          clearTimeout(btn._t);
+          btn._t = setTimeout(function(){
+            btn.classList.remove('is-done');
+            if(lab) lab.textContent = 'Copy';
+          }, 1800);
+        }
       };
       if(navigator.clipboard && navigator.clipboard.writeText){
         navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(fallbackCopy(text)); });
@@ -1456,15 +1692,17 @@ tr:hover .skill-icon{color:var(--accent-text)}
 
   function filterSkills(){
     var q = input.value.trim().toLowerCase();
-    var shown = 0;
+    var shown = 0, lastShown = null;
     rows.forEach(function(row){
       var hit = !q || row.getAttribute('data-skill').indexOf(q) !== -1 || row.textContent.toLowerCase().indexOf(q) !== -1;
       row.hidden = !hit;
-      if(hit) shown++;
+      row.classList.remove('is-last');
+      if(hit){ shown++; lastShown = row; }
     });
+    if(lastShown) lastShown.classList.add('is-last');
     if(empty) empty.hidden = shown !== 0;
     if(emptyTerm) emptyTerm.textContent = input.value.trim();
-    if(count) count.textContent = q ? (shown + (shown === 1 ? ' skill matches' : ' skills match')) : '11 skills';
+    if(count) count.textContent = q ? (shown + (shown === 1 ? ' skill matches' : ' skills match')) : rows.length + ' skills';
   }
 
   if(input){
@@ -1476,12 +1714,14 @@ tr:hover .skill-icon{color:var(--accent-text)}
         input.blur();
       }
     });
+    filterSkills(); /* browsers can restore a typed value on reload */
   }
 
   /* gate 4 demo */
   var gateBoxes = Array.prototype.slice.call(document.querySelectorAll('[data-gate]'));
   var gateCount = document.getElementById('gate-count');
   var gateStatus = document.getElementById('gate-status');
+  var gateMeter = document.querySelector('.gate-meter');
   var gateMessages = [
     'Nothing verified yet. A tick without a command or file behind it is decoration.',
     '1 of 5 verified. Four claims still have no evidence behind them.',
@@ -1498,6 +1738,10 @@ tr:hover .skill-icon{color:var(--accent-text)}
       if(label && label.classList) label.classList.toggle('done', b.checked);
     });
     if(gateCount) gateCount.textContent = String(n);
+    if(gateMeter){
+      Array.prototype.forEach.call(gateMeter.children, function(s, i){ s.classList.toggle('on', i < n); });
+      gateMeter.classList.toggle('is-complete', n === 5);
+    }
     if(gateStatus){
       gateStatus.textContent = gateMessages[n];
       gateStatus.classList.toggle('is-complete', n === 5);
@@ -1516,7 +1760,7 @@ tr:hover .skill-icon{color:var(--accent-text)}
     var doc = document.documentElement;
     var max = doc.scrollHeight - window.innerHeight;
     var pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
-    if(bar) bar.style.width = pct.toFixed(2) + '%';
+    if(bar) bar.style.transform = 'scaleX(' + (pct / 100).toFixed(4) + ')';
   }
 
   function setActive(index){
@@ -1527,6 +1771,13 @@ tr:hover .skill-icon{color:var(--accent-text)}
       if(target === sections[index]) a.setAttribute('aria-current','true');
       else a.removeAttribute('aria-current');
     });
+    /* keep the active link visible in the horizontally scrolling mobile nav */
+    var nav = document.querySelector('.site-nav');
+    var act = nav && nav.querySelector('[aria-current="true"]');
+    if(nav && act && nav.scrollWidth > nav.clientWidth){
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      nav.scrollTo({ left: act.offsetLeft - (nav.clientWidth - act.offsetWidth) / 2, behavior: reduce ? 'auto' : 'smooth' });
+    }
   }
 
   if('IntersectionObserver' in window){
@@ -1546,14 +1797,50 @@ tr:hover .skill-icon{color:var(--accent-text)}
   }
   setActive(0);
 
+  var ticking = false;
   window.addEventListener('scroll', function(){
-    updateProgress();
-    if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4){
-      setActive(sections.length - 1);
-    }
+    if(ticking) return;
+    ticking = true;
+    requestAnimationFrame(function(){
+      ticking = false;
+      updateProgress();
+      if(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4){
+        setActive(sections.length - 1);
+      }
+    });
   }, { passive: true });
   window.addEventListener('resize', updateProgress, { passive: true });
   updateProgress();
+
+  /* reveal on scroll (skipped for reduced motion; anything already on screen stays put) */
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if('IntersectionObserver' in window && !calm){
+    var targets = Array.prototype.slice.call(document.querySelectorAll(
+      '.sec-head, .shot, .compare-card, .gate-list li, .gate-demo, .table-wrap, .compat-card, .limits-grid > div, .install-grid > *, .proof-foot'
+    ));
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting) return;
+        var el = en.target;
+        io.unobserve(el);
+        el.classList.add('is-in');
+        var wait = (parseFloat(el.style.transitionDelay) || 0) * 1000 + 750;
+        setTimeout(function(){
+          el.classList.remove('reveal', 'is-in');
+          el.style.transitionDelay = '';
+        }, wait);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    targets.forEach(function(el){
+      if(el.getBoundingClientRect().top < vh * 0.92) return;
+      var sibs = Array.prototype.filter.call(el.parentNode.children, function(n){ return targets.indexOf(n) !== -1; });
+      var i = sibs.indexOf(el);
+      if(i > 0) el.style.transitionDelay = (Math.min(i, 6) * 0.07).toFixed(2) + 's';
+      el.classList.add('reveal');
+      io.observe(el);
+    });
+  }
 })();
 </script>
 </body>
