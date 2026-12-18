@@ -2,6 +2,18 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.7 (2026-12-18)
+
+Patch release: Google Search Console verification, sitemap, and structured data for discoverability; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
+
+### Added
+
+- **Google Search Console verification file.** `docs/google1d436d5a03ab1bd2.html` is served at `https://crazypeshal.github.io/Collestro-Skills/google1d436d5a03ab1bd2.html` for URL-prefix property ownership verification.
+- **Sitemap.** `docs/sitemap.xml` lists the canonical landing page (`https://crazypeshal.github.io/Collestro-Skills/`) for submission in Search Console.
+- **JSON-LD structured data.** `WebSite`, `Person`, and `SoftwareApplication` schema in `docs/index.html` identify the project name, author, repository, free MIT license, and description for search engines.
+- **README live-site link.** Added a prominent `🌐 Live site` link to the landing page in the README navigation row.
+- Version references bumped to 3.2.7 in manifests, plugin/marketplace files, the router skill header, generated adapters/atlas files, README, landing-page footer, and CHANGELOG.
+
 ## v3.2.6 (2026-12-18)
 
 Patch release: restore dark-mode visuals in the repository README while keeping the landing page light-only; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
