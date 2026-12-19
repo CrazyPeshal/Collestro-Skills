@@ -14,7 +14,7 @@
 **Define before building. Verify before claiming. Gate before shipping.**
 
 [![License: MIT](https://img.shields.io/github/license/CrazyPeshal/Collestro-Skills?style=flat-square)](LICENSE)
-[![Version](https://img.shields.io/badge/version-3.2.7-E11D48?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-3.2.8-E11D48?style=flat-square)](CHANGELOG.md)
 [![CI](https://img.shields.io/github/actions/workflow/status/CrazyPeshal/Collestro-Skills/validate.yml?branch=main&style=flat-square&label=CI)](https://github.com/CrazyPeshal/Collestro-Skills/actions/workflows/validate.yml)
 [![Stars](https://img.shields.io/github/stars/CrazyPeshal/Collestro-Skills?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills)
 [![Last commit](https://img.shields.io/github/last-commit/CrazyPeshal/Collestro-Skills/main?style=flat-square)](https://github.com/CrazyPeshal/Collestro-Skills/commits/main)
@@ -493,7 +493,7 @@ Collestro-Skills/
 ├── ROADMAP.md              scores and effort for all 1,000 capabilities
 ├── PROGRESS.md             the 40-batch capability integration record
 ├── INDEX.md                index of every skill and depth file
-├── CHANGELOG.md            semver history (currently v3.2.7)
+├── CHANGELOG.md            semver history (currently v3.2.8)
 ├── CREDITS.md              every source repository, its license, and its Atlas contribution
 └── manifest.json           plugin manifest (icons, version, description)
 ```

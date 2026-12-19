@@ -2,6 +2,15 @@
 
 Semver. "Routing" = which skill a description triggers; "behavior" = what an agent does when a skill runs. Wording-only fixes that cannot change either are patches.
 
+## v3.2.8 (2026-12-19)
+
+Patch release: colour and motion upgrade for the structural validator CLI; validation rules, error messages, and exit codes are unchanged, and the website is untouched. No skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
+
+### Changed
+
+- **Validator terminal chrome.** `node scripts/validate.mjs` now draws a framed gradient banner, a per-stage checklist with timings, an animated gradient progress bar and spinner, and an animated success wave on interactive TTYs; failures get an error-coloured banner plus the issue list. Colour depth negotiates truecolor → 256 → 16 colours, with light/dark palettes from `COLORFGBG` and an ASCII glyph fallback (`--ascii`). Controls: `--no-color`, `--no-animation`, `--plain`, `--ascii`, `--help`, `--version`, `NO_COLOR`, and `FORCE_COLOR`. Pipes, CI, and other non-TTY runs keep the legacy single-line `VALIDATOR: OK …` output and exit codes, so scripts and gates stay compatible.
+- Version references bumped to 3.2.8 in manifests, plugin/marketplace files, the router skill header, generated adapters/atlas files, README, and CHANGELOG. The website was intentionally not modified.
+
 ## v3.2.7 (2026-12-18)
 
 Patch release: Google Search Console verification, sitemap, and structured data for discoverability; no skill workflow, routing description, or capability changes, so the eval status is unchanged from v3.0.1.
